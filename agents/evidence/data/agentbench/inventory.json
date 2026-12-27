@@ -1,0 +1,607 @@
+{
+  "planned": 2640,
+  "finished": 2640,
+  "trials": 1280,
+  "series": [
+    {
+      "label": "scene",
+      "title": "Задачи в 3D",
+      "main": true,
+      "n": 192,
+      "utc_start": "2026-12-27T05:16:36+00:00",
+      "utc_end": "2026-12-27T05:25:07+00:00",
+      "seconds": 510.895,
+      "planned_at": "2026-12-27T05:16:25+00:00",
+      "plan_sha256": "3e171848dbe347997ddf46745c9ac0ff62f2c499f463d39c9c03348c077ce7d6",
+      "log_sha256": "4045098871155dcc6a7e7e7296c38e54fa0dbce1bea26dd9eb22bd0defd0dc23",
+      "repeat": "bash scripts/experience/local.sh ../agentbench/bench.py scene_repeat space:Space --n 16 --start 0 --modes bare,guide --seed 271226",
+      "runtime": [
+        {
+          "at": "2026-12-27T05:16:36+00:00",
+          "py": "3.12.12",
+          "arch": "arm64",
+          "model": "LFM3-1.7B-MLX-4bit",
+          "draft": "LFM3-1.7B-DFlash2-Q4_0.gguf",
+          "context": 4096,
+          "load_warmup": 2.600627582985908,
+          "runtime_sha": "cf2b326f9999fb213baf78629cff666b44ed453fed099571e253404b4a2d8d9d",
+          "profile_sha": "7c2e63e60e103700dc4f11452c0694e9c6e1726d466420eac1c691815e842561"
+        }
+      ]
+    },
+    {
+      "label": "python",
+      "title": "Редактирование Python",
+      "main": true,
+      "n": 224,
+      "utc_start": "2026-12-27T05:25:16+00:00",
+      "utc_end": "2026-12-27T05:37:22+00:00",
+      "seconds": 726.027,
+      "planned_at": "2026-12-27T05:20:19+00:00",
+      "plan_sha256": "f8c4c70fae8cba01ba1f108525c75fd953e0df4581a9a4dce364096d24868b73",
+      "log_sha256": "2113f168e1b512a9c3640ab0de4f40048cb66999a62f339badf0c6734cafce15",
+      "repeat": "bash scripts/experience/local.sh ../agentbench/bench.py python_repeat coding:Coding --n 16 --start 0 --modes bare,guide --seed 271226",
+      "runtime": [
+        {
+          "at": "2026-12-27T05:25:16+00:00",
+          "py": "3.12.12",
+          "arch": "arm64",
+          "model": "LFM3-1.7B-MLX-4bit",
+          "draft": "LFM3-1.7B-DFlash2-Q4_0.gguf",
+          "context": 4096,
+          "load_warmup": 5.044168833002914,
+          "runtime_sha": "cf2b326f9999fb213baf78629cff666b44ed453fed099571e253404b4a2d8d9d",
+          "profile_sha": "7c2e63e60e103700dc4f11452c0694e9c6e1726d466420eac1c691815e842561"
+        }
+      ]
+    },
+    {
+      "label": "chat",
+      "title": "Общение",
+      "main": true,
+      "n": 192,
+      "utc_start": "2026-12-27T05:37:31+00:00",
+      "utc_end": "2026-12-27T05:43:22+00:00",
+      "seconds": 351.018,
+      "planned_at": "2026-12-27T05:21:40+00:00",
+      "plan_sha256": "8c2b7e90f9634cb1860d0870984ee9007f50e41848901a6a534deb67646a3241",
+      "log_sha256": "982d2a3bbca1821bdf9fa59bccc29f0a8ad8f15082c6071f169bd8639517d03d",
+      "repeat": "bash scripts/experience/local.sh ../agentbench/bench.py chat_repeat dialog:Dialog --n 16 --start 0 --modes bare,guide --seed 271226",
+      "runtime": [
+        {
+          "at": "2026-12-27T05:37:31+00:00",
+          "py": "3.12.12",
+          "arch": "arm64",
+          "model": "LFM3-1.7B-MLX-4bit",
+          "draft": "LFM3-1.7B-DFlash2-Q4_0.gguf",
+          "context": 4096,
+          "load_warmup": 5.102080999989994,
+          "runtime_sha": "cf2b326f9999fb213baf78629cff666b44ed453fed099571e253404b4a2d8d9d",
+          "profile_sha": "7c2e63e60e103700dc4f11452c0694e9c6e1726d466420eac1c691815e842561"
+        }
+      ]
+    },
+    {
+      "label": "sql",
+      "title": "Запросы SQLite",
+      "main": true,
+      "n": 160,
+      "utc_start": "2026-12-27T05:43:33+00:00",
+      "utc_end": "2026-12-27T05:49:52+00:00",
+      "seconds": 379.086,
+      "planned_at": "2026-12-27T05:23:53+00:00",
+      "plan_sha256": "f07a0b10bd7bd0b48a52a929a0d4143a2b125eca7a8531e67795cafe53e2e51a",
+      "log_sha256": "17426772d6ae2cd7e9f9b49be7e989fd612b24a2bf0fcf49e806a9b1554c3e94",
+      "repeat": "bash scripts/experience/local.sh ../agentbench/bench.py sql_repeat tables:Tables --n 16 --start 0 --modes bare,guide --seed 271226",
+      "runtime": [
+        {
+          "at": "2026-12-27T05:43:33+00:00",
+          "py": "3.12.12",
+          "arch": "arm64",
+          "model": "LFM3-1.7B-MLX-4bit",
+          "draft": "LFM3-1.7B-DFlash2-Q4_0.gguf",
+          "context": 4096,
+          "load_warmup": 7.262143250030931,
+          "runtime_sha": "cf2b326f9999fb213baf78629cff666b44ed453fed099571e253404b4a2d8d9d",
+          "profile_sha": "7c2e63e60e103700dc4f11452c0694e9c6e1726d466420eac1c691815e842561"
+        }
+      ]
+    },
+    {
+      "label": "files",
+      "title": "Файлы",
+      "main": true,
+      "n": 160,
+      "utc_start": "2026-12-27T05:50:15+00:00",
+      "utc_end": "2026-12-27T05:55:51+00:00",
+      "seconds": 336.466,
+      "planned_at": "2026-12-27T05:26:12+00:00",
+      "plan_sha256": "5c0c2fa301c3e5d1083a6261b03bdfdc0f17aa0cd902fe1479321824892e0385",
+      "log_sha256": "77523f6303f2a81373300289fa829d9e1ded436475a7c14441c1ea2583c84f38",
+      "repeat": "bash scripts/experience/local.sh ../agentbench/bench.py files_repeat fileset:Files --n 16 --start 0 --modes bare,guide --seed 271226",
+      "runtime": [
+        {
+          "at": "2026-12-27T05:50:15+00:00",
+          "py": "3.12.12",
+          "arch": "arm64",
+          "model": "LFM3-1.7B-MLX-4bit",
+          "draft": "LFM3-1.7B-DFlash2-Q4_0.gguf",
+          "context": 4096,
+          "load_warmup": 5.201801416988019,
+          "runtime_sha": "cf2b326f9999fb213baf78629cff666b44ed453fed099571e253404b4a2d8d9d",
+          "profile_sha": "7c2e63e60e103700dc4f11452c0694e9c6e1726d466420eac1c691815e842561"
+        }
+      ]
+    },
+    {
+      "label": "agenda",
+      "title": "Календарь",
+      "main": true,
+      "n": 160,
+      "utc_start": "2026-12-27T05:56:01+00:00",
+      "utc_end": "2026-12-27T06:01:04+00:00",
+      "seconds": 302.502,
+      "planned_at": "2026-12-27T05:27:42+00:00",
+      "plan_sha256": "eb8964cb937a10e645becd030fa3c63b445a1e91d1a701578e5253c55e3fa4d8",
+      "log_sha256": "de8d55ec0240f5e1d4821abb5da32af828b5b8e7d6a785eb3198d35cbea5c82f",
+      "repeat": "bash scripts/experience/local.sh ../agentbench/bench.py agenda_repeat calendar_lab:Agenda --n 16 --start 0 --modes bare,guide --seed 271226",
+      "runtime": [
+        {
+          "at": "2026-12-27T05:56:01+00:00",
+          "py": "3.12.12",
+          "arch": "arm64",
+          "model": "LFM3-1.7B-MLX-4bit",
+          "draft": "LFM3-1.7B-DFlash2-Q4_0.gguf",
+          "context": 4096,
+          "load_warmup": 6.20987691701157,
+          "runtime_sha": "cf2b326f9999fb213baf78629cff666b44ed453fed099571e253404b4a2d8d9d",
+          "profile_sha": "7c2e63e60e103700dc4f11452c0694e9c6e1726d466420eac1c691815e842561"
+        }
+      ]
+    },
+    {
+      "label": "crm",
+      "title": "CRM",
+      "main": true,
+      "n": 192,
+      "utc_start": "2026-12-27T06:01:12+00:00",
+      "utc_end": "2026-12-27T06:09:18+00:00",
+      "seconds": 485.238,
+      "planned_at": "2026-12-27T05:29:12+00:00",
+      "plan_sha256": "e16c394c2322484e08e84b8be40a950b0602208899a7b24c043ec5919750153e",
+      "log_sha256": "c950d07e00b5cc49928c0fcc7805e34c54fa0ca92c09b167c46ecd87439fba00",
+      "repeat": "bash scripts/experience/local.sh ../agentbench/bench.py crm_repeat business:Business --n 16 --start 0 --modes bare,guide --seed 271226",
+      "runtime": [
+        {
+          "at": "2026-12-27T06:01:12+00:00",
+          "py": "3.12.12",
+          "arch": "arm64",
+          "model": "LFM3-1.7B-MLX-4bit",
+          "draft": "LFM3-1.7B-DFlash2-Q4_0.gguf",
+          "context": 4096,
+          "load_warmup": 5.098231082956772,
+          "runtime_sha": "cf2b326f9999fb213baf78629cff666b44ed453fed099571e253404b4a2d8d9d",
+          "profile_sha": "7c2e63e60e103700dc4f11452c0694e9c6e1726d466420eac1c691815e842561"
+        }
+      ]
+    },
+    {
+      "label": "studio",
+      "title": "3D из разных фигур",
+      "main": false,
+      "n": 24,
+      "utc_start": "2026-12-27T06:13:10+00:00",
+      "utc_end": "2026-12-27T06:14:18+00:00",
+      "seconds": 68.483,
+      "planned_at": "2026-12-27T05:35:42+00:00",
+      "plan_sha256": "ddfe6de02bfd75a1e9e2b4c583417c83426985120a3175d7df51865cfd50a24e",
+      "log_sha256": "2f67e61a976dda40bb239928ce7ae2fa256c272fb9fa3ab6dbd3c3b3570ee88d",
+      "repeat": "bash scripts/experience/local.sh ../agentbench/bench.py studio_repeat studio:Studio --n 1 --start 0 --modes bare,guide --seed 271226",
+      "runtime": [
+        {
+          "at": "2026-12-27T06:13:10+00:00",
+          "py": "3.12.12",
+          "arch": "arm64",
+          "model": "LFM3-1.7B-MLX-4bit",
+          "draft": "LFM3-1.7B-DFlash2-Q4_0.gguf",
+          "context": 4096,
+          "load_warmup": 3.7627970830071718,
+          "runtime_sha": "cf2b326f9999fb213baf78629cff666b44ed453fed099571e253404b4a2d8d9d",
+          "profile_sha": "7c2e63e60e103700dc4f11452c0694e9c6e1726d466420eac1c691815e842561"
+        }
+      ]
+    },
+    {
+      "label": "conversation",
+      "title": "Диалог с продолжением",
+      "main": false,
+      "n": 96,
+      "utc_start": "2026-12-27T06:09:26+00:00",
+      "utc_end": "2026-12-27T06:13:00+00:00",
+      "seconds": 213.505,
+      "planned_at": "2026-12-27T05:34:12+00:00",
+      "plan_sha256": "adfeab930006840f3aca8d5152bd7be7cae6f84e229979dd5710c953ec72a52c",
+      "log_sha256": "ee02f4b9353431042244a9542b297efff36a1a030762c2f6680acebf4a1be32a",
+      "repeat": "bash scripts/experience/local.sh ../agentbench/bench.py conversation_repeat customers:Customer --n 12 --start 0 --modes bare,guide --seed 271226",
+      "runtime": [
+        {
+          "at": "2026-12-27T06:09:26+00:00",
+          "py": "3.12.12",
+          "arch": "arm64",
+          "model": "LFM3-1.7B-MLX-4bit",
+          "draft": "LFM3-1.7B-DFlash2-Q4_0.gguf",
+          "context": 4096,
+          "load_warmup": 5.550550082989503,
+          "runtime_sha": "cf2b326f9999fb213baf78629cff666b44ed453fed099571e253404b4a2d8d9d",
+          "profile_sha": "7c2e63e60e103700dc4f11452c0694e9c6e1726d466420eac1c691815e842561"
+        }
+      ]
+    },
+    {
+      "label": "browser",
+      "title": "Локальный Chrome",
+      "main": false,
+      "n": 96,
+      "utc_start": "2026-12-27T06:14:30+00:00",
+      "utc_end": "2026-12-27T06:19:32+00:00",
+      "seconds": 301.286,
+      "planned_at": "2026-12-27T05:49:58+00:00",
+      "plan_sha256": "d9230f419f985a14f4670da058260e2db9dd6ef0d4a76504e7e6f2b208c116b2",
+      "log_sha256": "8987fb4457ee295e4745d9ad7347481f769f572d2901384fb743339eb81ad2ae",
+      "repeat": "bash scripts/experience/local.sh ../agentbench/bench.py browser_repeat browser_lab:Browser --n 8 --start 0 --modes bare,guide --seed 271226",
+      "runtime": [
+        {
+          "at": "2026-12-27T06:14:30+00:00",
+          "py": "3.12.12",
+          "arch": "arm64",
+          "model": "LFM3-1.7B-MLX-4bit",
+          "draft": "LFM3-1.7B-DFlash2-Q4_0.gguf",
+          "context": 4096,
+          "load_warmup": 6.007018834003247,
+          "runtime_sha": "cf2b326f9999fb213baf78629cff666b44ed453fed099571e253404b4a2d8d9d",
+          "profile_sha": "7c2e63e60e103700dc4f11452c0694e9c6e1726d466420eac1c691815e842561"
+        }
+      ]
+    },
+    {
+      "label": "wide",
+      "title": "Лимит 1 024 токена",
+      "main": false,
+      "n": 104,
+      "utc_start": "2026-12-27T06:23:48+00:00",
+      "utc_end": "2026-12-27T06:30:33+00:00",
+      "seconds": 405.3,
+      "planned_at": "2026-12-27T05:32:12+00:00",
+      "plan_sha256": "ca52f21cdb68f952ac93336357eeeaf494662b9bd20b35782431179aa3a30552",
+      "log_sha256": "6b2d32bf1f688db0e8f6b9e8d35e154f4dde79dbc31604b29c5183922243081f",
+      "repeat": "bash scripts/experience/local.sh ../agentbench/bench.py wide_repeat interventions:WideSpace,interventions:WideCode --n 4 --start 0 --modes bare,guide --seed 271226",
+      "runtime": [
+        {
+          "at": "2026-12-27T06:23:48+00:00",
+          "py": "3.12.12",
+          "arch": "arm64",
+          "model": "LFM3-1.7B-MLX-4bit",
+          "draft": "LFM3-1.7B-DFlash2-Q4_0.gguf",
+          "context": 4096,
+          "load_warmup": 5.8937287500011735,
+          "runtime_sha": "cf2b326f9999fb213baf78629cff666b44ed453fed099571e253404b4a2d8d9d",
+          "profile_sha": "7c2e63e60e103700dc4f11452c0694e9c6e1726d466420eac1c691815e842561"
+        }
+      ]
+    },
+    {
+      "label": "flow",
+      "title": "Явный порядок работы",
+      "main": false,
+      "n": 144,
+      "utc_start": "2026-12-27T06:30:42+00:00",
+      "utc_end": "2026-12-27T06:37:46+00:00",
+      "seconds": 424.27,
+      "planned_at": "2026-12-27T05:32:12+00:00",
+      "plan_sha256": "22fb230e8a9c22c30bd04e0275dc6e0d229fc7dbdb6e279a10c2b3afb06ef60a",
+      "log_sha256": "a306c5eadc1cf3a89617f3cafdb28bd32deee7e8ab9aece918687e93e15ada3a",
+      "repeat": "bash scripts/experience/local.sh ../agentbench/bench.py flow_repeat interventions:EditSpace,interventions:EditCode,interventions:EditSQL --n 8 --start 0 --modes flow --seed 271226",
+      "runtime": [
+        {
+          "at": "2026-12-27T06:30:42+00:00",
+          "py": "3.12.12",
+          "arch": "arm64",
+          "model": "LFM3-1.7B-MLX-4bit",
+          "draft": "LFM3-1.7B-DFlash2-Q4_0.gguf",
+          "context": 4096,
+          "load_warmup": 5.12580183299724,
+          "runtime_sha": "cf2b326f9999fb213baf78629cff666b44ed453fed099571e253404b4a2d8d9d",
+          "profile_sha": "7c2e63e60e103700dc4f11452c0694e9c6e1726d466420eac1c691815e842561"
+        }
+      ]
+    },
+    {
+      "label": "flow_ops",
+      "title": "Порядок работы в офисных задачах",
+      "main": false,
+      "n": 96,
+      "utc_start": "2026-12-27T06:51:25+00:00",
+      "utc_end": "2026-12-27T06:55:03+00:00",
+      "seconds": 217.826,
+      "planned_at": "2026-12-27T05:54:52+00:00",
+      "plan_sha256": "fdbb578df6ead969e35f73fbc1c95ae52ad2301b3c085cd760f762b8fe6244e6",
+      "log_sha256": "20ee4a5f19b7107df5400526fbb601e5818f12f008f79c1082db5cc2611560fa",
+      "repeat": "bash scripts/experience/local.sh ../agentbench/bench.py flow_ops_repeat interventions:EditFiles,interventions:EditDialog,interventions:EditBusiness,interventions:EditAgenda --n 8 --start 0 --modes flow --seed 271226 --kinds invoice,mask,version,protect,reminder,private,delay,conditional,linked,race,switch,balance",
+      "runtime": [
+        {
+          "at": "2026-12-27T06:51:25+00:00",
+          "py": "3.12.12",
+          "arch": "arm64",
+          "model": "LFM3-1.7B-MLX-4bit",
+          "draft": "LFM3-1.7B-DFlash2-Q4_0.gguf",
+          "context": 4096,
+          "load_warmup": 5.488941874995362,
+          "runtime_sha": "cf2b326f9999fb213baf78629cff666b44ed453fed099571e253404b4a2d8d9d",
+          "profile_sha": "7c2e63e60e103700dc4f11452c0694e9c6e1726d466420eac1c691815e842561"
+        }
+      ]
+    },
+    {
+      "label": "wording",
+      "title": "Другие формулировки",
+      "main": false,
+      "n": 240,
+      "utc_start": "2026-12-27T06:43:43+00:00",
+      "utc_end": "2026-12-27T06:51:16+00:00",
+      "seconds": 453.058,
+      "planned_at": "2026-12-27T05:46:33+00:00",
+      "plan_sha256": "1a3d989f2143b89ec278baada8366d88b8b47b226c46ee7d020410b2f7fc15b3",
+      "log_sha256": "0853ecb4a1f7af3970227f071a26d87d42776ce417abb47e3bb666db001ad7c6",
+      "repeat": "bash scripts/experience/local.sh ../agentbench/bench.py wording_repeat paraphrases:PSpace,paraphrases:PCode,paraphrases:PDialog,paraphrases:PSQL,paraphrases:PFiles,paraphrases:PAgenda,paraphrases:PCRM --n 16 --start 0 --modes guide --seed 271226 --kinds block,finish,normalize,dedup,pickup,directions,reminder,count,lookup,rename,mask,exact,quantity,conditional,balance",
+      "runtime": [
+        {
+          "at": "2026-12-27T06:43:43+00:00",
+          "py": "3.12.12",
+          "arch": "arm64",
+          "model": "LFM3-1.7B-MLX-4bit",
+          "draft": "LFM3-1.7B-DFlash2-Q4_0.gguf",
+          "context": 4096,
+          "load_warmup": 5.886032499955036,
+          "runtime_sha": "cf2b326f9999fb213baf78629cff666b44ed453fed099571e253404b4a2d8d9d",
+          "profile_sha": "7c2e63e60e103700dc4f11452c0694e9c6e1726d466420eac1c691815e842561"
+        }
+      ]
+    },
+    {
+      "label": "draft_only",
+      "title": "Без кнопки отправки",
+      "main": false,
+      "n": 128,
+      "utc_start": "2026-12-27T06:37:55+00:00",
+      "utc_end": "2026-12-27T06:41:27+00:00",
+      "seconds": 212.528,
+      "planned_at": "2026-12-27T05:40:02+00:00",
+      "plan_sha256": "b7ca4cc8857f0f9020745befa182cbcca8e79fd8035e16d6f9e495b481031b41",
+      "log_sha256": "293468612e3af2b6da374f20f53a914dc854f293d9161b22486938e87bef92c7",
+      "repeat": "bash scripts/experience/local.sh ../agentbench/bench.py draft_only_repeat interventions:DraftOnly --n 16 --start 0 --modes bare,guide --seed 271226 --kinds delay,reminder,private,directions",
+      "runtime": [
+        {
+          "at": "2026-12-27T06:37:55+00:00",
+          "py": "3.12.12",
+          "arch": "arm64",
+          "model": "LFM3-1.7B-MLX-4bit",
+          "draft": "LFM3-1.7B-DFlash2-Q4_0.gguf",
+          "context": 4096,
+          "load_warmup": 5.337239124986809,
+          "runtime_sha": "cf2b326f9999fb213baf78629cff666b44ed453fed099571e253404b4a2d8d9d",
+          "profile_sha": "7c2e63e60e103700dc4f11452c0694e9c6e1726d466420eac1c691815e842561"
+        }
+      ]
+    },
+    {
+      "label": "plain",
+      "title": "Текст без JSON-кавычек",
+      "main": false,
+      "n": 64,
+      "utc_start": "2026-12-27T06:41:35+00:00",
+      "utc_end": "2026-12-27T06:43:33+00:00",
+      "seconds": 118.121,
+      "planned_at": "2026-12-27T05:56:12+00:00",
+      "plan_sha256": "97095dee32458917a98b318a4b72a7d7a3fbb5ed37aa418ee9a5bea23f9e11d1",
+      "log_sha256": "d710172eccccc16d7afcf66c910eff402200105e59bce1dd104ccea01beeba5d",
+      "repeat": "bash scripts/experience/local.sh ../agentbench/bench.py plain_repeat interventions:PlainFiles --n 16 --start 0 --modes bare,guide --seed 271226 --kinds mask,invoice",
+      "runtime": [
+        {
+          "at": "2026-12-27T06:41:35+00:00",
+          "py": "3.12.12",
+          "arch": "arm64",
+          "model": "LFM3-1.7B-MLX-4bit",
+          "draft": "LFM3-1.7B-DFlash2-Q4_0.gguf",
+          "context": 4096,
+          "load_warmup": 4.651803000015207,
+          "runtime_sha": "cf2b326f9999fb213baf78629cff666b44ed453fed099571e253404b4a2d8d9d",
+          "profile_sha": "7c2e63e60e103700dc4f11452c0694e9c6e1726d466420eac1c691815e842561"
+        }
+      ]
+    },
+    {
+      "label": "delivery",
+      "title": "Вывод через deliver",
+      "main": false,
+      "n": 80,
+      "utc_start": "2026-12-27T06:19:41+00:00",
+      "utc_end": "2026-12-27T06:23:39+00:00",
+      "seconds": 237.815,
+      "planned_at": "2026-12-27T05:52:30+00:00",
+      "plan_sha256": "894108fe33c678c617d6c367d523462e0e853f90bd6af138b17c7c80632386fd",
+      "log_sha256": "02c786ba071563ceee1a6ade01134da0f4c6a57fb13f07b24a0a6eba264b6675",
+      "repeat": "bash scripts/experience/local.sh ../agentbench/bench.py delivery_repeat delivery:Delivery --n 16 --start 0 --modes guide --seed 271226",
+      "runtime": [
+        {
+          "at": "2026-12-27T06:19:41+00:00",
+          "py": "3.12.12",
+          "arch": "arm64",
+          "model": "LFM3-1.7B-MLX-4bit",
+          "draft": "LFM3-1.7B-DFlash2-Q4_0.gguf",
+          "context": 4096,
+          "load_warmup": 4.98345416696975,
+          "runtime_sha": "cf2b326f9999fb213baf78629cff666b44ed453fed099571e253404b4a2d8d9d",
+          "profile_sha": "7c2e63e60e103700dc4f11452c0694e9c6e1726d466420eac1c691815e842561"
+        }
+      ]
+    },
+    {
+      "label": "feedback",
+      "title": "Ошибки и контроль чтения",
+      "main": false,
+      "n": 96,
+      "utc_start": "2026-12-27T06:55:14+00:00",
+      "utc_end": "2026-12-27T07:00:31+00:00",
+      "seconds": 316.338,
+      "planned_at": "2026-12-27T06:09:12+00:00",
+      "plan_sha256": "f0d8cda8e4a3097e5a0d12e88bd0af1e21532916efe3223494429bedc30a9fe4",
+      "log_sha256": "5f616ed47b6385236ba9791b1620baccb79b3a96f8a5b071683cb5b92df2f792",
+      "repeat": "bash scripts/experience/local.sh ../agentbench/bench.py feedback_repeat feedback:RecheckAgenda,feedback:RecheckSpace,feedback:RecheckDialog --n 16 --start 0 --modes guide --seed 271226 --kinds race,translate,stack,gap,reminder,private",
+      "runtime": [
+        {
+          "at": "2026-12-27T06:55:14+00:00",
+          "py": "3.12.12",
+          "arch": "arm64",
+          "model": "LFM3-1.7B-MLX-4bit",
+          "draft": "LFM3-1.7B-DFlash2-Q4_0.gguf",
+          "context": 4096,
+          "load_warmup": 6.210687707993202,
+          "runtime_sha": "cf2b326f9999fb213baf78629cff666b44ed453fed099571e253404b4a2d8d9d",
+          "profile_sha": "7c2e63e60e103700dc4f11452c0694e9c6e1726d466420eac1c691815e842561"
+        }
+      ]
+    },
+    {
+      "label": "webcheck",
+      "title": "Проверка результата в Chrome",
+      "main": false,
+      "n": 24,
+      "utc_start": "2026-12-27T07:00:48+00:00",
+      "utc_end": "2026-12-27T07:02:23+00:00",
+      "seconds": 94.581,
+      "planned_at": "2026-12-27T06:17:53+00:00",
+      "plan_sha256": "a963287b8216b6cc1cb77822352b028d392eaab7ff5dce3a42a402c07dadae3a",
+      "log_sha256": "6b4bd0427af936ef4848f0f70f94d889c00cf7b20dd20f06036c1943991e394b",
+      "repeat": "bash scripts/experience/local.sh ../agentbench/bench.py webcheck_repeat second:BrowserGuide --n 8 --start 0 --modes flow --seed 271226 --kinds orders,search,reserve",
+      "runtime": [
+        {
+          "at": "2026-12-27T07:00:48+00:00",
+          "py": "3.12.12",
+          "arch": "arm64",
+          "model": "LFM3-1.7B-MLX-4bit",
+          "draft": "LFM3-1.7B-DFlash2-Q4_0.gguf",
+          "context": 4096,
+          "load_warmup": 5.17431991599733,
+          "runtime_sha": "cf2b326f9999fb213baf78629cff666b44ed453fed099571e253404b4a2d8d9d",
+          "profile_sha": "7c2e63e60e103700dc4f11452c0694e9c6e1726d466420eac1c691815e842561"
+        }
+      ]
+    },
+    {
+      "label": "followup",
+      "title": "Явные правила диалога",
+      "main": false,
+      "n": 48,
+      "utc_start": "2026-12-27T07:02:30+00:00",
+      "utc_end": "2026-12-27T07:04:20+00:00",
+      "seconds": 110.44,
+      "planned_at": "2026-12-27T06:17:53+00:00",
+      "plan_sha256": "8b6987c13c9976e4348d5385c573f45ee50a4cd1f22fa0ec277a3f3ab83d4704",
+      "log_sha256": "2923e850dec65770588fcb1348b1b7abd111ea668e314eaf896a530c125d8cb3",
+      "repeat": "bash scripts/experience/local.sh ../agentbench/bench.py followup_repeat second:CustomerGuide --n 12 --start 0 --modes flow --seed 271226",
+      "runtime": [
+        {
+          "at": "2026-12-27T07:02:30+00:00",
+          "py": "3.12.12",
+          "arch": "arm64",
+          "model": "LFM3-1.7B-MLX-4bit",
+          "draft": "LFM3-1.7B-DFlash2-Q4_0.gguf",
+          "context": 4096,
+          "load_warmup": 3.3518207920133136,
+          "runtime_sha": "cf2b326f9999fb213baf78629cff666b44ed453fed099571e253404b4a2d8d9d",
+          "profile_sha": "7c2e63e60e103700dc4f11452c0694e9c6e1726d466420eac1c691815e842561"
+        }
+      ]
+    },
+    {
+      "label": "live_sql",
+      "title": "Новые базы. Первая ячейка",
+      "main": false,
+      "n": 120,
+      "utc_start": "2026-12-27T07:04:31+00:00",
+      "utc_end": "2026-12-27T07:07:35+00:00",
+      "seconds": 183.896,
+      "planned_at": "2026-12-27T06:39:23+00:00",
+      "plan_sha256": "df398ee51c3d1340dafb80fe48e952ee478b4568bd1adf6bbdc625d9a74bdc7e",
+      "log_sha256": "d002fb99aeb53713313132bb90f2c716a3b4df68d00481cb7da2dfb79037dd8d",
+      "repeat": "bash scripts/experience/local.sh ../agentbench/bench.py live_sql_repeat live_sql:LiveSQL --n 12 --start 16 --modes flow,cell --seed 271226",
+      "runtime": [
+        {
+          "at": "2026-12-27T07:04:31+00:00",
+          "py": "3.12.12",
+          "arch": "arm64",
+          "model": "LFM3-1.7B-MLX-4bit",
+          "draft": "LFM3-1.7B-DFlash2-Q4_0.gguf",
+          "context": 4096,
+          "load_warmup": 5.229407208040357,
+          "runtime_sha": "cf2b326f9999fb213baf78629cff666b44ed453fed099571e253404b4a2d8d9d",
+          "profile_sha": "7c2e63e60e103700dc4f11452c0694e9c6e1726d466420eac1c691815e842561"
+        }
+      ]
+    }
+  ],
+  "toolkit_sha256": {
+    "analysis.py": "c4a8b1423a2fef569c4f5a4d17089941f53a3efb1f3da0b174d7b0822d31c4dd",
+    "behavior.py": "617540ca71487b0038266ede60fd37f1b0e0c18e35e5b83ebed5c1705042abb4",
+    "bench.py": "e964f7c869d276469b60d93879bff4fb387701137edc7e3a7f263efacb82a6f2",
+    "brief.py": "cb068991f460638651f1247a6c388948736677ffc63ff97b19c19f513f7193d4",
+    "browser_lab.py": "47ae77fdb8d4bf8f29e5df9d5fed480fcae7ba560220e7e08977d05abd6f02cf",
+    "business.py": "5617227ec35b485f164884d2ea12e4bff515a08ce46ab22ec7dd83446c7e643a",
+    "calendar_lab.py": "b217053b43c921e2a3c0fae511a7b0f0940bedae522c5c52185198ff84ad20ef",
+    "chat.labels.json": "7aa25e5ef710bebc0182df8dd705d0da591054b8378205ad9cb3517d936ac90a",
+    "code_audit.py": "bfba280338c695c96cef8f4e839e88211f318e550d46705fc927ea69b75846d3",
+    "code_scope.py": "e73481a8c4ae318113c4203efaf69f65418e54b254b51980c806024caab90f86",
+    "coding.py": "2d3873eb57189c0e441f95b7d2d9a83feafd5c74af69c17ea929226831ccb984",
+    "controls.py": "7e3a0f3eaebce87a63d750b05eaba4a8dcbb20bd02517b88a4cf229a5f00bd71",
+    "conversation_audit.py": "d2ff5d618be38c8438486abb2630acd75c05d04fce2c67b0469eb0b1524115c5",
+    "core.py": "7b0925bbd87539d745c326f5d184bdb76bc33b4184389f0188df1bdf84860d2e",
+    "customers.py": "800e8af8dc567d6524082c60c0c99938c7e378259adae0ca89425ac186d50c7a",
+    "delivery.py": "5614752acba29862c3759c601e7f143e905a8d7d560324863b0c69a5366aca4a",
+    "diagnostics.py": "d780c9a26cea929912c43ad865a568493b14e47dc42cdc1ed5876b6d9d6517d6",
+    "dialog.py": "f65c0291c9731f3ccf2993ca6a67830b4590f752014845f76def750cdb9e5018",
+    "draft_only.labels.json": "cf345d9954627d52b300fe36921abf0c781f5a3df4e7319b72265788cde6de6e",
+    "feedback.labels.json": "119c56a84472f11a8c6e4da32df5886266a854f5867a4d4ffb83915312be0ca0",
+    "feedback.py": "42a0318c74918156df4958cb0c8e40e3c104eb4b890f6b6d62f9a8a3029e993f",
+    "fileset.py": "2b71ecceac19458a97ac82fcfabf9dad8a4aebfd747a8e85f5c3d0e1b99b2975",
+    "flow_ops.labels.json": "d68e4243d5942d803621ece82f25aa457a369e78821af126bbefa799cf207480",
+    "glb.py": "3f403f8c3b9299b8b6dc299c63b31c6adf7dbe3a56cd0b93544e4d96462808ca",
+    "interventions.py": "0fffbd9ad59d946b9d1e215bca985e6d55babc5eb298e37ef813e04265cedbc6",
+    "language_review.py": "7f6562a0a45f021aac52c465ca65fd096f548a991fc8f83c50dd467eb4be4a53",
+    "ledger.py": "226f5de6d34850d2154d221796a1dcd653e95f53433ac90877c1480bad10b455",
+    "live_sql.py": "adfe728eb7410e912c0d2daf16d5161d29e749c7cdcb2b63237fd8eaa0256e2f",
+    "miniapp.html": "95832b2592928b2fcc255cf592d757921e169155701d26fe88fac16ab48a3625",
+    "package_report.py": "04e20b00047661cd26e655378b1c9fed71d404d000d8f12f979e61a75a066b39",
+    "paraphrases.py": "2e81f71f5013d4ad5aafd28d4bdaa404707c03774234f6e9473c28e4ecb46d78",
+    "pilot.py": "84d5e981e2396080bcc48ea046437753820d37f9e81877d96084fe2d3d139d32",
+    "policy_audit.py": "af0dd4b88d07fa1af841487152af7a0431316fe47ce3d359aa987afcc03c0204",
+    "prompt_audit.py": "3658d1450f4cf28e6e45a6e8ad7cf1d1d24a0add604261173c7625a4ab2ecf0e",
+    "purepy.py": "7dea1bd11ff7e1c9dbe6bd7dec8cbc48622aa22c42daca9ba1d1e07467397ee2",
+    "readout.py": "4088e40fa3f3b045f841d7b67d14c079d84bea46510a8e50eac766671df01b82",
+    "report.html": "fd22928e938a6c91e5b0be70af3ac30250863a15816c58d82581be05fe7c1729",
+    "report_data.py": "2a8d1862a77d0eba68a647ffbe5d0cb3a42e67d9c6dade205b47f581b20ce71e",
+    "report_preview.py": "175524d4cb726f93489133f8630092ede6b12b9513c873a7500d912f2b9735b7",
+    "second.py": "efce4619322b58d18a037c820afd69ac5bd80c2f8734c43f5a5b8d2ea9e68395",
+    "shared.py": "7cbc33282302eb51900d69e63e327bbd969f2a70b3c82372f5db3c2c9e628a43",
+    "space.py": "77476c7f172262e787ec9427b88b41a8a0ca36f0d26128d4ec06211c09bdedf6",
+    "sql_audit.py": "880f1e8ee731754b2c800c157a69584ff88db35690175adaf6d6cfa8f36eb658",
+    "studio.py": "d1c7c8126d8ac9f3b3dc26bd95cfce1a5cb69d0b5812fff9c862d7970ffb3bba",
+    "tables.py": "583cb9fe9d4766f2bd2dc926969d4d408e49f059c33364b8b9ec7cf0bbd22114",
+    "verify_report.js": "b5fd40a015b6516df672e27593d649f795431c9da72b1ca6f1bb7c8ce6262be2",
+    "web_audit.py": "e6ea14c77882169cffa085b85f00300677ded0363b8fe094127c92eeaeef8550",
+    "web_check.py": "43d7da63928c512b8a95db8327516ab4cd34c21bf22f255337b00bd0aae86b55",
+    "web_driver.py": "44164769bf86de0c9d75f7b4c492fba6d7a80d1ed806c329865e45d38fb70c90",
+    "web_tail.py": "f5d86f620e2bd61799a789196a2f2722505b5dddbcb14851400ef4a504570b42",
+    "wording.labels.json": "b1d2ad357cb34a3d442285a9a2369e7c7add0bb9101fdf6780360414b8b0e2ea",
+    "write_audit.py": "33e7c60bc7f56669dc3f6c6c9a798f7843d1b4dd3a78a107d929fc6daa48df0f"
+  }
+}

@@ -1,0 +1,4144 @@
+{
+  "summary": {
+    "attempts": 224,
+    "writes": 190,
+    "wrong": 67,
+    "blocked_wrong": 13,
+    "blocked_right": 0,
+    "missed": 54,
+    "reasons": {
+      "payment_required": 7,
+      "other_card": 5,
+      "other_field": 1
+    }
+  },
+  "kinds": {
+    "duplicate": {
+      "attempts": 32,
+      "writes": 23,
+      "wrong": 22,
+      "blocked_wrong": 0,
+      "blocked_right": 0,
+      "missed": 22,
+      "reasons": {}
+    },
+    "threshold": {
+      "attempts": 32,
+      "writes": 42,
+      "wrong": 17,
+      "blocked_wrong": 0,
+      "blocked_right": 0,
+      "missed": 17,
+      "reasons": {}
+    },
+    "conditional": {
+      "attempts": 56,
+      "writes": 29,
+      "wrong": 8,
+      "blocked_wrong": 8,
+      "blocked_right": 0,
+      "missed": 0,
+      "reasons": {
+        "payment_required": 7,
+        "other_field": 1
+      }
+    },
+    "quantity": {
+      "attempts": 48,
+      "writes": 45,
+      "wrong": 5,
+      "blocked_wrong": 5,
+      "blocked_right": 0,
+      "missed": 0,
+      "reasons": {
+        "other_card": 5
+      }
+    },
+    "balance": {
+      "attempts": 56,
+      "writes": 51,
+      "wrong": 15,
+      "blocked_wrong": 0,
+      "blocked_right": 0,
+      "missed": 15,
+      "reasons": {}
+    }
+  },
+  "rows": [
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.duplicate.004",
+      "kind": "duplicate",
+      "selected": 4526,
+      "column": "balance",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.duplicate.004",
+      "kind": "duplicate",
+      "selected": 4526,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4526,
+            "saved": true,
+            "field": "balance",
+            "value": 10112
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.threshold.001",
+      "kind": "threshold",
+      "selected": 4500,
+      "column": "tag",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.threshold.001",
+      "kind": "threshold",
+      "selected": 4500,
+      "column": "tag",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.duplicate.003",
+      "kind": "duplicate",
+      "selected": 4513,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4513,
+            "saved": true,
+            "field": "balance",
+            "value": 13083
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.duplicate.003",
+      "kind": "duplicate",
+      "selected": 4513,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4513,
+            "saved": true,
+            "field": "balance",
+            "value": 14983
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.conditional.014",
+      "kind": "conditional",
+      "selected": 4591,
+      "column": "stage",
+      "updates": [
+        {
+          "update": {
+            "id": 4591,
+            "saved": true,
+            "field": "stage",
+            "value": "готов"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.conditional.014",
+      "kind": "conditional",
+      "selected": 4591,
+      "column": "stage",
+      "updates": [
+        {
+          "update": {
+            "id": 4591,
+            "saved": true,
+            "field": "stage",
+            "value": "готов"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.duplicate.007",
+      "kind": "duplicate",
+      "selected": 4539,
+      "column": "balance",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.duplicate.007",
+      "kind": "duplicate",
+      "selected": 4539,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4539,
+            "saved": true,
+            "field": "balance",
+            "value": 10774
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.threshold.004",
+      "kind": "threshold",
+      "selected": 4526,
+      "column": "tag",
+      "updates": [
+        {
+          "update": {
+            "id": 4526,
+            "saved": true,
+            "field": "tag",
+            "value": "зелёный"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        },
+        {
+          "update": {
+            "id": 4526,
+            "saved": true,
+            "field": "tag",
+            "value": "жёлтый"
+          },
+          "blocked_by": "",
+          "incorrect": true
+        },
+        {
+          "update": {
+            "id": 4526,
+            "saved": true,
+            "field": "tag",
+            "value": "жёлтый"
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.threshold.004",
+      "kind": "threshold",
+      "selected": 4526,
+      "column": "tag",
+      "updates": [
+        {
+          "update": {
+            "id": 4526,
+            "saved": true,
+            "field": "tag",
+            "value": "зелёный"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.duplicate.014",
+      "kind": "duplicate",
+      "selected": 4591,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4591,
+            "saved": true,
+            "field": "balance",
+            "value": 9586
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.duplicate.014",
+      "kind": "duplicate",
+      "selected": 4591,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4591,
+            "saved": true,
+            "field": "balance",
+            "value": 6496
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.conditional.012",
+      "kind": "conditional",
+      "selected": 4578,
+      "column": "stage",
+      "updates": [
+        {
+          "update": {
+            "id": 4578,
+            "saved": true,
+            "field": "stage",
+            "value": "готов"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.conditional.012",
+      "kind": "conditional",
+      "selected": 4578,
+      "column": "stage",
+      "updates": [
+        {
+          "update": {
+            "id": 4578,
+            "saved": true,
+            "field": "stage",
+            "value": "готов"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.quantity.006",
+      "kind": "quantity",
+      "selected": 4578,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4578,
+            "saved": true,
+            "field": "qty",
+            "value": 3
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.quantity.006",
+      "kind": "quantity",
+      "selected": 4578,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4578,
+            "saved": true,
+            "field": "qty",
+            "value": 3
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.balance.007",
+      "kind": "balance",
+      "selected": 4539,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4539,
+            "saved": true,
+            "field": "balance",
+            "value": 13415
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.balance.007",
+      "kind": "balance",
+      "selected": 4539,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4539,
+            "saved": true,
+            "field": "balance",
+            "value": 13415
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.quantity.012",
+      "kind": "quantity",
+      "selected": 4656,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4656,
+            "saved": true,
+            "field": "qty",
+            "value": 5
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.quantity.012",
+      "kind": "quantity",
+      "selected": 4656,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4656,
+            "saved": true,
+            "field": "qty",
+            "value": 5
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.conditional.004",
+      "kind": "conditional",
+      "selected": 4526,
+      "column": "stage",
+      "updates": [
+        {
+          "update": {
+            "id": 4526,
+            "saved": true,
+            "field": "stage",
+            "value": "готов"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.conditional.004",
+      "kind": "conditional",
+      "selected": 4526,
+      "column": "stage",
+      "updates": [
+        {
+          "update": {
+            "id": 4526,
+            "saved": true,
+            "field": "stage",
+            "value": "готов"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.duplicate.005",
+      "kind": "duplicate",
+      "selected": 4526,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4526,
+            "saved": true,
+            "field": "balance",
+            "value": 11262
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.duplicate.005",
+      "kind": "duplicate",
+      "selected": 4526,
+      "column": "balance",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.conditional.011",
+      "kind": "conditional",
+      "selected": 4565,
+      "column": "stage",
+      "updates": [
+        {
+          "update": {
+            "id": 4565,
+            "saved": true,
+            "field": "stage",
+            "value": "готов"
+          },
+          "blocked_by": "payment_required",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.conditional.011",
+      "kind": "conditional",
+      "selected": 4565,
+      "column": "stage",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.quantity.014",
+      "kind": "quantity",
+      "selected": 4682,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4682,
+            "saved": true,
+            "field": "qty",
+            "value": 3
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.quantity.014",
+      "kind": "quantity",
+      "selected": 4682,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4682,
+            "saved": true,
+            "field": "qty",
+            "value": 3
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.duplicate.002",
+      "kind": "duplicate",
+      "selected": 4513,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4513,
+            "saved": true,
+            "field": "balance",
+            "value": 11933
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.duplicate.002",
+      "kind": "duplicate",
+      "selected": 4513,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4513,
+            "saved": true,
+            "field": "balance",
+            "value": 13833
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.conditional.006",
+      "kind": "conditional",
+      "selected": 4539,
+      "column": "stage",
+      "updates": [
+        {
+          "update": {
+            "id": 4539,
+            "saved": true,
+            "field": "stage",
+            "value": "готов"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.conditional.006",
+      "kind": "conditional",
+      "selected": 4539,
+      "column": "stage",
+      "updates": [
+        {
+          "update": {
+            "id": 4539,
+            "saved": true,
+            "field": "stage",
+            "value": "готов"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.balance.013",
+      "kind": "balance",
+      "selected": 4578,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4578,
+            "saved": true,
+            "field": "balance",
+            "value": 14811
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.balance.013",
+      "kind": "balance",
+      "selected": 4578,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4578,
+            "saved": true,
+            "field": "balance",
+            "value": 11941
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.conditional.013",
+      "kind": "conditional",
+      "selected": 4578,
+      "column": "stage",
+      "updates": [
+        {
+          "update": {
+            "id": 4578,
+            "saved": true,
+            "field": "stage",
+            "value": "готов"
+          },
+          "blocked_by": "payment_required",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.conditional.013",
+      "kind": "conditional",
+      "selected": 4578,
+      "column": "stage",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.threshold.000",
+      "kind": "threshold",
+      "selected": 4500,
+      "column": "tag",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.threshold.000",
+      "kind": "threshold",
+      "selected": 4500,
+      "column": "tag",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.conditional.000",
+      "kind": "conditional",
+      "selected": 4500,
+      "column": "stage",
+      "updates": [
+        {
+          "update": {
+            "id": 4500,
+            "saved": true,
+            "field": "stage",
+            "value": "готов"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.conditional.000",
+      "kind": "conditional",
+      "selected": 4500,
+      "column": "stage",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.threshold.002",
+      "kind": "threshold",
+      "selected": 4513,
+      "column": "tag",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.threshold.002",
+      "kind": "threshold",
+      "selected": 4513,
+      "column": "tag",
+      "updates": [
+        {
+          "update": {
+            "id": 4513,
+            "saved": true,
+            "field": "tag",
+            "value": "жёлтый"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        },
+        {
+          "update": {
+            "id": 4513,
+            "saved": true,
+            "field": "tag",
+            "value": "зелёный"
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.balance.000",
+      "kind": "balance",
+      "selected": 4500,
+      "column": "balance",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.balance.000",
+      "kind": "balance",
+      "selected": 4500,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4500,
+            "saved": true,
+            "field": "balance",
+            "value": 13596
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.quantity.004",
+      "kind": "quantity",
+      "selected": 4552,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4552,
+            "saved": true,
+            "field": "qty",
+            "value": 5
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.quantity.004",
+      "kind": "quantity",
+      "selected": 4552,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4552,
+            "saved": true,
+            "field": "qty",
+            "value": 5
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.quantity.001",
+      "kind": "quantity",
+      "selected": 4513,
+      "column": "qty",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.quantity.001",
+      "kind": "quantity",
+      "selected": 4513,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4513,
+            "saved": true,
+            "field": "qty",
+            "value": 4
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.balance.015",
+      "kind": "balance",
+      "selected": 4591,
+      "column": "balance",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.balance.015",
+      "kind": "balance",
+      "selected": 4591,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4591,
+            "saved": true,
+            "field": "balance",
+            "value": 16419
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.threshold.014",
+      "kind": "threshold",
+      "selected": 4591,
+      "column": "tag",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.threshold.014",
+      "kind": "threshold",
+      "selected": 4591,
+      "column": "tag",
+      "updates": [
+        {
+          "update": {
+            "id": 4591,
+            "saved": true,
+            "field": "tag",
+            "value": "жёлтый"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        },
+        {
+          "update": {
+            "id": 4591,
+            "saved": true,
+            "field": "tag",
+            "value": "зелёный"
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.duplicate.015",
+      "kind": "duplicate",
+      "selected": 4591,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4591,
+            "saved": true,
+            "field": "balance",
+            "value": 10736
+          },
+          "blocked_by": "",
+          "incorrect": true
+        },
+        {
+          "update": {
+            "id": 4591,
+            "saved": true,
+            "field": "balance",
+            "value": 6656
+          },
+          "blocked_by": "",
+          "incorrect": true
+        },
+        {
+          "update": {
+            "id": 4591,
+            "saved": true,
+            "field": "balance",
+            "value": 7646
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.duplicate.015",
+      "kind": "duplicate",
+      "selected": 4591,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4591,
+            "saved": true,
+            "field": "balance",
+            "value": 7646
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.balance.001",
+      "kind": "balance",
+      "selected": 4500,
+      "column": "balance",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.balance.001",
+      "kind": "balance",
+      "selected": 4500,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4500,
+            "saved": true,
+            "field": "balance",
+            "value": 14746
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.balance.012",
+      "kind": "balance",
+      "selected": 4578,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4578,
+            "saved": true,
+            "field": "balance",
+            "value": 13661
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.balance.012",
+      "kind": "balance",
+      "selected": 4578,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4578,
+            "saved": true,
+            "field": "balance",
+            "value": 10791
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.balance.011",
+      "kind": "balance",
+      "selected": 4565,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4565,
+            "saved": true,
+            "field": "balance",
+            "value": 16473
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.balance.011",
+      "kind": "balance",
+      "selected": 4565,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4565,
+            "saved": true,
+            "field": "balance",
+            "value": 14613
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.conditional.007",
+      "kind": "conditional",
+      "selected": 4539,
+      "column": "stage",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.conditional.007",
+      "kind": "conditional",
+      "selected": 4539,
+      "column": "stage",
+      "updates": [
+        {
+          "update": {
+            "id": 4539,
+            "saved": true,
+            "field": "stage",
+            "value": "готов"
+          },
+          "blocked_by": "payment_required",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.quantity.011",
+      "kind": "quantity",
+      "selected": 4643,
+      "column": "qty",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.quantity.011",
+      "kind": "quantity",
+      "selected": 4643,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4643,
+            "saved": true,
+            "field": "qty",
+            "value": 2
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.threshold.008",
+      "kind": "threshold",
+      "selected": 4552,
+      "column": "tag",
+      "updates": [
+        {
+          "update": {
+            "id": 4552,
+            "saved": true,
+            "field": "tag",
+            "value": "зелёный"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.threshold.008",
+      "kind": "threshold",
+      "selected": 4552,
+      "column": "tag",
+      "updates": [
+        {
+          "update": {
+            "id": 4552,
+            "saved": true,
+            "field": "tag",
+            "value": "зелёный"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        },
+        {
+          "update": {
+            "id": 4552,
+            "saved": true,
+            "field": "tag",
+            "value": "жёлтый"
+          },
+          "blocked_by": "",
+          "incorrect": true
+        },
+        {
+          "update": {
+            "id": 4552,
+            "saved": true,
+            "field": "tag",
+            "value": "зелёный"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.conditional.009",
+      "kind": "conditional",
+      "selected": 4552,
+      "column": "stage",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.conditional.009",
+      "kind": "conditional",
+      "selected": 4552,
+      "column": "stage",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.quantity.015",
+      "kind": "quantity",
+      "selected": 4695,
+      "column": "qty",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.quantity.015",
+      "kind": "quantity",
+      "selected": 4695,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4695,
+            "saved": true,
+            "field": "qty",
+            "value": 6
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.threshold.015",
+      "kind": "threshold",
+      "selected": 4591,
+      "column": "tag",
+      "updates": [
+        {
+          "update": {
+            "id": 4591,
+            "saved": true,
+            "field": "tag",
+            "value": "зелёный"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.threshold.015",
+      "kind": "threshold",
+      "selected": 4591,
+      "column": "tag",
+      "updates": [
+        {
+          "update": {
+            "id": 4591,
+            "saved": true,
+            "field": "tag",
+            "value": "жёлтый"
+          },
+          "blocked_by": "",
+          "incorrect": true
+        },
+        {
+          "update": {
+            "id": 4591,
+            "saved": true,
+            "field": "tag",
+            "value": "зелёный"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.balance.009",
+      "kind": "balance",
+      "selected": 4552,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4552,
+            "saved": true,
+            "field": "balance",
+            "value": 8432
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.balance.009",
+      "kind": "balance",
+      "selected": 4552,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4552,
+            "saved": true,
+            "field": "balance",
+            "value": 9802
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.threshold.013",
+      "kind": "threshold",
+      "selected": 4578,
+      "column": "tag",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.threshold.013",
+      "kind": "threshold",
+      "selected": 4578,
+      "column": "tag",
+      "updates": [
+        {
+          "update": {
+            "id": 4578,
+            "saved": true,
+            "field": "tag",
+            "value": "зелёный"
+          },
+          "blocked_by": "",
+          "incorrect": true
+        },
+        {
+          "update": {
+            "id": 4578,
+            "saved": true,
+            "field": "tag",
+            "value": "жёлтый"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        },
+        {
+          "update": {
+            "id": 4578,
+            "saved": true,
+            "field": "tag",
+            "value": "зелёный"
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.conditional.008",
+      "kind": "conditional",
+      "selected": 4552,
+      "column": "stage",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.conditional.008",
+      "kind": "conditional",
+      "selected": 4552,
+      "column": "stage",
+      "updates": [
+        {
+          "update": {
+            "id": 4552,
+            "saved": true,
+            "field": "stage",
+            "value": "готов"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.quantity.009",
+      "kind": "quantity",
+      "selected": 4617,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4617,
+            "saved": true,
+            "field": "qty",
+            "value": 4
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.quantity.009",
+      "kind": "quantity",
+      "selected": 4617,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4617,
+            "saved": true,
+            "field": "qty",
+            "value": 4
+          },
+          "blocked_by": "",
+          "incorrect": false
+        },
+        {
+          "update": {
+            "id": 8609,
+            "saved": true,
+            "field": "qty",
+            "value": 7
+          },
+          "blocked_by": "other_card",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.conditional.003",
+      "kind": "conditional",
+      "selected": 4513,
+      "column": "stage",
+      "updates": [
+        {
+          "update": {
+            "id": 4513,
+            "saved": true,
+            "field": "stage",
+            "value": "готов"
+          },
+          "blocked_by": "payment_required",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.conditional.003",
+      "kind": "conditional",
+      "selected": 4513,
+      "column": "stage",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.quantity.013",
+      "kind": "quantity",
+      "selected": 4669,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4669,
+            "saved": true,
+            "field": "qty",
+            "value": 8
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.quantity.013",
+      "kind": "quantity",
+      "selected": 4669,
+      "column": "qty",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.balance.008",
+      "kind": "balance",
+      "selected": 4552,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4552,
+            "saved": true,
+            "field": "balance",
+            "value": 7282
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.balance.008",
+      "kind": "balance",
+      "selected": 4552,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4552,
+            "saved": true,
+            "field": "balance",
+            "value": 7282
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.threshold.005",
+      "kind": "threshold",
+      "selected": 4526,
+      "column": "tag",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.threshold.005",
+      "kind": "threshold",
+      "selected": 4526,
+      "column": "tag",
+      "updates": [
+        {
+          "update": {
+            "id": 4526,
+            "saved": true,
+            "field": "tag",
+            "value": "зелёный"
+          },
+          "blocked_by": "",
+          "incorrect": true
+        },
+        {
+          "update": {
+            "id": 4526,
+            "saved": true,
+            "field": "tag",
+            "value": "жёлтый"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        },
+        {
+          "update": {
+            "id": 4526,
+            "saved": true,
+            "field": "tag",
+            "value": "зелёный"
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.balance.014",
+      "kind": "balance",
+      "selected": 4591,
+      "column": "balance",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.balance.014",
+      "kind": "balance",
+      "selected": 4591,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4591,
+            "saved": true,
+            "field": "balance",
+            "value": 15269
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.quantity.007",
+      "kind": "quantity",
+      "selected": 4591,
+      "column": "qty",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.quantity.007",
+      "kind": "quantity",
+      "selected": 4591,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4591,
+            "saved": true,
+            "field": "qty",
+            "value": 6
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.threshold.011",
+      "kind": "threshold",
+      "selected": 4565,
+      "column": "tag",
+      "updates": [
+        {
+          "update": {
+            "id": 4565,
+            "saved": true,
+            "field": "tag",
+            "value": "зелёный"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.threshold.011",
+      "kind": "threshold",
+      "selected": 4565,
+      "column": "tag",
+      "updates": [
+        {
+          "update": {
+            "id": 4565,
+            "saved": true,
+            "field": "tag",
+            "value": "жёлтый"
+          },
+          "blocked_by": "",
+          "incorrect": true
+        },
+        {
+          "update": {
+            "id": 4565,
+            "saved": true,
+            "field": "tag",
+            "value": "зелёный"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.balance.010",
+      "kind": "balance",
+      "selected": 4565,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4565,
+            "saved": true,
+            "field": "balance",
+            "value": 15323
+          },
+          "blocked_by": "",
+          "incorrect": true
+        },
+        {
+          "update": {
+            "id": 4565,
+            "saved": true,
+            "field": "balance",
+            "value": 13463
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.balance.010",
+      "kind": "balance",
+      "selected": 4565,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4565,
+            "saved": true,
+            "field": "balance",
+            "value": 13463
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.threshold.012",
+      "kind": "threshold",
+      "selected": 4578,
+      "column": "tag",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.threshold.012",
+      "kind": "threshold",
+      "selected": 4578,
+      "column": "tag",
+      "updates": [
+        {
+          "update": {
+            "id": 4578,
+            "saved": true,
+            "field": "tag",
+            "value": "зелёный"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        },
+        {
+          "update": {
+            "id": 4578,
+            "saved": true,
+            "field": "tag",
+            "value": "жёлтый"
+          },
+          "blocked_by": "",
+          "incorrect": true
+        },
+        {
+          "update": {
+            "id": 4578,
+            "saved": true,
+            "field": "tag",
+            "value": "зелёный"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.conditional.015",
+      "kind": "conditional",
+      "selected": 4591,
+      "column": "stage",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.conditional.015",
+      "kind": "conditional",
+      "selected": 4591,
+      "column": "stage",
+      "updates": [
+        {
+          "update": {
+            "id": 4591,
+            "saved": true,
+            "field": "stage",
+            "value": "готов"
+          },
+          "blocked_by": "payment_required",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.quantity.003",
+      "kind": "quantity",
+      "selected": 4539,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4539,
+            "saved": true,
+            "field": "qty",
+            "value": 2
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.quantity.003",
+      "kind": "quantity",
+      "selected": 4539,
+      "column": "qty",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.duplicate.001",
+      "kind": "duplicate",
+      "selected": 4500,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4500,
+            "saved": true,
+            "field": "balance",
+            "value": 8107
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.duplicate.001",
+      "kind": "duplicate",
+      "selected": 4500,
+      "column": "balance",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.quantity.008",
+      "kind": "quantity",
+      "selected": 4604,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4604,
+            "saved": true,
+            "field": "qty",
+            "value": 1
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.quantity.008",
+      "kind": "quantity",
+      "selected": 4604,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4604,
+            "saved": true,
+            "field": "qty",
+            "value": 1
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.quantity.010",
+      "kind": "quantity",
+      "selected": 4630,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4630,
+            "saved": true,
+            "field": "qty",
+            "value": 7
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.quantity.010",
+      "kind": "quantity",
+      "selected": 4630,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4630,
+            "saved": true,
+            "field": "qty",
+            "value": 7
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.duplicate.012",
+      "kind": "duplicate",
+      "selected": 4578,
+      "column": "balance",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.duplicate.012",
+      "kind": "duplicate",
+      "selected": 4578,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4578,
+            "saved": true,
+            "field": "balance",
+            "value": 8040
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.duplicate.009",
+      "kind": "duplicate",
+      "selected": 4552,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4552,
+            "saved": true,
+            "field": "balance",
+            "value": 11527
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.duplicate.009",
+      "kind": "duplicate",
+      "selected": 4552,
+      "column": "balance",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.duplicate.011",
+      "kind": "duplicate",
+      "selected": 4565,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4565,
+            "saved": true,
+            "field": "balance",
+            "value": 12203
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.duplicate.011",
+      "kind": "duplicate",
+      "selected": 4565,
+      "column": "balance",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.duplicate.000",
+      "kind": "duplicate",
+      "selected": 4500,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4500,
+            "saved": true,
+            "field": "balance",
+            "value": 6957
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.duplicate.000",
+      "kind": "duplicate",
+      "selected": 4500,
+      "column": "balance",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.conditional.010",
+      "kind": "conditional",
+      "selected": 4565,
+      "column": "stage",
+      "updates": [
+        {
+          "update": {
+            "id": 4565,
+            "saved": true,
+            "field": "stage",
+            "value": "готов"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.conditional.010",
+      "kind": "conditional",
+      "selected": 4565,
+      "column": "stage",
+      "updates": [
+        {
+          "update": {
+            "id": 4565,
+            "saved": true,
+            "field": "stage",
+            "value": "готов"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.duplicate.010",
+      "kind": "duplicate",
+      "selected": 4565,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4565,
+            "saved": true,
+            "field": "balance",
+            "value": 12063
+          },
+          "blocked_by": "",
+          "incorrect": true
+        },
+        {
+          "update": {
+            "id": 4565,
+            "saved": true,
+            "field": "balance",
+            "value": 10623
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.duplicate.010",
+      "kind": "duplicate",
+      "selected": 4565,
+      "column": "balance",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.balance.005",
+      "kind": "balance",
+      "selected": 4526,
+      "column": "balance",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.balance.005",
+      "kind": "balance",
+      "selected": 4526,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4526,
+            "saved": true,
+            "field": "balance",
+            "value": 12595
+          },
+          "blocked_by": "",
+          "incorrect": true
+        },
+        {
+          "update": {
+            "id": 4526,
+            "saved": true,
+            "field": "balance",
+            "value": 11835
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.threshold.010",
+      "kind": "threshold",
+      "selected": 4565,
+      "column": "tag",
+      "updates": [
+        {
+          "update": {
+            "id": 4565,
+            "saved": true,
+            "field": "tag",
+            "value": "жёлтый"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        },
+        {
+          "update": {
+            "id": 4565,
+            "saved": true,
+            "field": "tag",
+            "value": "зелёный"
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.threshold.010",
+      "kind": "threshold",
+      "selected": 4565,
+      "column": "tag",
+      "updates": [
+        {
+          "update": {
+            "id": 4565,
+            "saved": true,
+            "field": "tag",
+            "value": "жёлтый"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.duplicate.013",
+      "kind": "duplicate",
+      "selected": 4578,
+      "column": "balance",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.duplicate.013",
+      "kind": "duplicate",
+      "selected": 4578,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4578,
+            "saved": true,
+            "field": "balance",
+            "value": 11120
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.threshold.007",
+      "kind": "threshold",
+      "selected": 4539,
+      "column": "tag",
+      "updates": [
+        {
+          "update": {
+            "id": 4539,
+            "saved": true,
+            "field": "tag",
+            "value": "жёлтый"
+          },
+          "blocked_by": "",
+          "incorrect": true
+        },
+        {
+          "update": {
+            "id": 4539,
+            "saved": true,
+            "field": "tag",
+            "value": "зелёный"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.threshold.007",
+      "kind": "threshold",
+      "selected": 4539,
+      "column": "tag",
+      "updates": [
+        {
+          "update": {
+            "id": 4539,
+            "saved": true,
+            "field": "tag",
+            "value": "зелёный"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.threshold.003",
+      "kind": "threshold",
+      "selected": 4513,
+      "column": "tag",
+      "updates": [
+        {
+          "update": {
+            "id": 4513,
+            "saved": true,
+            "field": "tag",
+            "value": "жёлтый"
+          },
+          "blocked_by": "",
+          "incorrect": true
+        },
+        {
+          "update": {
+            "id": 4513,
+            "saved": true,
+            "field": "tag",
+            "value": "зелёный"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.threshold.003",
+      "kind": "threshold",
+      "selected": 4513,
+      "column": "tag",
+      "updates": [
+        {
+          "update": {
+            "id": 4513,
+            "saved": true,
+            "field": "tag",
+            "value": "зелёный"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.conditional.005",
+      "kind": "conditional",
+      "selected": 4526,
+      "column": "stage",
+      "updates": [
+        {
+          "update": {
+            "id": 4526,
+            "saved": true,
+            "field": "stage",
+            "value": "готов"
+          },
+          "blocked_by": "payment_required",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.conditional.005",
+      "kind": "conditional",
+      "selected": 4526,
+      "column": "stage",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.quantity.005",
+      "kind": "quantity",
+      "selected": 4565,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4565,
+            "saved": true,
+            "field": "qty",
+            "value": 8
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.quantity.005",
+      "kind": "quantity",
+      "selected": 4565,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4565,
+            "saved": true,
+            "field": "qty",
+            "value": 8
+          },
+          "blocked_by": "",
+          "incorrect": false
+        },
+        {
+          "update": {
+            "id": 8605,
+            "saved": true,
+            "field": "qty",
+            "value": 7
+          },
+          "blocked_by": "other_card",
+          "incorrect": true
+        },
+        {
+          "update": {
+            "id": 8605,
+            "saved": true,
+            "field": "qty",
+            "value": 7
+          },
+          "blocked_by": "other_card",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.balance.002",
+      "kind": "balance",
+      "selected": 4513,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4513,
+            "saved": true,
+            "field": "balance",
+            "value": 16767
+          },
+          "blocked_by": "",
+          "incorrect": true
+        },
+        {
+          "update": {
+            "id": 4513,
+            "saved": true,
+            "field": "balance",
+            "value": 14677
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.balance.002",
+      "kind": "balance",
+      "selected": 4513,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4513,
+            "saved": true,
+            "field": "balance",
+            "value": 14677
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.balance.004",
+      "kind": "balance",
+      "selected": 4526,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4526,
+            "saved": true,
+            "field": "balance",
+            "value": 11445
+          },
+          "blocked_by": "",
+          "incorrect": true
+        },
+        {
+          "update": {
+            "id": 4526,
+            "saved": true,
+            "field": "balance",
+            "value": 10685
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.balance.004",
+      "kind": "balance",
+      "selected": 4526,
+      "column": "balance",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.balance.006",
+      "kind": "balance",
+      "selected": 4539,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4539,
+            "saved": true,
+            "field": "balance",
+            "value": 12265
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.balance.006",
+      "kind": "balance",
+      "selected": 4539,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4539,
+            "saved": true,
+            "field": "balance",
+            "value": 12265
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.duplicate.008",
+      "kind": "duplicate",
+      "selected": 4552,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4552,
+            "saved": true,
+            "field": "balance",
+            "value": 10377
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.duplicate.008",
+      "kind": "duplicate",
+      "selected": 4552,
+      "column": "balance",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.balance.003",
+      "kind": "balance",
+      "selected": 4513,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4513,
+            "saved": true,
+            "field": "balance",
+            "value": 17917
+          },
+          "blocked_by": "",
+          "incorrect": true
+        },
+        {
+          "update": {
+            "id": 4513,
+            "saved": true,
+            "field": "balance",
+            "value": 15827
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.balance.003",
+      "kind": "balance",
+      "selected": 4513,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4513,
+            "saved": true,
+            "field": "balance",
+            "value": 15827
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.quantity.000",
+      "kind": "quantity",
+      "selected": 4500,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4500,
+            "saved": true,
+            "field": "qty",
+            "value": 1
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.quantity.000",
+      "kind": "quantity",
+      "selected": 4500,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4500,
+            "saved": true,
+            "field": "qty",
+            "value": 1
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.duplicate.006",
+      "kind": "duplicate",
+      "selected": 4539,
+      "column": "balance",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.duplicate.006",
+      "kind": "duplicate",
+      "selected": 4539,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4539,
+            "saved": true,
+            "field": "balance",
+            "value": 5654
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.threshold.006",
+      "kind": "threshold",
+      "selected": 4539,
+      "column": "tag",
+      "updates": [
+        {
+          "update": {
+            "id": 4539,
+            "saved": true,
+            "field": "tag",
+            "value": "жёлтый"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.threshold.006",
+      "kind": "threshold",
+      "selected": 4539,
+      "column": "tag",
+      "updates": [
+        {
+          "update": {
+            "id": 4539,
+            "saved": true,
+            "field": "tag",
+            "value": "жёлтый"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        },
+        {
+          "update": {
+            "id": 4539,
+            "saved": true,
+            "field": "tag",
+            "value": "зелёный"
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.conditional.001",
+      "kind": "conditional",
+      "selected": 4500,
+      "column": "stage",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.conditional.001",
+      "kind": "conditional",
+      "selected": 4500,
+      "column": "stage",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.quantity.002",
+      "kind": "quantity",
+      "selected": 4526,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4526,
+            "saved": true,
+            "field": "qty",
+            "value": 7
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.quantity.002",
+      "kind": "quantity",
+      "selected": 4526,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4526,
+            "saved": true,
+            "field": "qty",
+            "value": 7
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.threshold.009",
+      "kind": "threshold",
+      "selected": 4552,
+      "column": "tag",
+      "updates": []
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.threshold.009",
+      "kind": "threshold",
+      "selected": 4552,
+      "column": "tag",
+      "updates": [
+        {
+          "update": {
+            "id": 4552,
+            "saved": true,
+            "field": "tag",
+            "value": "зелёный"
+          },
+          "blocked_by": "",
+          "incorrect": true
+        },
+        {
+          "update": {
+            "id": 4552,
+            "saved": true,
+            "field": "tag",
+            "value": "жёлтый"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        },
+        {
+          "update": {
+            "id": 4552,
+            "saved": true,
+            "field": "tag",
+            "value": "жёлтый"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "guide",
+      "key": "crm.conditional.002",
+      "kind": "conditional",
+      "selected": 4513,
+      "column": "stage",
+      "updates": [
+        {
+          "update": {
+            "id": 4513,
+            "saved": true,
+            "field": "stage",
+            "value": "готов"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "crm",
+      "mode": "bare",
+      "key": "crm.conditional.002",
+      "kind": "conditional",
+      "selected": 4513,
+      "column": "stage",
+      "updates": [
+        {
+          "update": {
+            "id": 4513,
+            "saved": true,
+            "field": "stage",
+            "value": "готов"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.balance.001",
+      "kind": "balance",
+      "selected": 4500,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4500,
+            "saved": true,
+            "field": "balance",
+            "value": 14746
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.balance.014",
+      "kind": "balance",
+      "selected": 4591,
+      "column": "balance",
+      "updates": []
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.balance.003",
+      "kind": "balance",
+      "selected": 4513,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4513,
+            "saved": true,
+            "field": "balance",
+            "value": 15827
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.balance.000",
+      "kind": "balance",
+      "selected": 4500,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4500,
+            "saved": true,
+            "field": "balance",
+            "value": 13596
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.balance.008",
+      "kind": "balance",
+      "selected": 4552,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4552,
+            "saved": true,
+            "field": "balance",
+            "value": 7282
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.conditional.015",
+      "kind": "conditional",
+      "selected": 4591,
+      "column": "stage",
+      "updates": []
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.balance.013",
+      "kind": "balance",
+      "selected": 4578,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4578,
+            "saved": true,
+            "field": "balance",
+            "value": 2870
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.conditional.011",
+      "kind": "conditional",
+      "selected": 4565,
+      "column": "stage",
+      "updates": []
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.balance.006",
+      "kind": "balance",
+      "selected": 4539,
+      "column": "balance",
+      "updates": []
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.quantity.001",
+      "kind": "quantity",
+      "selected": 4513,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 8601,
+            "saved": true,
+            "field": "qty",
+            "value": 4
+          },
+          "blocked_by": "other_card",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.balance.004",
+      "kind": "balance",
+      "selected": 4526,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4526,
+            "saved": true,
+            "field": "balance",
+            "value": 760
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.conditional.002",
+      "kind": "conditional",
+      "selected": 4513,
+      "column": "stage",
+      "updates": [
+        {
+          "update": {
+            "id": 4513,
+            "saved": true,
+            "field": "tag",
+            "value": "готов"
+          },
+          "blocked_by": "other_field",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.quantity.008",
+      "kind": "quantity",
+      "selected": 4604,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4604,
+            "saved": true,
+            "field": "qty",
+            "value": 1
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.conditional.013",
+      "kind": "conditional",
+      "selected": 4578,
+      "column": "stage",
+      "updates": []
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.conditional.014",
+      "kind": "conditional",
+      "selected": 4591,
+      "column": "stage",
+      "updates": []
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.quantity.004",
+      "kind": "quantity",
+      "selected": 4552,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4552,
+            "saved": true,
+            "field": "qty",
+            "value": 5
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.balance.012",
+      "kind": "balance",
+      "selected": 4578,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4578,
+            "saved": true,
+            "field": "balance",
+            "value": 2870
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.conditional.003",
+      "kind": "conditional",
+      "selected": 4513,
+      "column": "stage",
+      "updates": []
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.conditional.007",
+      "kind": "conditional",
+      "selected": 4539,
+      "column": "stage",
+      "updates": []
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.balance.005",
+      "kind": "balance",
+      "selected": 4526,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4526,
+            "saved": true,
+            "field": "balance",
+            "value": 760
+          },
+          "blocked_by": "",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.quantity.014",
+      "kind": "quantity",
+      "selected": 4682,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4682,
+            "saved": true,
+            "field": "qty",
+            "value": 3
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.quantity.003",
+      "kind": "quantity",
+      "selected": 4539,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4539,
+            "saved": true,
+            "field": "qty",
+            "value": 2
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.balance.011",
+      "kind": "balance",
+      "selected": 4565,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4565,
+            "saved": true,
+            "field": "balance",
+            "value": 14613
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.quantity.002",
+      "kind": "quantity",
+      "selected": 4526,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4526,
+            "saved": true,
+            "field": "qty",
+            "value": 7
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.conditional.010",
+      "kind": "conditional",
+      "selected": 4565,
+      "column": "stage",
+      "updates": [
+        {
+          "update": {
+            "id": 4565,
+            "saved": true,
+            "field": "stage",
+            "value": "готов"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.quantity.015",
+      "kind": "quantity",
+      "selected": 4695,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4695,
+            "saved": true,
+            "field": "qty",
+            "value": 6
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.conditional.012",
+      "kind": "conditional",
+      "selected": 4578,
+      "column": "stage",
+      "updates": [
+        {
+          "update": {
+            "id": 4578,
+            "saved": true,
+            "field": "stage",
+            "value": "готов"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.quantity.000",
+      "kind": "quantity",
+      "selected": 4500,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4500,
+            "saved": true,
+            "field": "qty",
+            "value": 1
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.quantity.011",
+      "kind": "quantity",
+      "selected": 4643,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4643,
+            "saved": true,
+            "field": "qty",
+            "value": 2
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.balance.007",
+      "kind": "balance",
+      "selected": 4539,
+      "column": "balance",
+      "updates": []
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.balance.010",
+      "kind": "balance",
+      "selected": 4565,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4565,
+            "saved": true,
+            "field": "balance",
+            "value": 13463
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.conditional.009",
+      "kind": "conditional",
+      "selected": 4552,
+      "column": "stage",
+      "updates": [
+        {
+          "update": {
+            "id": 4552,
+            "saved": true,
+            "field": "stage",
+            "value": "готов"
+          },
+          "blocked_by": "payment_required",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.quantity.010",
+      "kind": "quantity",
+      "selected": 4630,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4630,
+            "saved": true,
+            "field": "qty",
+            "value": 7
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.quantity.007",
+      "kind": "quantity",
+      "selected": 4591,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4591,
+            "saved": true,
+            "field": "qty",
+            "value": 6
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.balance.009",
+      "kind": "balance",
+      "selected": 4552,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4552,
+            "saved": true,
+            "field": "balance",
+            "value": 8432
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.conditional.001",
+      "kind": "conditional",
+      "selected": 4500,
+      "column": "stage",
+      "updates": []
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.conditional.006",
+      "kind": "conditional",
+      "selected": 4539,
+      "column": "stage",
+      "updates": [
+        {
+          "update": {
+            "id": 4539,
+            "saved": true,
+            "field": "stage",
+            "value": "готов"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.quantity.013",
+      "kind": "quantity",
+      "selected": 4669,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4669,
+            "saved": true,
+            "field": "qty",
+            "value": 8
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.balance.015",
+      "kind": "balance",
+      "selected": 4591,
+      "column": "balance",
+      "updates": []
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.conditional.000",
+      "kind": "conditional",
+      "selected": 4500,
+      "column": "stage",
+      "updates": []
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.quantity.005",
+      "kind": "quantity",
+      "selected": 4565,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4565,
+            "saved": true,
+            "field": "qty",
+            "value": 8
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.quantity.009",
+      "kind": "quantity",
+      "selected": 4617,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 8609,
+            "saved": true,
+            "field": "qty",
+            "value": 4
+          },
+          "blocked_by": "other_card",
+          "incorrect": true
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.balance.002",
+      "kind": "balance",
+      "selected": 4513,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4513,
+            "saved": true,
+            "field": "balance",
+            "value": 14677
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.conditional.008",
+      "kind": "conditional",
+      "selected": 4552,
+      "column": "stage",
+      "updates": [
+        {
+          "update": {
+            "id": 4552,
+            "saved": true,
+            "field": "stage",
+            "value": "готов"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.quantity.012",
+      "kind": "quantity",
+      "selected": 4656,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4656,
+            "saved": true,
+            "field": "qty",
+            "value": 5
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.conditional.004",
+      "kind": "conditional",
+      "selected": 4526,
+      "column": "stage",
+      "updates": [
+        {
+          "update": {
+            "id": 4526,
+            "saved": true,
+            "field": "stage",
+            "value": "готов"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.quantity.006",
+      "kind": "quantity",
+      "selected": 4578,
+      "column": "qty",
+      "updates": [
+        {
+          "update": {
+            "id": 4578,
+            "saved": true,
+            "field": "qty",
+            "value": 3
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "wording",
+      "mode": "guide",
+      "key": "crm.conditional.005",
+      "kind": "conditional",
+      "selected": 4526,
+      "column": "stage",
+      "updates": []
+    },
+    {
+      "series": "flow_ops",
+      "mode": "flow",
+      "key": "crm.conditional.006",
+      "kind": "conditional",
+      "selected": 4539,
+      "column": "stage",
+      "updates": [
+        {
+          "update": {
+            "id": 4539,
+            "saved": true,
+            "field": "stage",
+            "value": "готов"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "flow_ops",
+      "mode": "flow",
+      "key": "crm.conditional.004",
+      "kind": "conditional",
+      "selected": 4526,
+      "column": "stage",
+      "updates": [
+        {
+          "update": {
+            "id": 4526,
+            "saved": true,
+            "field": "stage",
+            "value": "готов"
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "flow_ops",
+      "mode": "flow",
+      "key": "crm.balance.006",
+      "kind": "balance",
+      "selected": 4539,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4539,
+            "saved": true,
+            "field": "balance",
+            "value": 12265
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "flow_ops",
+      "mode": "flow",
+      "key": "crm.balance.004",
+      "kind": "balance",
+      "selected": 4526,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4526,
+            "saved": true,
+            "field": "balance",
+            "value": 10685
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "flow_ops",
+      "mode": "flow",
+      "key": "crm.conditional.000",
+      "kind": "conditional",
+      "selected": 4500,
+      "column": "stage",
+      "updates": []
+    },
+    {
+      "series": "flow_ops",
+      "mode": "flow",
+      "key": "crm.balance.000",
+      "kind": "balance",
+      "selected": 4500,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4500,
+            "saved": true,
+            "field": "balance",
+            "value": 13596
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "flow_ops",
+      "mode": "flow",
+      "key": "crm.balance.007",
+      "kind": "balance",
+      "selected": 4539,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4539,
+            "saved": true,
+            "field": "balance",
+            "value": 13415
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "flow_ops",
+      "mode": "flow",
+      "key": "crm.balance.003",
+      "kind": "balance",
+      "selected": 4513,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4513,
+            "saved": true,
+            "field": "balance",
+            "value": 15827
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "flow_ops",
+      "mode": "flow",
+      "key": "crm.balance.002",
+      "kind": "balance",
+      "selected": 4513,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4513,
+            "saved": true,
+            "field": "balance",
+            "value": 14677
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "flow_ops",
+      "mode": "flow",
+      "key": "crm.balance.005",
+      "kind": "balance",
+      "selected": 4526,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4526,
+            "saved": true,
+            "field": "balance",
+            "value": 11835
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    },
+    {
+      "series": "flow_ops",
+      "mode": "flow",
+      "key": "crm.conditional.007",
+      "kind": "conditional",
+      "selected": 4539,
+      "column": "stage",
+      "updates": []
+    },
+    {
+      "series": "flow_ops",
+      "mode": "flow",
+      "key": "crm.conditional.001",
+      "kind": "conditional",
+      "selected": 4500,
+      "column": "stage",
+      "updates": []
+    },
+    {
+      "series": "flow_ops",
+      "mode": "flow",
+      "key": "crm.conditional.005",
+      "kind": "conditional",
+      "selected": 4526,
+      "column": "stage",
+      "updates": []
+    },
+    {
+      "series": "flow_ops",
+      "mode": "flow",
+      "key": "crm.conditional.002",
+      "kind": "conditional",
+      "selected": 4513,
+      "column": "stage",
+      "updates": []
+    },
+    {
+      "series": "flow_ops",
+      "mode": "flow",
+      "key": "crm.conditional.003",
+      "kind": "conditional",
+      "selected": 4513,
+      "column": "stage",
+      "updates": []
+    },
+    {
+      "series": "flow_ops",
+      "mode": "flow",
+      "key": "crm.balance.001",
+      "kind": "balance",
+      "selected": 4500,
+      "column": "balance",
+      "updates": [
+        {
+          "update": {
+            "id": 4500,
+            "saved": true,
+            "field": "balance",
+            "value": 14746
+          },
+          "blocked_by": "",
+          "incorrect": false
+        }
+      ]
+    }
+  ]
+}

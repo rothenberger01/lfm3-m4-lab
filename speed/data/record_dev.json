@@ -1,0 +1,1540 @@
+[
+ {
+  "id": "warmup",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Составь список из десяти пород деревьев, которые растут на юге Европы."
+   }
+  ],
+  "cap": 24,
+  "tools": null,
+  "thinking": false,
+  "check": null,
+  "prompt": "<|startoftext|><|im_start|>user\nСоставь список из десяти пород деревьев, которые растут на юге Европы.<|im_end|>\n<|im_start|>assistant\n<think></think>",
+  "tokens": [
+   124894,
+   124899,
+   5922,
+   207,
+   1973,
+   38790,
+   561,
+   56537,
+   1504,
+   2702,
+   38862,
+   1075,
+   537,
+   6355,
+   16134,
+   561,
+   2179,
+   20,
+   22135,
+   43055,
+   4689,
+   878,
+   11972,
+   13043,
+   44120,
+   22,
+   124900,
+   207,
+   124899,
+   63514,
+   207,
+   124901,
+   124902
+  ]
+ },
+ {
+  "id": "tab_ru",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Для каждой строки запроси накладную. Отправь по одному запросу на строку за один ответ.\n| carrier | cargo |\n|---|---|\n| Луч | КЗ-63 |\n| Скат | ГМ-90 |\n| Искра | УЕ-487 |\n| Маяк | B104 |\n| Огонёк | МС-13 |\n| Парус | P239 |\n| Ручей | МК-22 |\n| Тайга | BC-80 |"
+   }
+  ],
+  "cap": 1152,
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "find_manifest",
+     "description": "Искать накладную по перевозчику и номеру груза.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "carrier": {
+        "type": "string"
+       },
+       "cargo": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "carrier",
+       "cargo"
+      ],
+      "additionalProperties": false
+     }
+    }
+   }
+  ],
+  "thinking": false,
+  "check": [
+   [
+    "find_manifest",
+    {
+     "carrier": "Луч",
+     "cargo": "КЗ-63"
+    }
+   ],
+   [
+    "find_manifest",
+    {
+     "carrier": "Скат",
+     "cargo": "ГМ-90"
+    }
+   ],
+   [
+    "find_manifest",
+    {
+     "carrier": "Искра",
+     "cargo": "УЕ-487"
+    }
+   ],
+   [
+    "find_manifest",
+    {
+     "carrier": "Маяк",
+     "cargo": "B104"
+    }
+   ],
+   [
+    "find_manifest",
+    {
+     "carrier": "Огонёк",
+     "cargo": "МС-13"
+    }
+   ],
+   [
+    "find_manifest",
+    {
+     "carrier": "Парус",
+     "cargo": "P239"
+    }
+   ],
+   [
+    "find_manifest",
+    {
+     "carrier": "Ручей",
+     "cargo": "МК-22"
+    }
+   ],
+   [
+    "find_manifest",
+    {
+     "carrier": "Тайга",
+     "cargo": "BC-80"
+    }
+   ]
+  ],
+  "unordered": true,
+  "prompt": "<|startoftext|><|im_start|>system\n<tools>\n{\"name\": \"find_manifest\", \"description\": \"Искать накладную по перевозчику и номеру груза.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"carrier\": {\"type\": \"string\"}, \"cargo\": {\"type\": \"string\"}}, \"required\": [\"carrier\", \"cargo\"], \"additionalProperties\": false}}\n</tools><|im_end|>\n<|im_start|>user\nДля каждой строки запроси накладную. Отправь по одному запросу на строку за один ответ.\n| carrier | cargo |\n|---|---|\n| Луч | КЗ-63 |\n| Скат | ГМ-90 |\n| Искра | УЕ-487 |\n| Маяк | B104 |\n| Огонёк | МС-13 |\n| Парус | P239 |\n| Ручей | МК-22 |\n| Тайга | BC-80 |<|im_end|>\n<|im_start|>assistant\n<think></think>",
+  "tokens": [
+   124894,
+   124899,
+   23630,
+   207,
+   125017,
+   207,
+   38184,
+   2554,
+   6380,
+   496,
+   19370,
+   99787,
+   5738,
+   1377,
+   496,
+   19021,
+   6380,
+   496,
+   5118,
+   830,
+   6782,
+   878,
+   26305,
+   9728,
+   2367,
+   24051,
+   2111,
+   3311,
+   3302,
+   755,
+   29658,
+   30740,
+   9149,
+   4269,
+   50007,
+   496,
+   29701,
+   6380,
+   36579,
+   5882,
+   6380,
+   496,
+   7022,
+   1377,
+   496,
+   38805,
+   6380,
+   36579,
+   8117,
+   5764,
+   6380,
+   36579,
+   5882,
+   6380,
+   496,
+   3987,
+   65916,
+   496,
+   75,
+   8115,
+   6380,
+   36579,
+   5882,
+   6380,
+   496,
+   3987,
+   87961,
+   496,
+   34503,
+   6380,
+   34564,
+   8117,
+   5764,
+   1377,
+   496,
+   75,
+   8115,
+   62544,
+   496,
+   115352,
+   19550,
+   6380,
+   4330,
+   10703,
+   125018,
+   124900,
+   207,
+   124899,
+   5922,
+   207,
+   76984,
+   40433,
+   1209,
+   1883,
+   22200,
+   12297,
+   12434,
+   329,
+   878,
+   26305,
+   9728,
+   22,
+   24558,
+   10915,
+   561,
+   2367,
+   4421,
+   11354,
+   12297,
+   12434,
+   431,
+   878,
+   1883,
+   9789,
+   431,
+   1462,
+   22186,
+   60493,
+   318,
+   100,
+   24657,
+   1670,
+   16450,
+   13836,
+   118049,
+   100,
+   3144,
+   6156,
+   1670,
+   1612,
+   6699,
+   21,
+   4946,
+   13836,
+   100,
+   1352,
+   45938,
+   1670,
+   2627,
+   4530,
+   21,
+   1974,
+   13836,
+   100,
+   3898,
+   830,
+   591,
+   1670,
+   3450,
+   11699,
+   21,
+   32990,
+   13836,
+   100,
+   21899,
+   488,
+   426,
+   1670,
+   378,
+   10480,
+   13836,
+   100,
+   2747,
+   722,
+   972,
+   2071,
+   426,
+   1670,
+   1799,
+   1973,
+   21,
+   1031,
+   13836,
+   100,
+   40125,
+   5910,
+   1670,
+   372,
+   22059,
+   13836,
+   100,
+   2406,
+   6156,
+   1837,
+   1670,
+   1799,
+   3283,
+   21,
+   1518,
+   13836,
+   100,
+   2805,
+   4121,
+   4310,
+   1670,
+   11336,
+   21,
+   1845,
+   1670,
+   124900,
+   207,
+   124899,
+   63514,
+   207,
+   124901,
+   124902
+  ]
+ },
+ {
+  "id": "obj_en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Get the current numbers of empty seats for each of the following concert/section pairs. Send all eight requests in this turn.\n[{\"concert\": \"D24\", \"section\": \"alpha\"}, {\"concert\": \"F13\", \"section\": \"orange\"}, {\"concert\": \"H57\", \"section\": \"teal\"}, {\"concert\": \"J82\", \"section\": \"indigo\"}, {\"concert\": \"P91\", \"section\": \"tan\"}, {\"concert\": \"G02\", \"section\": \"ivory\"}, {\"concert\": \"A19\", \"section\": \"grey\"}, {\"concert\": \"R71\", \"section\": \"sand\"}]"
+   }
+  ],
+  "cap": 1152,
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "get_vacancies",
+     "description": "Count vacancies by concert and section.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "concert": {
+        "type": "string"
+       },
+       "section": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "concert",
+       "section"
+      ],
+      "additionalProperties": false
+     }
+    }
+   }
+  ],
+  "thinking": false,
+  "check": [
+   [
+    "get_vacancies",
+    {
+     "concert": "D24",
+     "section": "alpha"
+    }
+   ],
+   [
+    "get_vacancies",
+    {
+     "concert": "F13",
+     "section": "orange"
+    }
+   ],
+   [
+    "get_vacancies",
+    {
+     "concert": "H57",
+     "section": "teal"
+    }
+   ],
+   [
+    "get_vacancies",
+    {
+     "concert": "J82",
+     "section": "indigo"
+    }
+   ],
+   [
+    "get_vacancies",
+    {
+     "concert": "P91",
+     "section": "tan"
+    }
+   ],
+   [
+    "get_vacancies",
+    {
+     "concert": "G02",
+     "section": "ivory"
+    }
+   ],
+   [
+    "get_vacancies",
+    {
+     "concert": "A19",
+     "section": "grey"
+    }
+   ],
+   [
+    "get_vacancies",
+    {
+     "concert": "R71",
+     "section": "sand"
+    }
+   ]
+  ],
+  "unordered": true,
+  "prompt": "<|startoftext|><|im_start|>system\n<tools>\n{\"name\": \"get_vacancies\", \"description\": \"Count vacancies by concert and section.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"concert\": {\"type\": \"string\"}, \"section\": {\"type\": \"string\"}}, \"required\": [\"concert\", \"section\"], \"additionalProperties\": false}}\n</tools><|im_end|>\n<|im_start|>user\nGet the current numbers of empty seats for each of the following concert/section pairs. Send all eight requests in this turn.\n[{\"concert\": \"D24\", \"section\": \"alpha\"}, {\"concert\": \"F13\", \"section\": \"orange\"}, {\"concert\": \"H57\", \"section\": \"teal\"}, {\"concert\": \"J82\", \"section\": \"indigo\"}, {\"concert\": \"P91\", \"section\": \"tan\"}, {\"concert\": \"G02\", \"section\": \"ivory\"}, {\"concert\": \"A19\", \"section\": \"grey\"}, {\"concert\": \"R71\", \"section\": \"sand\"}]<|im_end|>\n<|im_start|>assistant\n<think></think>",
+  "tokens": [
+   124894,
+   124899,
+   23630,
+   207,
+   125017,
+   207,
+   38184,
+   2554,
+   6380,
+   496,
+   1265,
+   13118,
+   406,
+   32717,
+   1377,
+   496,
+   19021,
+   6380,
+   496,
+   8702,
+   8392,
+   32717,
+   467,
+   16642,
+   309,
+   4615,
+   50007,
+   496,
+   29701,
+   6380,
+   36579,
+   5882,
+   6380,
+   496,
+   7022,
+   1377,
+   496,
+   38805,
+   6380,
+   36579,
+   635,
+   28747,
+   6380,
+   36579,
+   5882,
+   6380,
+   496,
+   3987,
+   65916,
+   496,
+   4987,
+   6380,
+   36579,
+   5882,
+   6380,
+   496,
+   3987,
+   87961,
+   496,
+   34503,
+   6380,
+   34564,
+   635,
+   28747,
+   1377,
+   496,
+   4987,
+   62544,
+   496,
+   115352,
+   19550,
+   6380,
+   4330,
+   10703,
+   125018,
+   124900,
+   207,
+   124899,
+   5922,
+   207,
+   4997,
+   278,
+   2334,
+   5242,
+   302,
+   11209,
+   20470,
+   374,
+   1394,
+   302,
+   278,
+   2272,
+   16642,
+   23,
+   4987,
+   14338,
+   22,
+   26494,
+   612,
+   7130,
+   19352,
+   296,
+   532,
+   2371,
+   318,
+   87907,
+   635,
+   28747,
+   6380,
+   496,
+   44,
+   1325,
+   1377,
+   496,
+   4987,
+   6380,
+   496,
+   3862,
+   65916,
+   36579,
+   635,
+   28747,
+   6380,
+   496,
+   46,
+   1031,
+   1377,
+   496,
+   4987,
+   6380,
+   496,
+   276,
+   1167,
+   65916,
+   36579,
+   635,
+   28747,
+   6380,
+   496,
+   48,
+   4988,
+   1377,
+   496,
+   4987,
+   6380,
+   496,
+   428,
+   285,
+   65916,
+   36579,
+   635,
+   28747,
+   6380,
+   496,
+   50,
+   9192,
+   1377,
+   496,
+   4987,
+   6380,
+   496,
+   549,
+   9552,
+   65916,
+   36579,
+   635,
+   28747,
+   6380,
+   496,
+   56,
+   9505,
+   1377,
+   496,
+   4987,
+   6380,
+   496,
+   31709,
+   65916,
+   36579,
+   635,
+   28747,
+   6380,
+   496,
+   47,
+   5342,
+   1377,
+   496,
+   4987,
+   6380,
+   496,
+   345,
+   725,
+   65916,
+   36579,
+   635,
+   28747,
+   6380,
+   496,
+   41,
+   412,
+   1377,
+   496,
+   4987,
+   6380,
+   496,
+   79,
+   9356,
+   65916,
+   36579,
+   635,
+   28747,
+   6380,
+   496,
+   58,
+   8960,
+   1377,
+   496,
+   4987,
+   6380,
+   496,
+   91,
+   404,
+   66212,
+   124900,
+   207,
+   124899,
+   63514,
+   207,
+   124901,
+   124902
+  ]
+ },
+ {
+  "id": "phrase_ru",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Узнай часы работы для парков «Серебряная вода», «Старая липа», «Белая башня», «Медовый луг», «Открытый двор», «Каменный мост», «Ореховое поле» и «Тихая бухта». Отправь все восемь запросов одновременно."
+   }
+  ],
+  "cap": 1152,
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "park_hours",
+     "description": "Найди время работы парка по названию.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "park": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "park"
+      ],
+      "additionalProperties": false
+     }
+    }
+   }
+  ],
+  "thinking": false,
+  "check": [
+   [
+    "park_hours",
+    {
+     "park": "Серебряная вода"
+    }
+   ],
+   [
+    "park_hours",
+    {
+     "park": "Старая липа"
+    }
+   ],
+   [
+    "park_hours",
+    {
+     "park": "Белая башня"
+    }
+   ],
+   [
+    "park_hours",
+    {
+     "park": "Медовый луг"
+    }
+   ],
+   [
+    "park_hours",
+    {
+     "park": "Открытый двор"
+    }
+   ],
+   [
+    "park_hours",
+    {
+     "park": "Каменный мост"
+    }
+   ],
+   [
+    "park_hours",
+    {
+     "park": "Ореховое поле"
+    }
+   ],
+   [
+    "park_hours",
+    {
+     "park": "Тихая бухта"
+    }
+   ]
+  ],
+  "unordered": true,
+  "prompt": "<|startoftext|><|im_start|>system\n<tools>\n{\"name\": \"park_hours\", \"description\": \"Найди время работы парка по названию.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"park\": {\"type\": \"string\"}}, \"required\": [\"park\"], \"additionalProperties\": false}}\n</tools><|im_end|>\n<|im_start|>user\nУзнай часы работы для парков «Серебряная вода», «Старая липа», «Белая башня», «Медовый луг», «Открытый двор», «Каменный мост», «Ореховое поле» и «Тихая бухта». Отправь все восемь запросов одновременно.<|im_end|>\n<|im_start|>assistant\n<think></think>",
+  "tokens": [
+   124894,
+   124899,
+   23630,
+   207,
+   125017,
+   207,
+   38184,
+   2554,
+   6380,
+   496,
+   24954,
+   10939,
+   2169,
+   1377,
+   496,
+   19021,
+   6380,
+   496,
+   3711,
+   4121,
+   2540,
+   12309,
+   36463,
+   9937,
+   1253,
+   2367,
+   19156,
+   39810,
+   50007,
+   496,
+   29701,
+   6380,
+   36579,
+   5882,
+   6380,
+   496,
+   7022,
+   1377,
+   496,
+   38805,
+   6380,
+   36579,
+   24954,
+   6380,
+   36579,
+   5882,
+   6380,
+   496,
+   3987,
+   87961,
+   496,
+   34503,
+   6380,
+   34564,
+   24954,
+   62544,
+   496,
+   115352,
+   19550,
+   6380,
+   4330,
+   10703,
+   125018,
+   124900,
+   207,
+   124899,
+   5922,
+   207,
+   5709,
+   19853,
+   653,
+   13890,
+   614,
+   36463,
+   5458,
+   9937,
+   2910,
+   1235,
+   1973,
+   12239,
+   8989,
+   5251,
+   573,
+   10221,
+   4922,
+   1235,
+   42563,
+   591,
+   488,
+   6224,
+   8171,
+   4922,
+   1235,
+   4978,
+   8414,
+   488,
+   59608,
+   1819,
+   4922,
+   1235,
+   4530,
+   1543,
+   630,
+   6912,
+   2147,
+   21140,
+   4922,
+   1235,
+   44462,
+   17616,
+   112634,
+   27673,
+   4922,
+   1235,
+   3283,
+   3158,
+   50622,
+   1020,
+   1963,
+   4922,
+   1235,
+   4743,
+   914,
+   17370,
+   14265,
+   61566,
+   1340,
+   755,
+   1235,
+   5670,
+   6527,
+   55276,
+   6178,
+   675,
+   973,
+   7212,
+   24558,
+   10915,
+   561,
+   15206,
+   20386,
+   1415,
+   561,
+   12297,
+   12434,
+   630,
+   4421,
+   4396,
+   60640,
+   22,
+   124900,
+   207,
+   124899,
+   63514,
+   207,
+   124901,
+   124902
+  ]
+ },
+ {
+  "id": "labeled_en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Check truck A92 at depot TA78, truck B17 at depot KR39, truck G08 at depot MS77, truck B77 at depot W86 and truck R11 at depot H05. Send all requests now."
+   }
+  ],
+  "cap": 1152,
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "truck_eta",
+     "description": "Return a vehicle's ETA at the depot.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "truck": {
+        "type": "string"
+       },
+       "depot": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "truck",
+       "depot"
+      ],
+      "additionalProperties": false
+     }
+    }
+   }
+  ],
+  "thinking": false,
+  "check": [
+   [
+    "truck_eta",
+    {
+     "truck": "A92",
+     "depot": "TA78"
+    }
+   ],
+   [
+    "truck_eta",
+    {
+     "truck": "B17",
+     "depot": "KR39"
+    }
+   ],
+   [
+    "truck_eta",
+    {
+     "truck": "G08",
+     "depot": "MS77"
+    }
+   ],
+   [
+    "truck_eta",
+    {
+     "truck": "B77",
+     "depot": "W86"
+    }
+   ],
+   [
+    "truck_eta",
+    {
+     "truck": "R11",
+     "depot": "H05"
+    }
+   ]
+  ],
+  "unordered": true,
+  "prompt": "<|startoftext|><|im_start|>system\n<tools>\n{\"name\": \"truck_eta\", \"description\": \"Return a vehicle's ETA at the depot.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"truck\": {\"type\": \"string\"}, \"depot\": {\"type\": \"string\"}}, \"required\": [\"truck\", \"depot\"], \"additionalProperties\": false}}\n</tools><|im_end|>\n<|im_start|>user\nCheck truck A92 at depot TA78, truck B17 at depot KR39, truck G08 at depot MS77, truck B77 at depot W86 and truck R11 at depot H05. Send all requests now.<|im_end|>\n<|im_start|>assistant\n<think></think>",
+  "tokens": [
+   124894,
+   124899,
+   23630,
+   207,
+   125017,
+   207,
+   38184,
+   2554,
+   6380,
+   496,
+   92,
+   5815,
+   71,
+   2389,
+   1377,
+   496,
+   19021,
+   6380,
+   496,
+   17319,
+   267,
+   9551,
+   589,
+   407,
+   10123,
+   462,
+   278,
+   3993,
+   348,
+   50007,
+   496,
+   29701,
+   6380,
+   36579,
+   5882,
+   6380,
+   496,
+   7022,
+   1377,
+   496,
+   38805,
+   6380,
+   36579,
+   92,
+   5815,
+   6380,
+   36579,
+   5882,
+   6380,
+   496,
+   3987,
+   65916,
+   496,
+   634,
+   21434,
+   6380,
+   36579,
+   5882,
+   6380,
+   496,
+   3987,
+   87961,
+   496,
+   34503,
+   6380,
+   34564,
+   92,
+   5815,
+   1377,
+   496,
+   634,
+   21434,
+   62544,
+   496,
+   115352,
+   19550,
+   6380,
+   4330,
+   10703,
+   125018,
+   124900,
+   207,
+   124899,
+   5922,
+   207,
+   12108,
+   15300,
+   334,
+   9262,
+   462,
+   3993,
+   348,
+   38980,
+   2274,
+   20,
+   15300,
+   378,
+   916,
+   462,
+   3993,
+   348,
+   54502,
+   2687,
+   20,
+   15300,
+   417,
+   4027,
+   462,
+   3993,
+   348,
+   10984,
+   3055,
+   20,
+   15300,
+   378,
+   3055,
+   462,
+   3993,
+   348,
+   422,
+   8701,
+   309,
+   15300,
+   408,
+   1131,
+   462,
+   3993,
+   348,
+   403,
+   3153,
+   22,
+   26494,
+   612,
+   19352,
+   1665,
+   22,
+   124900,
+   207,
+   124899,
+   63514,
+   207,
+   124901,
+   124902
+  ]
+ },
+ {
+  "id": "product_en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Check oil, beans and pasta in zones south, east and west. I need all nine checks in one message."
+   }
+  ],
+  "cap": 1152,
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "stock_check",
+     "description": "Get current inventory by item and zone.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "item": {
+        "type": "string"
+       },
+       "zone": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "item",
+       "zone"
+      ],
+      "additionalProperties": false
+     }
+    }
+   }
+  ],
+  "thinking": false,
+  "check": [
+   [
+    "stock_check",
+    {
+     "item": "oil",
+     "zone": "south"
+    }
+   ],
+   [
+    "stock_check",
+    {
+     "item": "oil",
+     "zone": "east"
+    }
+   ],
+   [
+    "stock_check",
+    {
+     "item": "oil",
+     "zone": "west"
+    }
+   ],
+   [
+    "stock_check",
+    {
+     "item": "beans",
+     "zone": "south"
+    }
+   ],
+   [
+    "stock_check",
+    {
+     "item": "beans",
+     "zone": "east"
+    }
+   ],
+   [
+    "stock_check",
+    {
+     "item": "beans",
+     "zone": "west"
+    }
+   ],
+   [
+    "stock_check",
+    {
+     "item": "pasta",
+     "zone": "south"
+    }
+   ],
+   [
+    "stock_check",
+    {
+     "item": "pasta",
+     "zone": "east"
+    }
+   ],
+   [
+    "stock_check",
+    {
+     "item": "pasta",
+     "zone": "west"
+    }
+   ]
+  ],
+  "unordered": true,
+  "prompt": "<|startoftext|><|im_start|>system\n<tools>\n{\"name\": \"stock_check\", \"description\": \"Get current inventory by item and zone.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"item\": {\"type\": \"string\"}, \"zone\": {\"type\": \"string\"}}, \"required\": [\"item\", \"zone\"], \"additionalProperties\": false}}\n</tools><|im_end|>\n<|im_start|>user\nCheck oil, beans and pasta in zones south, east and west. I need all nine checks in one message.<|im_end|>\n<|im_start|>assistant\n<think></think>",
+  "tokens": [
+   124894,
+   124899,
+   23630,
+   207,
+   125017,
+   207,
+   38184,
+   2554,
+   6380,
+   496,
+   24373,
+   45124,
+   1377,
+   496,
+   19021,
+   6380,
+   496,
+   4997,
+   2334,
+   29673,
+   467,
+   8187,
+   309,
+   9484,
+   50007,
+   496,
+   29701,
+   6380,
+   36579,
+   5882,
+   6380,
+   496,
+   7022,
+   1377,
+   496,
+   38805,
+   6380,
+   36579,
+   4526,
+   6380,
+   36579,
+   5882,
+   6380,
+   496,
+   3987,
+   65916,
+   496,
+   11990,
+   6380,
+   36579,
+   5882,
+   6380,
+   496,
+   3987,
+   87961,
+   496,
+   34503,
+   6380,
+   34564,
+   4526,
+   1377,
+   496,
+   11990,
+   62544,
+   496,
+   115352,
+   19550,
+   6380,
+   4330,
+   10703,
+   125018,
+   124900,
+   207,
+   124899,
+   5922,
+   207,
+   12108,
+   4398,
+   20,
+   18962,
+   309,
+   37560,
+   296,
+   15551,
+   5754,
+   20,
+   8667,
+   309,
+   4855,
+   22,
+   358,
+   1094,
+   612,
+   10675,
+   25248,
+   296,
+   734,
+   5781,
+   22,
+   124900,
+   207,
+   124899,
+   63514,
+   207,
+   124901,
+   124902
+  ]
+ },
+ {
+  "id": "ambiguous_en",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Get the maintenance windows for room 1 at site B46, and room 4 at site C92. Ignore the old entry for room 2 at site B46. Send the two requests together."
+   }
+  ],
+  "cap": 1152,
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "list_runs",
+     "description": "Find a maintenance schedule by site and room.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "site": {
+        "type": "string"
+       },
+       "room": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "site",
+       "room"
+      ],
+      "additionalProperties": false
+     }
+    }
+   }
+  ],
+  "thinking": false,
+  "check": [
+   [
+    "list_runs",
+    {
+     "site": "B46",
+     "room": "1"
+    }
+   ],
+   [
+    "list_runs",
+    {
+     "site": "C92",
+     "room": "4"
+    }
+   ]
+  ],
+  "unordered": true,
+  "prompt": "<|startoftext|><|im_start|>system\n<tools>\n{\"name\": \"list_runs\", \"description\": \"Find a maintenance schedule by site and room.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"site\": {\"type\": \"string\"}, \"room\": {\"type\": \"string\"}}, \"required\": [\"site\", \"room\"], \"additionalProperties\": false}}\n</tools><|im_end|>\n<|im_start|>user\nGet the maintenance windows for room 1 at site B46, and room 4 at site C92. Ignore the old entry for room 2 at site B46. Send the two requests together.<|im_end|>\n<|im_start|>assistant\n<think></think>",
+  "tokens": [
+   124894,
+   124899,
+   23630,
+   207,
+   125017,
+   207,
+   38184,
+   2554,
+   6380,
+   496,
+   5424,
+   13752,
+   5994,
+   1377,
+   496,
+   19021,
+   6380,
+   496,
+   21737,
+   267,
+   11502,
+   14190,
+   467,
+   2974,
+   309,
+   4861,
+   50007,
+   496,
+   29701,
+   6380,
+   36579,
+   5882,
+   6380,
+   496,
+   7022,
+   1377,
+   496,
+   38805,
+   6380,
+   36579,
+   11101,
+   6380,
+   36579,
+   5882,
+   6380,
+   496,
+   3987,
+   65916,
+   496,
+   5151,
+   6380,
+   36579,
+   5882,
+   6380,
+   496,
+   3987,
+   87961,
+   496,
+   34503,
+   6380,
+   34564,
+   11101,
+   1377,
+   496,
+   5151,
+   62544,
+   496,
+   115352,
+   19550,
+   6380,
+   4330,
+   10703,
+   125018,
+   124900,
+   207,
+   124899,
+   5922,
+   207,
+   4997,
+   278,
+   11502,
+   13582,
+   374,
+   4861,
+   229,
+   25,
+   462,
+   2974,
+   378,
+   3694,
+   20,
+   309,
+   4861,
+   229,
+   28,
+   462,
+   2974,
+   340,
+   9262,
+   22,
+   22679,
+   482,
+   278,
+   2230,
+   9043,
+   374,
+   4861,
+   229,
+   26,
+   462,
+   2974,
+   378,
+   3694,
+   22,
+   26494,
+   278,
+   1046,
+   19352,
+   3157,
+   22,
+   124900,
+   207,
+   124899,
+   63514,
+   207,
+   124901,
+   124902
+  ]
+ }
+]

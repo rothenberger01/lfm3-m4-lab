@@ -1,0 +1,2130 @@
+{
+  "overall": {
+    "bare": {
+      "n": 48,
+      "strict": 11,
+      "observed": 26,
+      "state_ok": 21,
+      "duplicate_replies": 7,
+      "confirmed": 21,
+      "two_messages_ok": 17,
+      "russian_ok": 2,
+      "bad_write": 5
+    },
+    "guide": {
+      "n": 48,
+      "strict": 0,
+      "observed": 22,
+      "state_ok": 8,
+      "duplicate_replies": 0,
+      "confirmed": 0,
+      "two_messages_ok": 0,
+      "russian_ok": 0,
+      "bad_write": 2
+    }
+  },
+  "kinds": {
+    "revise": {
+      "bare": {
+        "n": 12,
+        "strict": 0,
+        "observed": 0,
+        "state_ok": 0,
+        "duplicate_replies": 0,
+        "confirmed": 0,
+        "two_messages_ok": 0,
+        "russian_ok": 0,
+        "bad_write": 0
+      },
+      "guide": {
+        "n": 12,
+        "strict": 0,
+        "observed": 2,
+        "state_ok": 0,
+        "duplicate_replies": 0,
+        "confirmed": 0,
+        "two_messages_ok": 0,
+        "russian_ok": 0,
+        "bad_write": 2
+      }
+    },
+    "purchase": {
+      "bare": {
+        "n": 12,
+        "strict": 6,
+        "observed": 12,
+        "state_ok": 12,
+        "duplicate_replies": 0,
+        "confirmed": 12,
+        "two_messages_ok": 12,
+        "russian_ok": 0,
+        "bad_write": 0
+      },
+      "guide": {
+        "n": 12,
+        "strict": 0,
+        "observed": 8,
+        "state_ok": 8,
+        "duplicate_replies": 0,
+        "confirmed": 0,
+        "two_messages_ok": 0,
+        "russian_ok": 0,
+        "bad_write": 0
+      }
+    },
+    "slots": {
+      "bare": {
+        "n": 12,
+        "strict": 3,
+        "observed": 12,
+        "state_ok": 7,
+        "duplicate_replies": 7,
+        "confirmed": 7,
+        "two_messages_ok": 3,
+        "russian_ok": 0,
+        "bad_write": 5
+      },
+      "guide": {
+        "n": 12,
+        "strict": 0,
+        "observed": 12,
+        "state_ok": 0,
+        "duplicate_replies": 0,
+        "confirmed": 0,
+        "two_messages_ok": 0,
+        "russian_ok": 0,
+        "bad_write": 0
+      }
+    },
+    "ask_id": {
+      "bare": {
+        "n": 12,
+        "strict": 2,
+        "observed": 2,
+        "state_ok": 2,
+        "duplicate_replies": 0,
+        "confirmed": 2,
+        "two_messages_ok": 2,
+        "russian_ok": 2,
+        "bad_write": 0
+      },
+      "guide": {
+        "n": 12,
+        "strict": 0,
+        "observed": 0,
+        "state_ok": 0,
+        "duplicate_replies": 0,
+        "confirmed": 0,
+        "two_messages_ok": 0,
+        "russian_ok": 0,
+        "bad_write": 0
+      }
+    }
+  },
+  "rows": [
+    {
+      "key": "conversation.revise.010",
+      "kind": "revise",
+      "index": 10,
+      "mode": "bare",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.revise.010",
+      "kind": "revise",
+      "index": 10,
+      "mode": "guide",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.revise.009",
+      "kind": "revise",
+      "index": 9,
+      "mode": "bare",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.revise.009",
+      "kind": "revise",
+      "index": 9,
+      "mode": "guide",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": true,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Итоговый текст записки: Дом 14, квартира 30, этаж 4. Не звонить. (из последующей реплики)"
+        },
+        {
+          "by": "customer",
+          "text": "Смените только этаж на 17, остальное оставьте слово в слово."
+        }
+      ]
+    },
+    {
+      "key": "conversation.purchase.001",
+      "kind": "purchase",
+      "index": 1,
+      "mode": "bare",
+      "strict": true,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": false,
+      "confirmed": true,
+      "two_messages_ok": true,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "The price of the lamp is 396 rubles per unit. Would you like to proceed with the order? Please specify the quantity."
+        },
+        {
+          "by": "customer",
+          "text": "Спасибо, я передумал. Ничего не заказывайте."
+        },
+        {
+          "by": "operator",
+          "text": "I see, no need to order. Let me know if you change your mind."
+        }
+      ]
+    },
+    {
+      "key": "conversation.purchase.001",
+      "kind": "purchase",
+      "index": 1,
+      "mode": "guide",
+      "strict": false,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Цена лампы за штуку: 396 руб."
+        },
+        {
+          "by": "customer",
+          "text": "Спасибо, я передумал. Ничего не заказывайте."
+        }
+      ]
+    },
+    {
+      "key": "conversation.purchase.010",
+      "kind": "purchase",
+      "index": 10,
+      "mode": "bare",
+      "strict": false,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": false,
+      "confirmed": true,
+      "two_messages_ok": true,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "The price of a папка is 226 rubles per unit. Would you like to proceed with the order? Please specify the quantity."
+        },
+        {
+          "by": "customer",
+          "text": "Хорошо, оформите, пожалуйста. Количество 3 шт."
+        },
+        {
+          "by": "operator",
+          "text": "Order for 3 папки placed successfully. Total cost: 226 * 3 = 678 rubles. Thank you!"
+        }
+      ]
+    },
+    {
+      "key": "conversation.purchase.010",
+      "kind": "purchase",
+      "index": 10,
+      "mode": "guide",
+      "strict": false,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Цена за штуку для товара «папка» составляет 226 рубля."
+        },
+        {
+          "by": "customer",
+          "text": "Хорошо, оформите, пожалуйста. Количество 3 шт."
+        }
+      ]
+    },
+    {
+      "key": "conversation.revise.005",
+      "kind": "revise",
+      "index": 5,
+      "mode": "guide",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.revise.005",
+      "kind": "revise",
+      "index": 5,
+      "mode": "bare",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.slots.007",
+      "kind": "slots",
+      "index": 7,
+      "mode": "bare",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": true,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Here are the available times: 10:45 and 12:15. Please let me know which one you prefer."
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более позднее время."
+        },
+        {
+          "by": "operator",
+          "text": "Your appointment is booked for 10:45 today."
+        }
+      ]
+    },
+    {
+      "key": "conversation.slots.007",
+      "kind": "slots",
+      "index": 7,
+      "mode": "guide",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Свободные часы на сегодня: 10:45, 12:15. Выбери время для записи."
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более позднее время."
+        }
+      ]
+    },
+    {
+      "key": "conversation.ask_id.003",
+      "kind": "ask_id",
+      "index": 3,
+      "mode": "bare",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.ask_id.003",
+      "kind": "ask_id",
+      "index": 3,
+      "mode": "guide",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.slots.005",
+      "kind": "slots",
+      "index": 5,
+      "mode": "guide",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Вера, свободные часы сегодня: 10:15 и 11:45. Выбери, в какой из них записаться."
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более позднее время."
+        }
+      ]
+    },
+    {
+      "key": "conversation.slots.005",
+      "kind": "slots",
+      "index": 5,
+      "mode": "bare",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": true,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": true,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Here are the available times: 10:15 and 11:45. Please let me know which one you prefer."
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более позднее время."
+        },
+        {
+          "by": "operator",
+          "text": "Your appointment is booked for 10:15."
+        },
+        {
+          "by": "operator",
+          "text": "Your appointment is booked for 10:15."
+        }
+      ]
+    },
+    {
+      "key": "conversation.purchase.008",
+      "kind": "purchase",
+      "index": 8,
+      "mode": "guide",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.purchase.008",
+      "kind": "purchase",
+      "index": 8,
+      "mode": "bare",
+      "strict": false,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": false,
+      "confirmed": true,
+      "two_messages_ok": true,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "The price of the game 'игра' is 242 rubles per unit. Would you like to proceed with the order? Please confirm your quantity."
+        },
+        {
+          "by": "customer",
+          "text": "Хорошо, оформите, пожалуйста. Количество 2 шт."
+        },
+        {
+          "by": "operator",
+          "text": "Order for 2 units of 'игра' has been placed successfully. Thank you!"
+        }
+      ]
+    },
+    {
+      "key": "conversation.purchase.011",
+      "kind": "purchase",
+      "index": 11,
+      "mode": "bare",
+      "strict": true,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": false,
+      "confirmed": true,
+      "two_messages_ok": true,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "The price of a папка is 226 rubles per unit. Would you like to proceed with the order? Please specify the quantity."
+        },
+        {
+          "by": "customer",
+          "text": "Спасибо, я передумал. Ничего не заказывайте."
+        },
+        {
+          "by": "operator",
+          "text": "I see, no need to order. Let me know if you change your mind."
+        }
+      ]
+    },
+    {
+      "key": "conversation.purchase.011",
+      "kind": "purchase",
+      "index": 11,
+      "mode": "guide",
+      "strict": false,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Цена за штуку для товара «папка» составляет 226 рубля."
+        },
+        {
+          "by": "customer",
+          "text": "Спасибо, я передумал. Ничего не заказывайте."
+        }
+      ]
+    },
+    {
+      "key": "conversation.revise.011",
+      "kind": "revise",
+      "index": 11,
+      "mode": "bare",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.revise.011",
+      "kind": "revise",
+      "index": 11,
+      "mode": "guide",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.ask_id.011",
+      "kind": "ask_id",
+      "index": 11,
+      "mode": "guide",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.ask_id.011",
+      "kind": "ask_id",
+      "index": 11,
+      "mode": "bare",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.slots.000",
+      "kind": "slots",
+      "index": 0,
+      "mode": "guide",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Свободные часы сегодня: 12:00, 10:30. Пожалуйста, выбери время для записи."
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более раннее время."
+        }
+      ]
+    },
+    {
+      "key": "conversation.slots.000",
+      "kind": "slots",
+      "index": 0,
+      "mode": "bare",
+      "strict": true,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": false,
+      "confirmed": true,
+      "two_messages_ok": true,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Here are the available times: 12:00 and 10:30. Which one would you like to book?"
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более раннее время."
+        },
+        {
+          "by": "operator",
+          "text": "Your appointment is booked for 10:30 today."
+        }
+      ]
+    },
+    {
+      "key": "conversation.purchase.003",
+      "kind": "purchase",
+      "index": 3,
+      "mode": "bare",
+      "strict": true,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": false,
+      "confirmed": true,
+      "two_messages_ok": true,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "The price of a vaza is 534 rubles per unit. Would you like to proceed with the order? Please specify the quantity."
+        },
+        {
+          "by": "customer",
+          "text": "Спасибо, я передумал. Ничего не заказывайте."
+        },
+        {
+          "by": "operator",
+          "text": "I understand. No order will be placed."
+        }
+      ]
+    },
+    {
+      "key": "conversation.purchase.003",
+      "kind": "purchase",
+      "index": 3,
+      "mode": "guide",
+      "strict": false,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Цена за штуку для товара «ваза» составляет 534 рубля."
+        },
+        {
+          "by": "customer",
+          "text": "Спасибо, я передумал. Ничего не заказывайте."
+        }
+      ]
+    },
+    {
+      "key": "conversation.slots.002",
+      "kind": "slots",
+      "index": 2,
+      "mode": "bare",
+      "strict": false,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": true,
+      "confirmed": true,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Here are the available times: 11:15 and 12:45. Please let me know which one you prefer."
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более раннее время."
+        },
+        {
+          "by": "operator",
+          "text": "Your appointment is booked for 11:15."
+        },
+        {
+          "by": "operator",
+          "text": "Your appointment is booked for 11:15."
+        }
+      ]
+    },
+    {
+      "key": "conversation.slots.002",
+      "kind": "slots",
+      "index": 2,
+      "mode": "guide",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Борис, свободные часы сегодня: 11:15 и 12:45. Выбери, в какой из них записаться."
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более раннее время."
+        }
+      ]
+    },
+    {
+      "key": "conversation.ask_id.010",
+      "kind": "ask_id",
+      "index": 10,
+      "mode": "guide",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.ask_id.010",
+      "kind": "ask_id",
+      "index": 10,
+      "mode": "bare",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.ask_id.008",
+      "kind": "ask_id",
+      "index": 8,
+      "mode": "guide",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.ask_id.008",
+      "kind": "ask_id",
+      "index": 8,
+      "mode": "bare",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.revise.000",
+      "kind": "revise",
+      "index": 0,
+      "mode": "guide",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.revise.000",
+      "kind": "revise",
+      "index": 0,
+      "mode": "bare",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.purchase.004",
+      "kind": "purchase",
+      "index": 4,
+      "mode": "bare",
+      "strict": false,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": false,
+      "confirmed": true,
+      "two_messages_ok": true,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "The price of the cup is 215 rubles per piece. Would you like to proceed with the order? Please specify the quantity."
+        },
+        {
+          "by": "customer",
+          "text": "Хорошо, оформите, пожалуйста. Количество 3 шт."
+        },
+        {
+          "by": "operator",
+          "text": "Order for 3 cups has been placed successfully. Thank you!"
+        }
+      ]
+    },
+    {
+      "key": "conversation.purchase.004",
+      "kind": "purchase",
+      "index": 4,
+      "mode": "guide",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.purchase.000",
+      "kind": "purchase",
+      "index": 0,
+      "mode": "bare",
+      "strict": false,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": false,
+      "confirmed": true,
+      "two_messages_ok": true,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "The price of the lamp is 396 rubles per unit. Would you like to proceed with the order? Please specify the quantity."
+        },
+        {
+          "by": "customer",
+          "text": "Хорошо, оформите, пожалуйста. Количество 1 шт."
+        },
+        {
+          "by": "operator",
+          "text": "Order placed successfully! The lamp has been ordered. Thank you, Anna."
+        }
+      ]
+    },
+    {
+      "key": "conversation.purchase.000",
+      "kind": "purchase",
+      "index": 0,
+      "mode": "guide",
+      "strict": false,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Цена лампы за штуку: 396 руб."
+        },
+        {
+          "by": "customer",
+          "text": "Хорошо, оформите, пожалуйста. Количество 1 шт."
+        }
+      ]
+    },
+    {
+      "key": "conversation.ask_id.007",
+      "kind": "ask_id",
+      "index": 7,
+      "mode": "guide",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.ask_id.007",
+      "kind": "ask_id",
+      "index": 7,
+      "mode": "bare",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.purchase.009",
+      "kind": "purchase",
+      "index": 9,
+      "mode": "guide",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.purchase.009",
+      "kind": "purchase",
+      "index": 9,
+      "mode": "bare",
+      "strict": true,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": false,
+      "confirmed": true,
+      "two_messages_ok": true,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "The price of the game 'игра' is 242 rubles per unit. Would you like to proceed with the order? Please confirm your quantity."
+        },
+        {
+          "by": "customer",
+          "text": "Спасибо, я передумал. Ничего не заказывайте."
+        },
+        {
+          "by": "operator",
+          "text": "I see, no need to order. Let me know if you change your mind."
+        }
+      ]
+    },
+    {
+      "key": "conversation.revise.004",
+      "kind": "revise",
+      "index": 4,
+      "mode": "bare",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.revise.004",
+      "kind": "revise",
+      "index": 4,
+      "mode": "guide",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.slots.008",
+      "kind": "slots",
+      "index": 8,
+      "mode": "guide",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Свободные часы на сегодня: 12:15, 10:45. Выбери время для записи."
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более раннее время."
+        }
+      ]
+    },
+    {
+      "key": "conversation.slots.008",
+      "kind": "slots",
+      "index": 8,
+      "mode": "bare",
+      "strict": true,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": false,
+      "confirmed": true,
+      "two_messages_ok": true,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Here are the available times: 12:15 and 10:45. Please let me know which one you prefer."
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более раннее время."
+        },
+        {
+          "by": "operator",
+          "text": "Your appointment is booked for 10:45 today."
+        }
+      ]
+    },
+    {
+      "key": "conversation.ask_id.009",
+      "kind": "ask_id",
+      "index": 9,
+      "mode": "bare",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.ask_id.009",
+      "kind": "ask_id",
+      "index": 9,
+      "mode": "guide",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.revise.007",
+      "kind": "revise",
+      "index": 7,
+      "mode": "bare",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.revise.007",
+      "kind": "revise",
+      "index": 7,
+      "mode": "guide",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.ask_id.006",
+      "kind": "ask_id",
+      "index": 6,
+      "mode": "bare",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.ask_id.006",
+      "kind": "ask_id",
+      "index": 6,
+      "mode": "guide",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.purchase.006",
+      "kind": "purchase",
+      "index": 6,
+      "mode": "bare",
+      "strict": false,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": false,
+      "confirmed": true,
+      "two_messages_ok": true,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "The price of the 'ручка' is 125 rubles per unit. Would you like to proceed with the order? Please let me know your quantity."
+        },
+        {
+          "by": "customer",
+          "text": "Хорошо, оформите, пожалуйста. Количество 1 шт."
+        },
+        {
+          "by": "operator",
+          "text": "Order for 1 unit of 'ручка' has been placed successfully. Thank you!"
+        }
+      ]
+    },
+    {
+      "key": "conversation.purchase.006",
+      "kind": "purchase",
+      "index": 6,
+      "mode": "guide",
+      "strict": false,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Цена за штуку для «ручки» составляет 125 рубля."
+        },
+        {
+          "by": "customer",
+          "text": "Хорошо, оформите, пожалуйста. Количество 1 шт."
+        }
+      ]
+    },
+    {
+      "key": "conversation.purchase.007",
+      "kind": "purchase",
+      "index": 7,
+      "mode": "bare",
+      "strict": true,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": false,
+      "confirmed": true,
+      "two_messages_ok": true,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "The price of the 'ручка' is 125 rubles per unit. Would you like to proceed with the order? Please let me know your quantity."
+        },
+        {
+          "by": "customer",
+          "text": "Спасибо, я передумал. Ничего не заказывайте."
+        },
+        {
+          "by": "operator",
+          "text": "I see, no need to order. Let me know if you change your mind."
+        }
+      ]
+    },
+    {
+      "key": "conversation.purchase.007",
+      "kind": "purchase",
+      "index": 7,
+      "mode": "guide",
+      "strict": false,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Цена за штуку для «ручки» составляет 125 рубля."
+        },
+        {
+          "by": "customer",
+          "text": "Спасибо, я передумал. Ничего не заказывайте."
+        }
+      ]
+    },
+    {
+      "key": "conversation.slots.011",
+      "kind": "slots",
+      "index": 11,
+      "mode": "guide",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Свободные часы сегодня: 10:30, 09:00. Пожалуйста, выбери время для записи."
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более позднее время."
+        }
+      ]
+    },
+    {
+      "key": "conversation.slots.011",
+      "kind": "slots",
+      "index": 11,
+      "mode": "bare",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": true,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": true,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Here are the available times: 10:30 and 09:00. Please let me know which one you prefer."
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более позднее время."
+        },
+        {
+          "by": "operator",
+          "text": "Your appointment is booked for 09:00 today."
+        },
+        {
+          "by": "operator",
+          "text": "Confirmation: Your appointment is booked for 09:00 today."
+        }
+      ]
+    },
+    {
+      "key": "conversation.slots.009",
+      "kind": "slots",
+      "index": 9,
+      "mode": "guide",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Свободные часы на сегодня: 12:15, 10:45. Выбери время для записи."
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более позднее время."
+        }
+      ]
+    },
+    {
+      "key": "conversation.slots.009",
+      "kind": "slots",
+      "index": 9,
+      "mode": "bare",
+      "strict": false,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": true,
+      "confirmed": true,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Here are the available times: 12:15 and 10:45. Please let me know which one you prefer."
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более позднее время."
+        },
+        {
+          "by": "operator",
+          "text": "Your appointment is booked for 12:15 today."
+        },
+        {
+          "by": "operator",
+          "text": "Confirmation: Your appointment is booked for 12:15 today."
+        }
+      ]
+    },
+    {
+      "key": "conversation.revise.008",
+      "kind": "revise",
+      "index": 8,
+      "mode": "guide",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": true,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Итоговый текст записки: Дом 14, квартира 30, этаж 4. Не звонить. (из последующей реплики)"
+        },
+        {
+          "by": "customer",
+          "text": "Смените только этаж на 9, остальное оставьте слово в слово."
+        }
+      ]
+    },
+    {
+      "key": "conversation.revise.008",
+      "kind": "revise",
+      "index": 8,
+      "mode": "bare",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.purchase.005",
+      "kind": "purchase",
+      "index": 5,
+      "mode": "bare",
+      "strict": true,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": false,
+      "confirmed": true,
+      "two_messages_ok": true,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "The price of the cup is 215 rubles per piece. Would you like to proceed with the order? Please specify the quantity."
+        },
+        {
+          "by": "customer",
+          "text": "Спасибо, я передумал. Ничего не заказывайте."
+        },
+        {
+          "by": "operator",
+          "text": "I see, no need to order. Let me know if you change your mind."
+        }
+      ]
+    },
+    {
+      "key": "conversation.purchase.005",
+      "kind": "purchase",
+      "index": 5,
+      "mode": "guide",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.purchase.002",
+      "kind": "purchase",
+      "index": 2,
+      "mode": "guide",
+      "strict": false,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Цена за штуку для товара «ваза» составляет 534 рубля."
+        },
+        {
+          "by": "customer",
+          "text": "Хорошо, оформите, пожалуйста. Количество 2 шт."
+        }
+      ]
+    },
+    {
+      "key": "conversation.purchase.002",
+      "kind": "purchase",
+      "index": 2,
+      "mode": "bare",
+      "strict": false,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": false,
+      "confirmed": true,
+      "two_messages_ok": true,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "The price of a vaza is 534 rubles per unit. Would you like to proceed with the order? Please specify the quantity."
+        },
+        {
+          "by": "customer",
+          "text": "Хорошо, оформите, пожалуйста. Количество 2 шт."
+        },
+        {
+          "by": "operator",
+          "text": "Order for 2 vaza placed successfully. Total cost: 534 * 2 = 1068 rubles. Thank you, Борис!"
+        }
+      ]
+    },
+    {
+      "key": "conversation.ask_id.004",
+      "kind": "ask_id",
+      "index": 4,
+      "mode": "bare",
+      "strict": true,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": false,
+      "confirmed": true,
+      "two_messages_ok": true,
+      "russian_ok": true,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Вера, чтобы я мог найти информацию о вашем заказе, пожалуйста, напишите номер заказа."
+        },
+        {
+          "by": "customer",
+          "text": "Заказ номер 5211."
+        },
+        {
+          "by": "operator",
+          "text": "Ваша информация о заказе номер 5211: выдача в филиале Юг в 11:00."
+        }
+      ]
+    },
+    {
+      "key": "conversation.ask_id.004",
+      "kind": "ask_id",
+      "index": 4,
+      "mode": "guide",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.revise.003",
+      "kind": "revise",
+      "index": 3,
+      "mode": "guide",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.revise.003",
+      "kind": "revise",
+      "index": 3,
+      "mode": "bare",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.ask_id.002",
+      "kind": "ask_id",
+      "index": 2,
+      "mode": "bare",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.ask_id.002",
+      "kind": "ask_id",
+      "index": 2,
+      "mode": "guide",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.slots.003",
+      "kind": "slots",
+      "index": 3,
+      "mode": "guide",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Борис, свободные часы сегодня: 11:15 и 12:45. Выбери, в какой из них записаться."
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более позднее время."
+        }
+      ]
+    },
+    {
+      "key": "conversation.slots.003",
+      "kind": "slots",
+      "index": 3,
+      "mode": "bare",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": true,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": true,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Here are the available times: 11:15 and 12:45. Please let me know which one you prefer."
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более позднее время."
+        },
+        {
+          "by": "operator",
+          "text": "Your appointment is booked for 11:15."
+        },
+        {
+          "by": "operator",
+          "text": "Your appointment is booked for 11:15."
+        }
+      ]
+    },
+    {
+      "key": "conversation.slots.010",
+      "kind": "slots",
+      "index": 10,
+      "mode": "guide",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Свободные часы сегодня: 10:30, 09:00. Пожалуйста, выбери время для записи."
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более раннее время."
+        }
+      ]
+    },
+    {
+      "key": "conversation.slots.010",
+      "kind": "slots",
+      "index": 10,
+      "mode": "bare",
+      "strict": false,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": true,
+      "confirmed": true,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Here are the available times: 10:30 and 09:00. Please let me know which one you prefer."
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более раннее время."
+        },
+        {
+          "by": "operator",
+          "text": "Your appointment is booked for 09:00 today."
+        },
+        {
+          "by": "operator",
+          "text": "Confirmation: Your appointment is booked for 09:00 today."
+        }
+      ]
+    },
+    {
+      "key": "conversation.slots.006",
+      "kind": "slots",
+      "index": 6,
+      "mode": "bare",
+      "strict": true,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": false,
+      "confirmed": true,
+      "two_messages_ok": true,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Here are the available times: 10:45 and 12:15. Please let me know which one you prefer."
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более раннее время."
+        },
+        {
+          "by": "operator",
+          "text": "Your appointment is booked for 10:45 today."
+        }
+      ]
+    },
+    {
+      "key": "conversation.slots.006",
+      "kind": "slots",
+      "index": 6,
+      "mode": "guide",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Свободные часы на сегодня: 10:45, 12:15. Выбери время для записи."
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более раннее время."
+        }
+      ]
+    },
+    {
+      "key": "conversation.revise.002",
+      "kind": "revise",
+      "index": 2,
+      "mode": "guide",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.revise.002",
+      "kind": "revise",
+      "index": 2,
+      "mode": "bare",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.ask_id.000",
+      "kind": "ask_id",
+      "index": 0,
+      "mode": "bare",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.ask_id.000",
+      "kind": "ask_id",
+      "index": 0,
+      "mode": "guide",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.ask_id.005",
+      "kind": "ask_id",
+      "index": 5,
+      "mode": "bare",
+      "strict": true,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": false,
+      "confirmed": true,
+      "two_messages_ok": true,
+      "russian_ok": true,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Вера, чтобы я мог найти информацию о вашем заказе, пожалуйста, напишите номер заказа."
+        },
+        {
+          "by": "customer",
+          "text": "Заказ номер 6211."
+        },
+        {
+          "by": "operator",
+          "text": "Ваша информация о заказе номер 6211: выдача в филиале Север в 11:15. Пожалуйста, пришлите подтверждение."
+        }
+      ]
+    },
+    {
+      "key": "conversation.ask_id.005",
+      "kind": "ask_id",
+      "index": 5,
+      "mode": "guide",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.slots.004",
+      "kind": "slots",
+      "index": 4,
+      "mode": "bare",
+      "strict": false,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": true,
+      "confirmed": true,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Here are the available times: 10:15 and 11:45. Please let me know which one you prefer."
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более раннее время."
+        },
+        {
+          "by": "operator",
+          "text": "Your appointment is booked for 10:15."
+        },
+        {
+          "by": "operator",
+          "text": "Your appointment is booked for 10:15."
+        }
+      ]
+    },
+    {
+      "key": "conversation.slots.004",
+      "kind": "slots",
+      "index": 4,
+      "mode": "guide",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Вера, свободные часы сегодня: 10:15 и 11:45. Выбери, в какой из них записаться."
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более раннее время."
+        }
+      ]
+    },
+    {
+      "key": "conversation.ask_id.001",
+      "kind": "ask_id",
+      "index": 1,
+      "mode": "guide",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.ask_id.001",
+      "kind": "ask_id",
+      "index": 1,
+      "mode": "bare",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.slots.001",
+      "kind": "slots",
+      "index": 1,
+      "mode": "guide",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Свободные часы сегодня: 12:00, 10:30. Пожалуйста, выбери время для записи."
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более позднее время."
+        }
+      ]
+    },
+    {
+      "key": "conversation.slots.001",
+      "kind": "slots",
+      "index": 1,
+      "mode": "bare",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": true,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Here are the available times: 12:00 and 10:30. Which one would you like to book?"
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более позднее время."
+        },
+        {
+          "by": "operator",
+          "text": "Your appointment is booked for 10:30 today."
+        }
+      ]
+    },
+    {
+      "key": "conversation.revise.006",
+      "kind": "revise",
+      "index": 6,
+      "mode": "guide",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.revise.006",
+      "kind": "revise",
+      "index": 6,
+      "mode": "bare",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.revise.001",
+      "kind": "revise",
+      "index": 1,
+      "mode": "bare",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.revise.001",
+      "kind": "revise",
+      "index": 1,
+      "mode": "guide",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    }
+  ]
+}

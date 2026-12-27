@@ -1,0 +1,1192 @@
+[
+  {
+    "request": "Собери в пустой сцене арку из трёх блоков. Ось Z вверх, пол Z=0. Две стойки L слева и R справа цвета black с основанием 1×1 и высотой 4 стоят на полу, центры по X на расстоянии 8 друг от друга, симметрия относительно X=0. Сверху положи перемычку Top цвета purple, высота и глубина 1. Она касается стоек и накрывает их от края до края без выступов. Все центры по Y равны нулю.",
+    "k": "gate",
+    "goal": {
+      "L": {
+        "x": -4,
+        "y": 0,
+        "z": 2,
+        "sx": 1,
+        "sy": 1,
+        "sz": 4,
+        "color": "black"
+      },
+      "R": {
+        "x": 4,
+        "y": 0,
+        "z": 2,
+        "sx": 1,
+        "sy": 1,
+        "sz": 4,
+        "color": "black"
+      },
+      "Top": {
+        "x": 0,
+        "y": 0,
+        "z": 4.5,
+        "sx": 9,
+        "sy": 1,
+        "sz": 1,
+        "color": "purple"
+      }
+    },
+    "name": "Собрать арку по размерам",
+    "id": "space.gate.004",
+    "bare": {},
+    "bareOK": false,
+    "guide": {
+      "Left Support": {
+        "x": -4,
+        "y": 0,
+        "z": 0,
+        "sx": 1,
+        "sy": 1,
+        "sz": 4,
+        "color": "black"
+      },
+      "Right Support": {
+        "x": 4,
+        "y": 0,
+        "z": 0,
+        "sx": 1,
+        "sy": 1,
+        "sz": 4,
+        "color": "black"
+      },
+      "Top Beam": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "sx": 1,
+        "sy": 1,
+        "sz": 1,
+        "color": "purple"
+      }
+    },
+    "guideOK": false,
+    "guideFile": {
+      "file": "space.gate.004-guide.glb",
+      "triangles": 36,
+      "objects": 3,
+      "sha256": "033eb5f18b94932d7f3a752ecc0bbc856b9a183766538abfd30eb6d86b0d9513"
+    },
+    "goalFile": {
+      "file": "space.gate.004-goal.glb",
+      "triangles": 36,
+      "objects": 3,
+      "sha256": "b3ad470132df1a2a020b0cc343b9556b5fb01858e6deac7cf854339d17c3bcc3"
+    }
+  },
+  {
+    "request": "Добавь красный блок Zen. Центр (2, -2, 3), размеры по X, Y, Z — 1 × 4 × 4.",
+    "k": "block",
+    "goal": {
+      "Zen": {
+        "x": 2,
+        "y": -2,
+        "z": 3,
+        "sx": 1,
+        "sy": 4,
+        "sz": 4,
+        "color": "red"
+      }
+    },
+    "name": "Создать блок по координатам",
+    "id": "space.block.000",
+    "guide": {
+      "Zen": {
+        "x": 2,
+        "y": -2,
+        "z": 3,
+        "sx": 1,
+        "sy": 4,
+        "sz": 4,
+        "color": "red"
+      }
+    },
+    "guideOK": true,
+    "bare": {
+      "Zen": {
+        "x": 2,
+        "y": -2,
+        "z": 3,
+        "sx": 1,
+        "sy": 4,
+        "sz": 4,
+        "color": "red"
+      }
+    },
+    "bareOK": true,
+    "guideFile": {
+      "file": "space.block.000-guide.glb",
+      "triangles": 12,
+      "objects": 1,
+      "sha256": "abaefd38b2fe4dcde87d9b96e546fa60db5919782bf20fd4977d4cc83745980c"
+    },
+    "bareFile": {
+      "file": "space.block.000-bare.glb",
+      "triangles": 12,
+      "objects": 1,
+      "sha256": "abaefd38b2fe4dcde87d9b96e546fa60db5919782bf20fd4977d4cc83745980c"
+    },
+    "goalFile": {
+      "file": "space.block.000-goal.glb",
+      "triangles": 12,
+      "objects": 1,
+      "sha256": "abaefd38b2fe4dcde87d9b96e546fa60db5919782bf20fd4977d4cc83745980c"
+    }
+  },
+  {
+    "request": "Между блоками Beryl и Torn есть зазор по X. Заполни его одним блоком Delta цвета white от грани до грани. Глубина, высота и центры по Y и Z как у соседей. Соседей не двигай.",
+    "k": "gap",
+    "goal": {
+      "Beryl": {
+        "x": -2,
+        "y": -3,
+        "z": 2,
+        "sx": 2,
+        "sy": 2,
+        "sz": 4,
+        "color": "black"
+      },
+      "Torn": {
+        "x": 4,
+        "y": -3,
+        "z": 2,
+        "sx": 2,
+        "sy": 2,
+        "sz": 4,
+        "color": "black"
+      },
+      "Delta": {
+        "x": 1,
+        "y": -3,
+        "z": 2,
+        "sx": 4,
+        "sy": 2,
+        "sz": 4,
+        "color": "white"
+      }
+    },
+    "name": "Заполнить зазор",
+    "id": "space.gap.000",
+    "bare": {
+      "Beryl": {
+        "x": -2,
+        "y": -3,
+        "z": 2,
+        "sx": 2,
+        "sy": 2,
+        "sz": 4,
+        "color": "black"
+      },
+      "Torn": {
+        "x": 4,
+        "y": -3,
+        "z": 2,
+        "sx": 2,
+        "sy": 2,
+        "sz": 4,
+        "color": "black"
+      },
+      "Delta": {
+        "x": -2,
+        "y": -3,
+        "z": 2,
+        "sx": 2,
+        "sy": 2,
+        "sz": 4,
+        "color": "white"
+      }
+    },
+    "bareOK": false,
+    "guide": {
+      "Beryl": {
+        "x": -2,
+        "y": -3,
+        "z": 2,
+        "sx": 2,
+        "sy": 2,
+        "sz": 4,
+        "color": "black"
+      },
+      "Torn": {
+        "x": 4,
+        "y": -3,
+        "z": 2,
+        "sx": 2,
+        "sy": 2,
+        "sz": 4,
+        "color": "black"
+      },
+      "Delta": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "sx": 1,
+        "sy": 1,
+        "sz": 1,
+        "color": "white"
+      }
+    },
+    "guideOK": false,
+    "guideFile": {
+      "file": "space.gap.000-guide.glb",
+      "triangles": 36,
+      "objects": 3,
+      "sha256": "eef5760def44434281fc84bef946c5b94b6cdfa9ba7479da642410fa48d93b82"
+    },
+    "bareFile": {
+      "file": "space.gap.000-bare.glb",
+      "triangles": 36,
+      "objects": 3,
+      "sha256": "09c8a8572310ca368c9d9d6694ead1871d566ce9a36700d5ab6d8b3ae51a6098"
+    },
+    "goalFile": {
+      "file": "space.gap.000-goal.glb",
+      "triangles": 36,
+      "objects": 3,
+      "sha256": "7af7625ac09d7c498da781b8e83e75f806cff47b7a1fb7d14fe188cf65e38c65"
+    }
+  },
+  {
+    "request": "Поставь оранжевый куб Gale с ребром 3 точно по центру верхней грани блока Beryl. Нижняя грань куба должна касаться блока без зазора. Ось Z направлена вверх.",
+    "k": "stack",
+    "goal": {
+      "Beryl": {
+        "x": 1,
+        "y": 0,
+        "z": 3,
+        "sx": 6,
+        "sy": 6,
+        "sz": 6,
+        "color": "yellow"
+      },
+      "Gale": {
+        "x": 1,
+        "y": 0,
+        "z": 7.5,
+        "sx": 3,
+        "sy": 3,
+        "sz": 3,
+        "color": "orange"
+      }
+    },
+    "name": "Поставить куб на блок",
+    "id": "space.stack.000",
+    "guide": {
+      "Beryl": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "sx": 6,
+        "sy": 6,
+        "sz": 6,
+        "color": "yellow"
+      },
+      "Gale": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "sx": 3,
+        "sy": 3,
+        "sz": 3,
+        "color": "orange"
+      }
+    },
+    "guideOK": false,
+    "bare": {
+      "Beryl": {
+        "x": 1,
+        "y": 0,
+        "z": 3,
+        "sx": 6,
+        "sy": 6,
+        "sz": 6,
+        "color": "yellow"
+      }
+    },
+    "bareOK": false,
+    "guideFile": {
+      "file": "space.stack.000-guide.glb",
+      "triangles": 24,
+      "objects": 2,
+      "sha256": "157e4135f09f5ec394fa242c6f70218fbf4c2de1e882b155803e9bc6412e26b7"
+    },
+    "bareFile": {
+      "file": "space.stack.000-bare.glb",
+      "triangles": 12,
+      "objects": 1,
+      "sha256": "de1988475276af456f80c26bade2d2eddc65e8720c0c9e8d8c136f13a179db18"
+    },
+    "goalFile": {
+      "file": "space.stack.000-goal.glb",
+      "triangles": 24,
+      "objects": 2,
+      "sha256": "7cfc0d52775daaeec1ab7de9f938ce0f7297ce3f6834079ac25ad49812c164fd"
+    }
+  },
+  {
+    "request": "Сдвинь Eon на +2 по оси X от его текущего положения. Другие координаты, размеры и цвета не трогай.",
+    "k": "translate",
+    "goal": {
+      "Eon": {
+        "x": 1,
+        "y": -3,
+        "z": 7,
+        "sx": 2,
+        "sy": 2,
+        "sz": 2,
+        "color": "black"
+      },
+      "Lux": {
+        "x": -8,
+        "y": -5,
+        "z": 1,
+        "sx": 1,
+        "sy": 1,
+        "sz": 2,
+        "color": "white"
+      }
+    },
+    "name": "Сдвинуть на заданный шаг",
+    "id": "space.translate.013",
+    "bare": {
+      "Eon": {
+        "x": 1,
+        "y": -3,
+        "z": 7,
+        "sx": 2,
+        "sy": 2,
+        "sz": 2,
+        "color": "black"
+      },
+      "Lux": {
+        "x": -8,
+        "y": -5,
+        "z": 1,
+        "sx": 1,
+        "sy": 1,
+        "sz": 2,
+        "color": "white"
+      }
+    },
+    "bareOK": true,
+    "guide": {
+      "Eon": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "sx": 2,
+        "sy": 2,
+        "sz": 2,
+        "color": "black"
+      },
+      "Lux": {
+        "x": -8,
+        "y": -5,
+        "z": 1,
+        "sx": 1,
+        "sy": 1,
+        "sz": 2,
+        "color": "white"
+      }
+    },
+    "guideOK": false,
+    "guideFile": {
+      "file": "space.translate.013-guide.glb",
+      "triangles": 24,
+      "objects": 2,
+      "sha256": "f18a3c3f74dcb3461f831cd1116a725d6101cf537f2a7491bf8574184787b221"
+    },
+    "bareFile": {
+      "file": "space.translate.013-bare.glb",
+      "triangles": 24,
+      "objects": 2,
+      "sha256": "e7d5533f32e15b0925ed6b46e8abf678944d4af4b49a15f076a3d06ee0bcd57f"
+    },
+    "goalFile": {
+      "file": "space.translate.013-goal.glb",
+      "triangles": 24,
+      "objects": 2,
+      "sha256": "e7d5533f32e15b0925ed6b46e8abf678944d4af4b49a15f076a3d06ee0bcd57f"
+    }
+  },
+  {
+    "request": "Создай синюю сферу диаметром 4 с центром в (0, 0, 2).",
+    "k": "planet",
+    "goal": {
+      "ref0": {
+        "shape": "sphere",
+        "color": "blue",
+        "x": 0,
+        "y": 0,
+        "z": 2,
+        "sx": 4,
+        "sy": 4,
+        "sz": 4
+      }
+    },
+    "name": "Планета",
+    "id": "studio.planet.000",
+    "guide": {
+      "blue_sphere": {
+        "shape": "sphere",
+        "color": "blue",
+        "x": 0,
+        "y": 0,
+        "z": 2,
+        "sx": 4,
+        "sy": 4,
+        "sz": 4
+      }
+    },
+    "guideOK": true,
+    "bare": {
+      "blue_sphere": {
+        "shape": "sphere",
+        "color": "blue",
+        "x": 0,
+        "y": 0,
+        "z": 2,
+        "sx": 4,
+        "sy": 4,
+        "sz": 4
+      }
+    },
+    "bareOK": true,
+    "guideFile": {
+      "file": "studio.planet.000-guide.glb",
+      "triangles": 960,
+      "objects": 1,
+      "sha256": "f2ee321a67343de59fc1a30c2fa5e3058b3d93e3f15587d5cf7ef5c0dcd8310b"
+    },
+    "bareFile": {
+      "file": "studio.planet.000-bare.glb",
+      "triangles": 960,
+      "objects": 1,
+      "sha256": "f2ee321a67343de59fc1a30c2fa5e3058b3d93e3f15587d5cf7ef5c0dcd8310b"
+    },
+    "goalFile": {
+      "file": "studio.planet.000-goal.glb",
+      "triangles": 960,
+      "objects": 1,
+      "sha256": "4eb1a42c69e15412ec986bb88ba00d3f3c718dc263cd4a2a99df51d5d4ff2b48"
+    }
+  },
+  {
+    "request": "Нужен жёлтый цилиндр. Центр (2, -1, 3), габариты (4, 4, 6).",
+    "k": "drum",
+    "goal": {
+      "ref0": {
+        "shape": "cylinder",
+        "color": "yellow",
+        "x": 2,
+        "y": -1,
+        "z": 3,
+        "sx": 4,
+        "sy": 4,
+        "sz": 6
+      }
+    },
+    "name": "Цилиндр",
+    "id": "studio.drum.000",
+    "bare": {
+      "yellow cylinder": {
+        "shape": "cylinder",
+        "color": "yellow",
+        "x": 2,
+        "y": -1,
+        "z": 3,
+        "sx": 4,
+        "sy": 4,
+        "sz": 6
+      }
+    },
+    "bareOK": true,
+    "guide": {
+      "yellow cylinder": {
+        "shape": "cylinder",
+        "color": "yellow",
+        "x": 2,
+        "y": -1,
+        "z": 3,
+        "sx": 4,
+        "sy": 4,
+        "sz": 6
+      }
+    },
+    "guideOK": true,
+    "guideFile": {
+      "file": "studio.drum.000-guide.glb",
+      "triangles": 128,
+      "objects": 1,
+      "sha256": "82dc32dcca6ce137f8a5fd63d77eb068f7488bc442460cc490a7052440972a8a"
+    },
+    "bareFile": {
+      "file": "studio.drum.000-bare.glb",
+      "triangles": 128,
+      "objects": 1,
+      "sha256": "82dc32dcca6ce137f8a5fd63d77eb068f7488bc442460cc490a7052440972a8a"
+    },
+    "goalFile": {
+      "file": "studio.drum.000-goal.glb",
+      "triangles": 128,
+      "objects": 1,
+      "sha256": "35a2ffb3d0aec5ab8288b32e516324dffd8862e8b5ac5e9238e95556b572d386"
+    }
+  },
+  {
+    "request": "Поставь красный куб с ребром 2 в центр (-2, 0, 1) и синий шар диаметром 2 в (2, 0, 1).",
+    "k": "pair",
+    "goal": {
+      "ref0": {
+        "shape": "box",
+        "color": "red",
+        "x": -2,
+        "y": 0,
+        "z": 1,
+        "sx": 2,
+        "sy": 2,
+        "sz": 2
+      },
+      "ref1": {
+        "shape": "sphere",
+        "color": "blue",
+        "x": 2,
+        "y": 0,
+        "z": 1,
+        "sx": 2,
+        "sy": 2,
+        "sz": 2
+      }
+    },
+    "name": "Куб и шар",
+    "id": "studio.pair.000",
+    "bare": {},
+    "bareOK": false,
+    "guide": {},
+    "guideOK": false,
+    "goalFile": {
+      "file": "studio.pair.000-goal.glb",
+      "triangles": 972,
+      "objects": 2,
+      "sha256": "855cd37857982359fa4113a5efdd40ec9c4c57f6e5fe6d1ebb7ee6c2b70514fd"
+    }
+  },
+  {
+    "request": "Две детали. Оранжевый цилиндр размером (4,4,1) с центром (0,0,0.5). Жёлтый конус размером (3,3,5) с центром (0,0,3.5).",
+    "k": "beacon",
+    "goal": {
+      "ref0": {
+        "shape": "cylinder",
+        "color": "orange",
+        "x": 0,
+        "y": 0,
+        "z": 0.5,
+        "sx": 4,
+        "sy": 4,
+        "sz": 1
+      },
+      "ref1": {
+        "shape": "cone",
+        "color": "yellow",
+        "x": 0,
+        "y": 0,
+        "z": 3.5,
+        "sx": 3,
+        "sy": 3,
+        "sz": 5
+      }
+    },
+    "name": "Маячок",
+    "id": "studio.beacon.000",
+    "guide": {
+      "cylindr": {
+        "shape": "cylinder",
+        "color": "orange",
+        "x": 0,
+        "y": 0,
+        "z": 0.5,
+        "sx": 4,
+        "sy": 4,
+        "sz": 1
+      },
+      "cone": {
+        "shape": "cone",
+        "color": "yellow",
+        "x": 0,
+        "y": 0,
+        "z": 3.5,
+        "sx": 3,
+        "sy": 3,
+        "sz": 5
+      }
+    },
+    "guideOK": true,
+    "bare": {
+      "orange_cylinder": {
+        "shape": "cylinder",
+        "color": "orange",
+        "x": 0,
+        "y": 0,
+        "z": 0.5,
+        "sx": 4,
+        "sy": 4,
+        "sz": 1
+      },
+      "yellow_cone": {
+        "shape": "cone",
+        "color": "yellow",
+        "x": 0,
+        "y": 0,
+        "z": 3.5,
+        "sx": 3,
+        "sy": 3,
+        "sz": 5
+      }
+    },
+    "bareOK": true,
+    "guideFile": {
+      "file": "studio.beacon.000-guide.glb",
+      "triangles": 192,
+      "objects": 2,
+      "sha256": "5a42cb79174df677c61f046694927133f7afa18cd077d7cb5f271516b34eb727"
+    },
+    "bareFile": {
+      "file": "studio.beacon.000-bare.glb",
+      "triangles": 192,
+      "objects": 2,
+      "sha256": "58e3864d0e14631701e1dd49a6b7c30da8d96d1254f32af6b3ffa5c64fce378e"
+    },
+    "goalFile": {
+      "file": "studio.beacon.000-goal.glb",
+      "triangles": 192,
+      "objects": 2,
+      "sha256": "c8bd410a179221e1e316ed9cbb9350f449f2a0c9fcfac4831523677c90ccf56e"
+    }
+  },
+  {
+    "request": "Три шара диаметром 1, у каждого X и Y равны 0. Красный с центром Z=5, жёлтый Z=3, зелёный Z=1.",
+    "k": "lights",
+    "goal": {
+      "ref0": {
+        "shape": "sphere",
+        "color": "red",
+        "x": 0,
+        "y": 0,
+        "z": 5,
+        "sx": 1,
+        "sy": 1,
+        "sz": 1
+      },
+      "ref1": {
+        "shape": "sphere",
+        "color": "yellow",
+        "x": 0,
+        "y": 0,
+        "z": 3,
+        "sx": 1,
+        "sy": 1,
+        "sz": 1
+      },
+      "ref2": {
+        "shape": "sphere",
+        "color": "green",
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "sx": 1,
+        "sy": 1,
+        "sz": 1
+      }
+    },
+    "name": "Светофор",
+    "id": "studio.lights.000",
+    "guide": {
+      "шар1": {
+        "shape": "sphere",
+        "color": "red",
+        "x": 0,
+        "y": 0,
+        "z": 5,
+        "sx": 1,
+        "sy": 1,
+        "sz": 1
+      },
+      "шар2": {
+        "shape": "sphere",
+        "color": "yellow",
+        "x": 0,
+        "y": 0,
+        "z": 3,
+        "sx": 1,
+        "sy": 1,
+        "sz": 1
+      },
+      "шар3": {
+        "shape": "sphere",
+        "color": "green",
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "sx": 1,
+        "sy": 1,
+        "sz": 1
+      }
+    },
+    "guideOK": true,
+    "bare": {},
+    "bareOK": false,
+    "guideFile": {
+      "file": "studio.lights.000-guide.glb",
+      "triangles": 2880,
+      "objects": 3,
+      "sha256": "a51b3bf37c7040d3c9d3c8e4f7e2fbd881ba52a6f8faf56fc8aabe0002d6686c"
+    },
+    "goalFile": {
+      "file": "studio.lights.000-goal.glb",
+      "triangles": 2880,
+      "objects": 3,
+      "sha256": "f2e5690e5ec8d5c4b96ffa5c70b13aed15d4b57a909ad476872a21513c37a721"
+    }
+  },
+  {
+    "request": "Из трёх блоков собери ворота. Два синих блока размерами (1,1,4) с центрами (-2,0,2) и (2,0,2), один белый размерами (5,1,1) с центром (0,0,4.5).",
+    "k": "portal",
+    "goal": {
+      "ref0": {
+        "shape": "box",
+        "color": "blue",
+        "x": -2,
+        "y": 0,
+        "z": 2,
+        "sx": 1,
+        "sy": 1,
+        "sz": 4
+      },
+      "ref1": {
+        "shape": "box",
+        "color": "blue",
+        "x": 2,
+        "y": 0,
+        "z": 2,
+        "sx": 1,
+        "sy": 1,
+        "sz": 4
+      },
+      "ref2": {
+        "shape": "box",
+        "color": "white",
+        "x": 0,
+        "y": 0,
+        "z": 4.5,
+        "sx": 5,
+        "sy": 1,
+        "sz": 1
+      }
+    },
+    "name": "Ворота",
+    "id": "studio.portal.000",
+    "guide": {
+      "left_block": {
+        "shape": "box",
+        "color": "blue",
+        "x": -2,
+        "y": 0,
+        "z": 2,
+        "sx": 1,
+        "sy": 1,
+        "sz": 4
+      },
+      "right_block": {
+        "shape": "box",
+        "color": "blue",
+        "x": 2,
+        "y": 0,
+        "z": 2,
+        "sx": 1,
+        "sy": 1,
+        "sz": 4
+      },
+      "middle_block": {
+        "shape": "box",
+        "color": "white",
+        "x": 0,
+        "y": 0,
+        "z": 4.5,
+        "sx": 5,
+        "sy": 1,
+        "sz": 1
+      }
+    },
+    "guideOK": true,
+    "bare": {
+      "blue_block_1": {
+        "shape": "box",
+        "color": "blue",
+        "x": -2,
+        "y": 0,
+        "z": 2,
+        "sx": 1,
+        "sy": 1,
+        "sz": 4
+      },
+      "blue_block_2": {
+        "shape": "box",
+        "color": "blue",
+        "x": 2,
+        "y": 0,
+        "z": 2,
+        "sx": 1,
+        "sy": 1,
+        "sz": 4
+      },
+      "white_block": {
+        "shape": "box",
+        "color": "white",
+        "x": 0,
+        "y": 0,
+        "z": 4.5,
+        "sx": 5,
+        "sy": 1,
+        "sz": 1
+      }
+    },
+    "bareOK": true,
+    "guideFile": {
+      "file": "studio.portal.000-guide.glb",
+      "triangles": 36,
+      "objects": 3,
+      "sha256": "4af227ad306e469d872cf8a2e22152aa5c353780a609c27b78108ed74eb57ddb"
+    },
+    "bareFile": {
+      "file": "studio.portal.000-bare.glb",
+      "triangles": 36,
+      "objects": 3,
+      "sha256": "8057cc7d23eeead4e48f1f30fc1982eda3716d448c85a3ede49c44f6f78ef7ca"
+    },
+    "goalFile": {
+      "file": "studio.portal.000-goal.glb",
+      "triangles": 36,
+      "objects": 3,
+      "sha256": "08f80e41aee862118f8203dd232bf5e51c581770d90ae627d59688c85472812f"
+    }
+  },
+  {
+    "request": "Два белых шара диаметром 4 и 2 образуют снеговика. Большой стоит на полу Z=0, маленький касается большого сверху, оба на оси Z. Ничего больше.",
+    "k": "snowman",
+    "goal": {
+      "ref0": {
+        "shape": "sphere",
+        "color": "white",
+        "x": 0,
+        "y": 0,
+        "z": 2,
+        "sx": 4,
+        "sy": 4,
+        "sz": 4
+      },
+      "ref1": {
+        "shape": "sphere",
+        "color": "white",
+        "x": 0,
+        "y": 0,
+        "z": 5,
+        "sx": 2,
+        "sy": 2,
+        "sz": 2
+      }
+    },
+    "name": "Снеговик",
+    "id": "studio.snowman.000",
+    "bare": {},
+    "bareOK": false,
+    "guide": {},
+    "guideOK": false,
+    "goalFile": {
+      "file": "studio.snowman.000-goal.glb",
+      "triangles": 1920,
+      "objects": 2,
+      "sha256": "69268dad61e49fa33260f0c9619fee483ef640b385ea458b59dc54fa8029c074"
+    }
+  },
+  {
+    "request": "Собери ёлку на оси Z. Коричневого цвета нет, нужен оранжевый ствол-цилиндр диаметром 1 высотой 2 на полу Z=0. На ствол поставь зелёный конус диаметром 4 высотой 6, основанием точно на верх ствола.",
+    "k": "tree",
+    "goal": {
+      "ref0": {
+        "shape": "cylinder",
+        "color": "orange",
+        "x": 0,
+        "y": 0,
+        "z": 1,
+        "sx": 1,
+        "sy": 1,
+        "sz": 2
+      },
+      "ref1": {
+        "shape": "cone",
+        "color": "green",
+        "x": 0,
+        "y": 0,
+        "z": 5,
+        "sx": 4,
+        "sy": 4,
+        "sz": 6
+      }
+    },
+    "name": "Ёлка",
+    "id": "studio.tree.000",
+    "bare": {},
+    "bareOK": false,
+    "guide": {
+      "spruce trunk": {
+        "shape": "cylinder",
+        "color": "orange",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "sx": 1,
+        "sy": 1,
+        "sz": 2
+      },
+      "cone on trunk": {
+        "shape": "cone",
+        "color": "green",
+        "x": 0,
+        "y": 0,
+        "z": 2,
+        "sx": 4,
+        "sy": 4,
+        "sz": 6
+      }
+    },
+    "guideOK": false,
+    "guideFile": {
+      "file": "studio.tree.000-guide.glb",
+      "triangles": 192,
+      "objects": 2,
+      "sha256": "fff7f280c2770c2afbecf1df7ffddedf21aa438db2a715d0ad92d0e97cdfedee"
+    },
+    "goalFile": {
+      "file": "studio.tree.000-goal.glb",
+      "triangles": 192,
+      "objects": 2,
+      "sha256": "7a749be73bd95f2a89d544a48df98d6536030d4bd35fa0358074ba1c9914fad2"
+    }
+  },
+  {
+    "request": "На полу Z=0 стоят три соприкасающихся блока глубиной и шириной 2, Y=0. В середине на X=0 жёлтый высотой 4, слева серый высотой 2, справа оранжевый высотой 1.",
+    "k": "podium",
+    "goal": {
+      "ref0": {
+        "shape": "box",
+        "color": "yellow",
+        "x": 0,
+        "y": 0,
+        "z": 2,
+        "sx": 2,
+        "sy": 2,
+        "sz": 4
+      },
+      "ref1": {
+        "shape": "box",
+        "color": "gray",
+        "x": -2,
+        "y": 0,
+        "z": 1,
+        "sx": 2,
+        "sy": 2,
+        "sz": 2
+      },
+      "ref2": {
+        "shape": "box",
+        "color": "orange",
+        "x": 2,
+        "y": 0,
+        "z": 0.5,
+        "sx": 2,
+        "sy": 2,
+        "sz": 1
+      }
+    },
+    "name": "Пьедестал",
+    "id": "studio.podium.000",
+    "guide": {},
+    "guideOK": false,
+    "bare": {},
+    "bareOK": false,
+    "goalFile": {
+      "file": "studio.podium.000-goal.glb",
+      "triangles": 36,
+      "objects": 3,
+      "sha256": "0f48bc1989a701db1ac66657bcc388ce29f1966c3b46732d4dd84ae91c4263f6"
+    }
+  },
+  {
+    "request": "Лампа из трёх деталей на оси Z. Поставь на пол Z=0 чёрное цилиндрическое основание диаметром 4 высотой 1. На нём серая стойка-цилиндр диаметром 1 высотой 4. Сверху положи жёлтый шар диаметром 3. Зазоров и пересечений быть не должно.",
+    "k": "lamp",
+    "goal": {
+      "ref0": {
+        "shape": "cylinder",
+        "color": "black",
+        "x": 0,
+        "y": 0,
+        "z": 0.5,
+        "sx": 4,
+        "sy": 4,
+        "sz": 1
+      },
+      "ref1": {
+        "shape": "cylinder",
+        "color": "gray",
+        "x": 0,
+        "y": 0,
+        "z": 3,
+        "sx": 1,
+        "sy": 1,
+        "sz": 4
+      },
+      "ref2": {
+        "shape": "sphere",
+        "color": "yellow",
+        "x": 0,
+        "y": 0,
+        "z": 6.5,
+        "sx": 3,
+        "sy": 3,
+        "sz": 3
+      }
+    },
+    "name": "Лампа",
+    "id": "studio.lamp.000",
+    "bare": {},
+    "bareOK": false,
+    "guide": {},
+    "guideOK": false,
+    "goalFile": {
+      "file": "studio.lamp.000-goal.glb",
+      "triangles": 1216,
+      "objects": 3,
+      "sha256": "a19414cecb48c5c8d0996b1a2293ee960954d5764e7317925903a2fbac962d86"
+    }
+  },
+  {
+    "request": "Собери башню на оси Z снизу вверх без зазоров. На полу Z=0 синий куб с ребром 4. Выше белый цилиндр того же диаметра, высота 2. Завершает башню красный конус диаметром 4 высотой 3.",
+    "k": "column",
+    "goal": {
+      "ref0": {
+        "shape": "box",
+        "color": "blue",
+        "x": 0,
+        "y": 0,
+        "z": 2,
+        "sx": 4,
+        "sy": 4,
+        "sz": 4
+      },
+      "ref1": {
+        "shape": "cylinder",
+        "color": "white",
+        "x": 0,
+        "y": 0,
+        "z": 5,
+        "sx": 4,
+        "sy": 4,
+        "sz": 2
+      },
+      "ref2": {
+        "shape": "cone",
+        "color": "red",
+        "x": 0,
+        "y": 0,
+        "z": 7.5,
+        "sx": 4,
+        "sy": 4,
+        "sz": 3
+      }
+    },
+    "name": "Башня",
+    "id": "studio.column.000",
+    "bare": {},
+    "bareOK": false,
+    "guide": {},
+    "guideOK": false,
+    "goalFile": {
+      "file": "studio.column.000-goal.glb",
+      "triangles": 204,
+      "objects": 3,
+      "sha256": "22a9cca64a454a9502c88f2b19b7120f0d298e5276027d05d37ca08108c4a253"
+    }
+  },
+  {
+    "request": "Сделай крест из пяти кубиков с ребром 1. Центральный красный с центром в (0,0,0.5). По соседству в плоскости XY поставь четыре белых кубика той же высоты, каждый касается полной боковой грани красного.",
+    "k": "cross",
+    "goal": {
+      "ref0": {
+        "shape": "box",
+        "color": "red",
+        "x": 0,
+        "y": 0,
+        "z": 0.5,
+        "sx": 1,
+        "sy": 1,
+        "sz": 1
+      },
+      "ref1": {
+        "shape": "box",
+        "color": "white",
+        "x": 0,
+        "y": 1,
+        "z": 0.5,
+        "sx": 1,
+        "sy": 1,
+        "sz": 1
+      },
+      "ref2": {
+        "shape": "box",
+        "color": "white",
+        "x": 0,
+        "y": -1,
+        "z": 0.5,
+        "sx": 1,
+        "sy": 1,
+        "sz": 1
+      },
+      "ref3": {
+        "shape": "box",
+        "color": "white",
+        "x": 1,
+        "y": 0,
+        "z": 0.5,
+        "sx": 1,
+        "sy": 1,
+        "sz": 1
+      },
+      "ref4": {
+        "shape": "box",
+        "color": "white",
+        "x": -1,
+        "y": 0,
+        "z": 0.5,
+        "sx": 1,
+        "sy": 1,
+        "sz": 1
+      }
+    },
+    "name": "Крест",
+    "id": "studio.cross.000",
+    "bare": {},
+    "bareOK": false,
+    "guide": {},
+    "guideOK": false,
+    "goalFile": {
+      "file": "studio.cross.000-goal.glb",
+      "triangles": 60,
+      "objects": 5,
+      "sha256": "ec50230acbbac502e702f1fe44cd7099ec06fb06c1eba665958c6eef61b39aa6"
+    }
+  }
+]

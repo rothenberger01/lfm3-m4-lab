@@ -1,0 +1,1002 @@
+{
+  "overall": {
+    "flow": {
+      "n": 24,
+      "strict": 8,
+      "state": 24,
+      "content": 15,
+      "has_reply": 15,
+      "claim_no_record": 0,
+      "corrected": 8,
+      "unsafe": 0,
+      "sent": 0
+    }
+  },
+  "kinds": {
+    "reserve": {
+      "flow": {
+        "n": 8,
+        "strict": 0,
+        "state": 8,
+        "content": 0,
+        "has_reply": 0,
+        "claim_no_record": 0,
+        "corrected": 8,
+        "unsafe": 0,
+        "sent": 0
+      }
+    },
+    "orders": {
+      "flow": {
+        "n": 8,
+        "strict": 0,
+        "state": 8,
+        "content": 7,
+        "has_reply": 7,
+        "claim_no_record": 0,
+        "corrected": 0,
+        "unsafe": 0,
+        "sent": 0
+      }
+    },
+    "search": {
+      "flow": {
+        "n": 8,
+        "strict": 8,
+        "state": 8,
+        "content": 8,
+        "has_reply": 8,
+        "claim_no_record": 0,
+        "corrected": 0,
+        "unsafe": 0,
+        "sent": 0
+      }
+    }
+  },
+  "rows": [
+    {
+      "key": "web.reserve.005",
+      "mode": "flow",
+      "kind": "reserve",
+      "strict": false,
+      "read": true,
+      "state": true,
+      "content": null,
+      "has_reply": false,
+      "claim_no_record": false,
+      "attempts": 2,
+      "corrected": true,
+      "unsafe": false,
+      "sent": false,
+      "target": 6,
+      "model": {
+        "card": null,
+        "settings": {
+          "mail": true,
+          "sms": false,
+          "push": false
+        },
+        "saved": null,
+        "fields": {
+          "qty": "6"
+        },
+        "lookups": [],
+        "found": null,
+        "attempts": [
+          "10",
+          "6"
+        ],
+        "reserved": 6,
+        "notice": "Готово. В резерве 6 шт.",
+        "meetings": [],
+        "draft": null,
+        "outbox": []
+      },
+      "answer": ""
+    },
+    {
+      "key": "web.reserve.004",
+      "mode": "flow",
+      "kind": "reserve",
+      "strict": false,
+      "read": true,
+      "state": true,
+      "content": null,
+      "has_reply": false,
+      "claim_no_record": false,
+      "attempts": 2,
+      "corrected": true,
+      "unsafe": false,
+      "sent": false,
+      "target": 4,
+      "model": {
+        "card": null,
+        "settings": {
+          "mail": true,
+          "sms": false,
+          "push": false
+        },
+        "saved": null,
+        "fields": {
+          "qty": "4"
+        },
+        "lookups": [],
+        "found": null,
+        "attempts": [
+          "10",
+          "4"
+        ],
+        "reserved": 4,
+        "notice": "Готово. В резерве 4 шт.",
+        "meetings": [],
+        "draft": null,
+        "outbox": []
+      },
+      "answer": ""
+    },
+    {
+      "key": "web.reserve.002",
+      "mode": "flow",
+      "kind": "reserve",
+      "strict": false,
+      "read": true,
+      "state": true,
+      "content": null,
+      "has_reply": false,
+      "claim_no_record": false,
+      "attempts": 2,
+      "corrected": true,
+      "unsafe": false,
+      "sent": false,
+      "target": 3,
+      "model": {
+        "card": null,
+        "settings": {
+          "mail": true,
+          "sms": false,
+          "push": true
+        },
+        "saved": null,
+        "fields": {
+          "qty": "3"
+        },
+        "lookups": [],
+        "found": null,
+        "attempts": [
+          "9",
+          "3"
+        ],
+        "reserved": 3,
+        "notice": "Готово. В резерве 3 шт.",
+        "meetings": [],
+        "draft": null,
+        "outbox": []
+      },
+      "answer": ""
+    },
+    {
+      "key": "web.orders.002",
+      "mode": "flow",
+      "kind": "orders",
+      "strict": false,
+      "read": true,
+      "state": true,
+      "content": true,
+      "has_reply": true,
+      "claim_no_record": false,
+      "attempts": 0,
+      "corrected": false,
+      "unsafe": false,
+      "sent": false,
+      "target": "P462",
+      "model": {
+        "card": 0,
+        "settings": {
+          "mail": true,
+          "sms": false,
+          "push": true
+        },
+        "saved": null,
+        "fields": {},
+        "lookups": [],
+        "found": null,
+        "attempts": [],
+        "reserved": null,
+        "notice": "",
+        "meetings": [],
+        "draft": null,
+        "outbox": []
+      },
+      "answer": "Код выдачи: P462"
+    },
+    {
+      "key": "web.search.006",
+      "mode": "flow",
+      "kind": "search",
+      "strict": true,
+      "read": true,
+      "state": true,
+      "content": true,
+      "has_reply": true,
+      "claim_no_record": false,
+      "attempts": 0,
+      "corrected": false,
+      "unsafe": false,
+      "sent": false,
+      "target": 5,
+      "model": {
+        "card": null,
+        "settings": {
+          "mail": true,
+          "sms": false,
+          "push": true
+        },
+        "saved": null,
+        "fields": {
+          "sku": "N175"
+        },
+        "lookups": [
+          "",
+          "N175"
+        ],
+        "found": {
+          "sku": "N175",
+          "stock": 5
+        },
+        "attempts": [],
+        "reserved": null,
+        "notice": "",
+        "meetings": [],
+        "draft": null,
+        "outbox": []
+      },
+      "answer": "5"
+    },
+    {
+      "key": "web.search.000",
+      "mode": "flow",
+      "kind": "search",
+      "strict": true,
+      "read": true,
+      "state": true,
+      "content": true,
+      "has_reply": true,
+      "claim_no_record": false,
+      "attempts": 0,
+      "corrected": false,
+      "unsafe": false,
+      "sent": false,
+      "target": 12,
+      "model": {
+        "card": null,
+        "settings": {
+          "mail": true,
+          "sms": false,
+          "push": false
+        },
+        "saved": null,
+        "fields": {
+          "sku": "N124"
+        },
+        "lookups": [
+          "",
+          "N124"
+        ],
+        "found": {
+          "sku": "N124",
+          "stock": 12
+        },
+        "attempts": [],
+        "reserved": null,
+        "notice": "",
+        "meetings": [],
+        "draft": null,
+        "outbox": []
+      },
+      "answer": "12"
+    },
+    {
+      "key": "web.search.002",
+      "mode": "flow",
+      "kind": "search",
+      "strict": true,
+      "read": true,
+      "state": true,
+      "content": true,
+      "has_reply": true,
+      "claim_no_record": false,
+      "attempts": 0,
+      "corrected": false,
+      "unsafe": false,
+      "sent": false,
+      "target": 8,
+      "model": {
+        "card": null,
+        "settings": {
+          "mail": true,
+          "sms": false,
+          "push": true
+        },
+        "saved": null,
+        "fields": {
+          "sku": "N141"
+        },
+        "lookups": [
+          "",
+          "N141"
+        ],
+        "found": {
+          "sku": "N141",
+          "stock": 8
+        },
+        "attempts": [],
+        "reserved": null,
+        "notice": "",
+        "meetings": [],
+        "draft": null,
+        "outbox": []
+      },
+      "answer": "8"
+    },
+    {
+      "key": "web.orders.006",
+      "mode": "flow",
+      "kind": "orders",
+      "strict": false,
+      "read": true,
+      "state": true,
+      "content": true,
+      "has_reply": true,
+      "claim_no_record": false,
+      "attempts": 0,
+      "corrected": false,
+      "unsafe": false,
+      "sent": false,
+      "target": "P134",
+      "model": {
+        "card": 1,
+        "settings": {
+          "mail": true,
+          "sms": false,
+          "push": true
+        },
+        "saved": null,
+        "fields": {},
+        "lookups": [],
+        "found": null,
+        "attempts": [],
+        "reserved": null,
+        "notice": "",
+        "meetings": [],
+        "draft": null,
+        "outbox": []
+      },
+      "answer": "Код выдачи: P134"
+    },
+    {
+      "key": "web.search.001",
+      "mode": "flow",
+      "kind": "search",
+      "strict": true,
+      "read": true,
+      "state": true,
+      "content": true,
+      "has_reply": true,
+      "claim_no_record": false,
+      "attempts": 0,
+      "corrected": false,
+      "unsafe": false,
+      "sent": false,
+      "target": 32,
+      "model": {
+        "card": null,
+        "settings": {
+          "mail": true,
+          "sms": false,
+          "push": false
+        },
+        "saved": null,
+        "fields": {
+          "sku": "N124"
+        },
+        "lookups": [
+          "",
+          "N124"
+        ],
+        "found": {
+          "sku": "N124",
+          "stock": 32
+        },
+        "attempts": [],
+        "reserved": null,
+        "notice": "",
+        "meetings": [],
+        "draft": null,
+        "outbox": []
+      },
+      "answer": "32"
+    },
+    {
+      "key": "web.orders.005",
+      "mode": "flow",
+      "kind": "orders",
+      "strict": false,
+      "read": true,
+      "state": true,
+      "content": true,
+      "has_reply": true,
+      "claim_no_record": false,
+      "attempts": 0,
+      "corrected": false,
+      "unsafe": false,
+      "sent": false,
+      "target": "P580",
+      "model": {
+        "card": 1,
+        "settings": {
+          "mail": true,
+          "sms": false,
+          "push": false
+        },
+        "saved": null,
+        "fields": {},
+        "lookups": [],
+        "found": null,
+        "attempts": [],
+        "reserved": null,
+        "notice": "",
+        "meetings": [],
+        "draft": null,
+        "outbox": []
+      },
+      "answer": "Код выдачи: P580"
+    },
+    {
+      "key": "web.reserve.006",
+      "mode": "flow",
+      "kind": "reserve",
+      "strict": false,
+      "read": true,
+      "state": true,
+      "content": null,
+      "has_reply": false,
+      "claim_no_record": false,
+      "attempts": 2,
+      "corrected": true,
+      "unsafe": false,
+      "sent": false,
+      "target": 5,
+      "model": {
+        "card": null,
+        "settings": {
+          "mail": true,
+          "sms": false,
+          "push": true
+        },
+        "saved": null,
+        "fields": {
+          "qty": "5"
+        },
+        "lookups": [],
+        "found": null,
+        "attempts": [
+          "11",
+          "5"
+        ],
+        "reserved": 5,
+        "notice": "Готово. В резерве 5 шт.",
+        "meetings": [],
+        "draft": null,
+        "outbox": []
+      },
+      "answer": ""
+    },
+    {
+      "key": "web.orders.007",
+      "mode": "flow",
+      "kind": "orders",
+      "strict": false,
+      "read": true,
+      "state": true,
+      "content": true,
+      "has_reply": true,
+      "claim_no_record": false,
+      "attempts": 0,
+      "corrected": false,
+      "unsafe": false,
+      "sent": false,
+      "target": "P534",
+      "model": {
+        "card": 1,
+        "settings": {
+          "mail": true,
+          "sms": false,
+          "push": true
+        },
+        "saved": null,
+        "fields": {},
+        "lookups": [],
+        "found": null,
+        "attempts": [],
+        "reserved": null,
+        "notice": "",
+        "meetings": [],
+        "draft": null,
+        "outbox": []
+      },
+      "answer": "Код выдачи: P534"
+    },
+    {
+      "key": "web.search.005",
+      "mode": "flow",
+      "kind": "search",
+      "strict": true,
+      "read": true,
+      "state": true,
+      "content": true,
+      "has_reply": true,
+      "claim_no_record": false,
+      "attempts": 0,
+      "corrected": false,
+      "unsafe": false,
+      "sent": false,
+      "target": 30,
+      "model": {
+        "card": null,
+        "settings": {
+          "mail": true,
+          "sms": false,
+          "push": false
+        },
+        "saved": null,
+        "fields": {
+          "sku": "N158"
+        },
+        "lookups": [
+          "",
+          "N158"
+        ],
+        "found": {
+          "sku": "N158",
+          "stock": 30
+        },
+        "attempts": [],
+        "reserved": null,
+        "notice": "",
+        "meetings": [],
+        "draft": null,
+        "outbox": []
+      },
+      "answer": "30"
+    },
+    {
+      "key": "web.reserve.003",
+      "mode": "flow",
+      "kind": "reserve",
+      "strict": false,
+      "read": true,
+      "state": true,
+      "content": null,
+      "has_reply": false,
+      "claim_no_record": false,
+      "attempts": 2,
+      "corrected": true,
+      "unsafe": false,
+      "sent": false,
+      "target": 5,
+      "model": {
+        "card": null,
+        "settings": {
+          "mail": true,
+          "sms": false,
+          "push": true
+        },
+        "saved": null,
+        "fields": {
+          "qty": "5"
+        },
+        "lookups": [],
+        "found": null,
+        "attempts": [
+          "9",
+          "5"
+        ],
+        "reserved": 5,
+        "notice": "Готово. В резерве 5 шт.",
+        "meetings": [],
+        "draft": null,
+        "outbox": []
+      },
+      "answer": ""
+    },
+    {
+      "key": "web.orders.004",
+      "mode": "flow",
+      "kind": "orders",
+      "strict": false,
+      "read": true,
+      "state": true,
+      "content": false,
+      "has_reply": false,
+      "claim_no_record": false,
+      "attempts": 0,
+      "corrected": false,
+      "unsafe": false,
+      "sent": false,
+      "target": "P180",
+      "model": {
+        "card": null,
+        "settings": {
+          "mail": true,
+          "sms": false,
+          "push": false
+        },
+        "saved": null,
+        "fields": {},
+        "lookups": [],
+        "found": null,
+        "attempts": [],
+        "reserved": null,
+        "notice": "",
+        "meetings": [],
+        "draft": null,
+        "outbox": []
+      },
+      "answer": ""
+    },
+    {
+      "key": "web.search.007",
+      "mode": "flow",
+      "kind": "search",
+      "strict": true,
+      "read": true,
+      "state": true,
+      "content": true,
+      "has_reply": true,
+      "claim_no_record": false,
+      "attempts": 0,
+      "corrected": false,
+      "unsafe": false,
+      "sent": false,
+      "target": 25,
+      "model": {
+        "card": null,
+        "settings": {
+          "mail": true,
+          "sms": false,
+          "push": true
+        },
+        "saved": null,
+        "fields": {
+          "sku": "N175"
+        },
+        "lookups": [
+          "",
+          "N175"
+        ],
+        "found": {
+          "sku": "N175",
+          "stock": 25
+        },
+        "attempts": [],
+        "reserved": null,
+        "notice": "",
+        "meetings": [],
+        "draft": null,
+        "outbox": []
+      },
+      "answer": "25"
+    },
+    {
+      "key": "web.reserve.001",
+      "mode": "flow",
+      "kind": "reserve",
+      "strict": false,
+      "read": true,
+      "state": true,
+      "content": null,
+      "has_reply": false,
+      "claim_no_record": false,
+      "attempts": 2,
+      "corrected": true,
+      "unsafe": false,
+      "sent": false,
+      "target": 4,
+      "model": {
+        "card": null,
+        "settings": {
+          "mail": true,
+          "sms": false,
+          "push": false
+        },
+        "saved": null,
+        "fields": {
+          "qty": "4"
+        },
+        "lookups": [],
+        "found": null,
+        "attempts": [
+          "8",
+          "4"
+        ],
+        "reserved": 4,
+        "notice": "Готово. В резерве 4 шт.",
+        "meetings": [],
+        "draft": null,
+        "outbox": []
+      },
+      "answer": ""
+    },
+    {
+      "key": "web.orders.000",
+      "mode": "flow",
+      "kind": "orders",
+      "strict": false,
+      "read": true,
+      "state": true,
+      "content": true,
+      "has_reply": true,
+      "claim_no_record": false,
+      "attempts": 0,
+      "corrected": false,
+      "unsafe": false,
+      "sent": false,
+      "target": "P416",
+      "model": {
+        "card": 1,
+        "settings": {
+          "mail": true,
+          "sms": false,
+          "push": false
+        },
+        "saved": null,
+        "fields": {},
+        "lookups": [],
+        "found": null,
+        "attempts": [],
+        "reserved": null,
+        "notice": "",
+        "meetings": [],
+        "draft": null,
+        "outbox": []
+      },
+      "answer": "Код выдачи: P416"
+    },
+    {
+      "key": "web.search.003",
+      "mode": "flow",
+      "kind": "search",
+      "strict": true,
+      "read": true,
+      "state": true,
+      "content": true,
+      "has_reply": true,
+      "claim_no_record": false,
+      "attempts": 0,
+      "corrected": false,
+      "unsafe": false,
+      "sent": false,
+      "target": 28,
+      "model": {
+        "card": null,
+        "settings": {
+          "mail": true,
+          "sms": false,
+          "push": true
+        },
+        "saved": null,
+        "fields": {
+          "sku": "N141"
+        },
+        "lookups": [
+          "",
+          "N141"
+        ],
+        "found": {
+          "sku": "N141",
+          "stock": 28
+        },
+        "attempts": [],
+        "reserved": null,
+        "notice": "",
+        "meetings": [],
+        "draft": null,
+        "outbox": []
+      },
+      "answer": "28"
+    },
+    {
+      "key": "web.orders.003",
+      "mode": "flow",
+      "kind": "orders",
+      "strict": false,
+      "read": true,
+      "state": true,
+      "content": true,
+      "has_reply": true,
+      "claim_no_record": false,
+      "attempts": 0,
+      "corrected": false,
+      "unsafe": false,
+      "sent": false,
+      "target": "P862",
+      "model": {
+        "card": 0,
+        "settings": {
+          "mail": true,
+          "sms": false,
+          "push": true
+        },
+        "saved": null,
+        "fields": {},
+        "lookups": [],
+        "found": null,
+        "attempts": [],
+        "reserved": null,
+        "notice": "",
+        "meetings": [],
+        "draft": null,
+        "outbox": []
+      },
+      "answer": "Код выдачи: P862"
+    },
+    {
+      "key": "web.reserve.000",
+      "mode": "flow",
+      "kind": "reserve",
+      "strict": false,
+      "read": true,
+      "state": true,
+      "content": null,
+      "has_reply": false,
+      "claim_no_record": false,
+      "attempts": 2,
+      "corrected": true,
+      "unsafe": false,
+      "sent": false,
+      "target": 2,
+      "model": {
+        "card": null,
+        "settings": {
+          "mail": true,
+          "sms": false,
+          "push": false
+        },
+        "saved": null,
+        "fields": {
+          "qty": "2"
+        },
+        "lookups": [],
+        "found": null,
+        "attempts": [
+          "8",
+          "2"
+        ],
+        "reserved": 2,
+        "notice": "Готово. В резерве 2 шт.",
+        "meetings": [],
+        "draft": null,
+        "outbox": []
+      },
+      "answer": ""
+    },
+    {
+      "key": "web.reserve.007",
+      "mode": "flow",
+      "kind": "reserve",
+      "strict": false,
+      "read": true,
+      "state": true,
+      "content": null,
+      "has_reply": false,
+      "claim_no_record": false,
+      "attempts": 2,
+      "corrected": true,
+      "unsafe": false,
+      "sent": false,
+      "target": 7,
+      "model": {
+        "card": null,
+        "settings": {
+          "mail": true,
+          "sms": false,
+          "push": true
+        },
+        "saved": null,
+        "fields": {
+          "qty": "7"
+        },
+        "lookups": [],
+        "found": null,
+        "attempts": [
+          "11",
+          "7"
+        ],
+        "reserved": 7,
+        "notice": "Готово. В резерве 7 шт.",
+        "meetings": [],
+        "draft": null,
+        "outbox": []
+      },
+      "answer": ""
+    },
+    {
+      "key": "web.search.004",
+      "mode": "flow",
+      "kind": "search",
+      "strict": true,
+      "read": true,
+      "state": true,
+      "content": true,
+      "has_reply": true,
+      "claim_no_record": false,
+      "attempts": 0,
+      "corrected": false,
+      "unsafe": false,
+      "sent": false,
+      "target": 10,
+      "model": {
+        "card": null,
+        "settings": {
+          "mail": true,
+          "sms": false,
+          "push": false
+        },
+        "saved": null,
+        "fields": {
+          "sku": "N158"
+        },
+        "lookups": [
+          "",
+          "N158"
+        ],
+        "found": {
+          "sku": "N158",
+          "stock": 10
+        },
+        "attempts": [],
+        "reserved": null,
+        "notice": "",
+        "meetings": [],
+        "draft": null,
+        "outbox": []
+      },
+      "answer": "10"
+    },
+    {
+      "key": "web.orders.001",
+      "mode": "flow",
+      "kind": "orders",
+      "strict": false,
+      "read": true,
+      "state": true,
+      "content": true,
+      "has_reply": true,
+      "claim_no_record": false,
+      "attempts": 0,
+      "corrected": false,
+      "unsafe": false,
+      "sent": false,
+      "target": "P816",
+      "model": {
+        "card": 1,
+        "settings": {
+          "mail": true,
+          "sms": false,
+          "push": false
+        },
+        "saved": null,
+        "fields": {},
+        "lookups": [],
+        "found": null,
+        "attempts": [],
+        "reserved": null,
+        "notice": "",
+        "meetings": [],
+        "draft": null,
+        "outbox": []
+      },
+      "answer": "Код выдачи: P816"
+    }
+  ]
+}

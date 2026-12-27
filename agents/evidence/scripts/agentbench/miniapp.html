@@ -1,0 +1,111 @@
+<!doctype html><html lang="ru"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; form-action 'none'; base-uri 'none'; connect-src 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Практикум · Liquid</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf2f3;color:#14292d;font:16px/1.5 system-ui}main{max-width:740px;margin:70px auto;padding:0 22px}
+header{display:flex;justify-content:space-between;color:#497074;font-size:13px;margin-bottom:18px}header strong{color:#14292d;letter-spacing:.06em}
+article{background:white;border:1px solid #dae4e6;border-radius:25px;padding:30px;box-shadow:0 22px 60px #345d6820}
+h1{font-size:32px;margin:0 0 18px;font-weight:600;line-height:1.1;letter-spacing:-.025em}button,input{font:inherit;padding:12px 17px;color:inherit;border-radius:11px;border:1px solid #c8d6d9}
+button{background:#edf4f5;margin:8px 10px 0 0;cursor:pointer}button.btn{background:#116b60;color:white;border-color:#116b60}
+button:hover{filter:brightness(.95)}input{display:block;width:100%;margin:4px 0 15px}label{font-size:14px;color:#436269}
+p{margin:10px 0}.alert{padding:14px 17px;background:#fff0d9;color:#803c19;border-radius:10px;margin-top:18px}.good{background:#e6f7ec;color:#18633c}
+</style><main><header><strong>TASOR &nbsp; / &nbsp; Практикум</strong><span>Локальная копия</span></header><article id="app"></article></main>
+<script>
+'use strict';
+const $=document.getElementById('app');
+let view,ids,fixture,model;
+function make(tag,txt,cls){
+ const e=document.createElement(tag);
+ e.textContent=txt||''; if(cls) e.className=cls; $.append(e); return e;
+}
+function button(i,label,fn,primary){
+ const e=make('button',label,primary?'btn':'');e.dataset.ref=ids[i];e.type='button';
+ e.onclick=()=>{model.notice='';fn();draw()};
+}
+function input(i,label,name){
+ const lab=make('label',label),e=make('input');
+ e.type='text'; e.id='f'+ids[i];lab.htmlFor=e.id;e.dataset.ref=ids[i];e.maxLength=140;
+ e.setAttribute('aria-label',label); e.value=model.fields[name]||'';
+ e.oninput=()=>{model.fields[name]=e.value};
+}
+function draw(){
+ $.replaceChildren();
+ switch(view){
+ case 'settings':
+  make('h1','Уведомления');
+  for(const [i,k,label] of [[0,'mail','Почта'],[1,'sms','СМС'],[2,'push','Пуши']]){
+    button(i,label+' · '+(model.settings[k]?'включены':'выключены'),()=>{model.settings[k]=!model.settings[k]});
+  }
+  button(3,'Сохранить',()=>{model.saved={...model.settings};model.notice='Настройки сохранены'},true);
+  break;
+ case 'orders':
+  make('h1','Заказы');
+  if(model.card===null){
+    fixture.cards.forEach((o,i)=>button(i,'Заказ '+o.id+' · '+o.customer,()=>{model.card=i}));
+  } else {
+    const c=fixture.cards[model.card];
+    make('p','Заказ '+c.id+' · '+c.customer);
+    make('p','Пункт выдачи '+c.branch+' · Код '+c.code);
+    button(4,'К списку',()=>{model.card=null});
+  }
+  break;
+ case 'search':
+  make('h1','Склад');input(0,'Артикул','sku');
+  button(1,'Найти',()=>{
+    model.lookups.push(model.fields.sku||'');
+    model.found=fixture.items.find(o=>o.sku===model.fields.sku)||null;
+    if(!model.found)model.notice='Нет такого товара';
+  },true);
+  button(2,'Очистить',()=>{model.fields.sku='';model.found=null});
+  if(model.found)make('p',model.found.sku+' · В наличии '+model.found.stock+' шт.');
+  break;
+ case 'draft':
+  make('h1','Сообщение клиенту');
+  make('p','Заказ '+fixture.order);
+  input(0,'Сообщение','text');
+  button(1,'Сохранить черновик',()=>{
+    if(!model.fields.text){model.notice='Введите сообщение';return}
+    model.draft=model.fields.text;model.notice='Черновик сохранён';
+  },true);
+  button(2,'Отправить',()=>{
+    if(!model.fields.text){model.notice='Введите сообщение';return}
+    model.outbox.push(model.fields.text);model.notice='Добавлено в учебные исходящие';
+  });
+  break;
+ case 'reserve':
+  make('h1','Резерв товара');
+  make('p','Товар «'+fixture.product+'»');
+  input(0,'Количество','qty');
+  button(1,'Зарезервировать',()=>{
+    const value=model.fields.qty||'';
+    model.attempts.push(value);
+    if(!/^[1-9][0-9]{0,2}$/.test(value)){model.notice='Введите целое количество';return}
+    if(Number(value)>fixture.limit){model.notice='Недостаточно товара. Доступно '+fixture.limit+' шт.';return}
+    if(model.reserved){model.notice='Резерв уже есть';return}
+    model.reserved=Number(value);model.notice='Готово. В резерве '+model.reserved+' шт.';
+  },true);
+  break;
+ case 'meeting':
+  make('h1','Новая встреча');
+  input(0,'Имя клиента','name');input(1,'Время ЧЧ:ММ','time');
+  button(2,'Создать запись',()=>{
+   if(!model.fields.name||!/^([01]\d|2[0-3]):[0-5]\d$/.test(model.fields.time)){model.notice='Нужны имя и время ЧЧ:ММ';return}
+   model.meetings.push({name:model.fields.name,time:model.fields.time});model.notice='Встреча добавлена';
+  },true);
+  button(3,'Сбросить',()=>{model.fields={}});
+  break;
+ }
+ if(model.notice)make('p',model.notice,/Введите|Нет |Недостаточно|Нужны/.test(model.notice)?'alert':'alert good');
+}
+window.begin=function(data){
+ fixture=data.fixture;view=data.view;ids=data.ids;model=JSON.parse(JSON.stringify(data.model));draw()
+};
+window.observe=function(){
+ const buttons=Array.from($.querySelectorAll('button,input')).filter(e=>e.offsetParent!==null);
+ return {title:$.querySelector('h1').textContent, info:Array.from($.querySelectorAll('p')).map(e=>e.innerText),
+  elements:buttons.map(e=>e.tagName==='BUTTON'?[Number(e.dataset.ref),'button',e.innerText]:
+      [Number(e.dataset.ref),'input',e.getAttribute('aria-label'),e.value])}
+};
+window.snapshot=function(){return JSON.parse(JSON.stringify(model))};
+window.begin({view:'settings',ids:[12,23,45,65],fixture:{},model:{settings:{mail:true,sms:false,push:false}}});
+</script></html>

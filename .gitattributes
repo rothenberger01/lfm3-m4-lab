@@ -1,0 +1,7 @@
+# Preserve exact evidence checksums on platforms with automatic line ending conversion.
+agents/evidence/** -text
+*.png binary
+*.pdf binary
+*.glb binary
+rounding/** -text
+speed/data/** -text

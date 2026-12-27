@@ -1,0 +1,12 @@
+name = "periodic_law"
+version = "1.0.0"
+defaultTargets = ["PeriodicProof"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.22.0"
+
+[[lean_lib]]
+name = "PeriodicProof"
+roots = ["Periodic", "Defs", "Counting", "Trans", "Block", "Diagonal", "Low", "Row", "Tail", "Normalize", "Reach", "Collision", "Curvature", "Pair", "Energy", "Mixing", "Extinction", "Asymptotic", "RationalF", "Ratio", "Limits", "Survival", "GeneralLaw"]

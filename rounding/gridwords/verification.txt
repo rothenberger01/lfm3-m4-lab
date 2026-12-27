@@ -1,0 +1,39 @@
+Lean (version 4.22.0, arm64-apple-darwin23.6.0, commit ba2cbbf09d4978f416e0ebd1fceeebc2c4138c05, Release)
+'GridWords.normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridWords.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridWords.signed_normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridWords.value_normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridWords.first_disagreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridWords.signed_value_normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridWords.General.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridWords.General.complete_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridWords.General.first_disagreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+de6ae5d4e3eb602102efb818e6411a366de9aa5338ecc4ec609689755d1ed42a  GridWords.lean
+Python 3.9.6
+{
+  "chains": 66417,
+  "full_period_chains": 567,
+  "tested_pairs_of_classes": 3078,
+  "radices": [
+    2,
+    16
+  ],
+  "binary_by_level": [
+    1,
+    1,
+    2,
+    4,
+    7,
+    12,
+    21,
+    37,
+    65,
+    114,
+    200,
+    351,
+    616,
+    1081,
+    1897,
+    3329
+  ]
+}

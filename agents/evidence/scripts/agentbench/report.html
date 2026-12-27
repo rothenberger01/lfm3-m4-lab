@@ -1,0 +1,642 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>Что можно поручить Liquid · TASOR Lab</title>
+<style>
+:root{color-scheme:light;--ink:#142126;--muted:#506069;--rule:#d9dedc;--paper:#fafbf8;--card:#fff;--soft:#edf1ef;--bare:#5b64bc;--guide:#087b64;--mint:#e0f3ec;--warn:#a04421;--peach:#fff0e5;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace;--radius:20px;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+button,select,input{font:inherit;color:inherit}button,select,a{touch-action:manipulation}
+button,select{cursor:pointer}
+button,select{border:1px solid var(--rule);background:var(--card);padding:9px 13px;border-radius:10px;line-height:1.3}
+button:hover,select:hover,summary:hover{border-color:var(--muted)}
+button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #4171da;outline-offset:3px}
+a{color:var(--guide);text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{color:var(--ink)}
+h1,h2,h3,h4,p,figure,ul,ol,pre{margin:0}
+h1,h2,h3,h4{line-height:1.12;letter-spacing:-.032em;font-weight:590;text-wrap:balance}
+h1{font-size:clamp(44px,5.35vw,74px);letter-spacing:-.056em;line-height:1.025}
+h2{font-size:clamp(29px,3.5vw,42px);letter-spacing:-.043em}
+h3{font-size:23px}h4{font-size:18px}
+.wrap{max-width:1196px;margin:auto;padding:0 38px}
+.mast{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:22px 0;border-bottom:1px solid var(--rule);font-size:14px}
+.brand,.nav,.line,.head,.pills,.legend,.tag,.mark,.ll,.tabs,.flex{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.brand{gap:10px;font-weight:680;font-size:17px;letter-spacing:-.02em}
+.symbol{width:29px;height:29px;display:grid;grid-template-columns:repeat(3,1fr);align-items:center;gap:3px;transform:skew(-16deg)}
+.symbol i{display:block;background:var(--guide);height:65%;border-radius:2px}
+.symbol i:nth-child(2){height:92%}.symbol i:nth-child(3){height:42%}
+.nav{gap:20px}
+.nav a{color:var(--muted);text-decoration:none}.nav a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:6%;padding:62px 0 47px}
+.kicker{color:var(--muted);font-size:13px;letter-spacing:.06em;font-weight:570;text-transform:uppercase}
+.hero h1{margin:14px 0 23px}
+.lead{font-size:20px;line-height:1.42;letter-spacing:-.014em;max-width:37em;text-wrap:pretty}
+.small{font-size:14px;line-height:1.48;color:var(--muted)}
+.hero .small{margin-top:22px}
+.nowrap{white-space:nowrap}
+.plate{border-radius:var(--radius);border:1px solid var(--rule);background:var(--card);overflow:hidden}
+.heroart{background:#e7eeea;border-color:transparent;padding:20px 22px 17px}
+.heroart a{color:inherit;text-decoration:none;font-size:14px}
+.heroart figcaption,.between{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.heroart figcaption{font-size:16px;font-weight:600}
+.heroart .small{margin:0;text-align:center;font-size:14px}
+.canvases{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.canvases>*{min-width:0}
+canvas{display:block;width:100%;height:230px;touch-action:pan-y;cursor:grab}
+canvas:active{cursor:grabbing}
+.heroart canvas{height:220px}
+.counts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:22px 0;background:var(--card)}
+.metric{padding:0 22px 0 25px;border-left:1px solid var(--rule)}
+.metric:first-child{border:0}.metric p{font-size:14px;color:var(--muted)}
+.metric b{display:block;font-size:clamp(29px,3.2vw,43px);line-height:1;margin-bottom:9px;font-weight:580;letter-spacing:-.05em}
+.metric small{font-size:20px;margin-left:4px;color:var(--muted);font-weight:450;letter-spacing:-.02em}
+section{margin-top:72px;scroll-margin:18px}
+.head{justify-content:space-between;align-items:end;margin:0 0 24px}
+.head p{margin-bottom:8px}
+.pills{display:inline-flex;gap:3px;background:var(--soft);border-radius:12px;padding:4px}
+.pills button{background:transparent;font-size:14px;border-color:transparent;border-radius:9px;padding:8px 12px;color:var(--muted)}
+.pills button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px #243b321a}
+.legend{font-size:14px;margin:0 0 17px;gap:18px;color:var(--muted)}
+.mark{gap:7px}.mark:before{content:"";width:10px;height:10px;border-radius:3px;background:var(--c)}
+.dark{color:var(--ink)}.tr{color:var(--guide)}.vo{color:var(--bare)}.hot{color:var(--warn)}
+.bargrid{display:grid;grid-template-columns:minmax(110px,1fr) minmax(140px,2.25fr) minmax(140px,2.25fr) 86px;align-items:center;gap:28px;padding:18px 24px}
+.charthead{font-size:13px;color:var(--muted);padding-top:15px;padding-bottom:14px;background:#f2f5f2}
+.brow{width:100%;border:0;border-top:1px solid var(--rule);border-radius:0;text-align:left;font-weight:500}
+.brow:hover,.brow[aria-pressed=true]{background:#f0f7f3}
+.brow[aria-pressed=true] .ftext{color:var(--guide);font-weight:660}
+.ftext{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.ftext:after{content:"↘";color:#72807d;font-size:16px;font-weight:400}
+.meter{display:grid;grid-template-columns:minmax(32px,1fr) 62px;align-items:center;gap:14px;color:var(--c)}
+.meter i{display:block;background:var(--soft);height:13px;border-radius:4px;overflow:hidden}
+.meter i em{display:block;border-radius:4px;height:100%;background:var(--c)}
+.meter b{font-weight:570;font-size:15px;text-align:right}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+.note{font-size:15px;line-height:1.55;color:var(--muted);margin-top:15px;max-width:900px}
+.result-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.result-grid article{padding:24px}
+.tags{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.tag{width:max-content;max-width:100%;padding:5px 10px;font-size:13px;line-height:1.3;border-radius:7px;color:var(--muted);background:var(--soft);font-weight:530;gap:5px}
+.yes{background:var(--mint);color:#076652}.no{background:var(--peach);color:#8e3819}
+.tabs{gap:7px;margin:0 0 15px}
+.tabs button{border-radius:100px;font-size:14px}
+.tabs button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+.cases{display:grid;grid-template-columns:minmax(260px,.83fr) minmax(0,1.5fr);align-items:start;gap:20px}
+.taskhead{padding:15px 18px;font-size:13px;color:var(--muted);font-weight:550;border-bottom:1px solid var(--rule);display:flex;align-items:center;justify-content:space-between}
+.task{padding:17px 18px;width:100%;border:0;border-bottom:1px solid var(--rule);display:flex;gap:8px;align-items:center;justify-content:space-between;font-size:15px;border-radius:0;text-align:left;line-height:1.38}
+.task:last-child{border-bottom:0}
+.task[aria-pressed=true],.task:hover{background:#edf5f0}
+.task[aria-pressed=true]{box-shadow:inset 4px 0 var(--guide)}
+.twovals{display:flex;flex:none;gap:10px;justify-content:flex-end}
+.twovals b{display:block;width:25px;text-align:center;font-size:15px}
+.side{padding:23px}
+.picks{display:flex;gap:10px;flex-wrap:wrap;margin:17px 0;align-items:center;justify-content:space-between}
+.checks{display:grid;grid-template-columns:repeat(16,1fr);gap:4px;margin:10px 0}
+.dot{font-size:12px;line-height:1;font-weight:600;border-radius:6px;min-width:0;padding:10px 0;border:1px solid transparent}
+.dot[aria-pressed=true]{outline:2px solid var(--ink);outline-offset:1px}
+.prompt{padding:16px 18px;border-radius:14px 14px 3px 14px;background:#edf1fb;margin:17px 0 20px;line-height:1.5;font-size:16px;white-space:pre-wrap;overflow-wrap:anywhere}
+.sequence{margin:15px 0;display:flex;gap:5px;align-items:center;flex-wrap:wrap}
+.chip{padding:5px 8px;font:12px/1.4 var(--mono);background:var(--soft);border-radius:6px;overflow-wrap:anywhere}
+.chip.bad{color:var(--warn);background:var(--peach)}
+details{border-top:1px solid var(--rule);padding:10px 0}
+summary{cursor:pointer;font-size:15px;font-weight:550;overflow-wrap:anywhere}
+details>*:not(summary){margin-top:10px}
+pre,code{font:13px/1.55 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word}
+pre{background:#f3f6f5;padding:14px 15px;border-radius:10px}
+.response{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.52;font-size:15px;margin:10px 0}
+.dialogue{display:grid;gap:10px;margin:15px 0}
+.speech{max-width:90%;line-height:1.45;padding:10px 15px;background:var(--soft);border-radius:14px 14px 14px 3px;justify-self:start;overflow-wrap:anywhere;white-space:pre-wrap}
+.speech.operator{justify-self:end;background:var(--mint);border-radius:14px 14px 3px 14px}
+.speech b{display:block;font-weight:570;font-size:12px;letter-spacing:.025em;margin-bottom:4px}
+.trace{padding:10px 0 5px}
+.trace b{font-family:var(--mono);font-size:13px}
+.trace pre{margin-top:6px}
+.trace p{margin:7px 0}
+.biglabel{font-weight:600;margin:15px 0 5px}
+.blow{margin:18px 0 8px}
+.rose{color:var(--warn);background:var(--peach);border-color:#eadacc}
+.quote{font-size:19px;font-weight:520;letter-spacing:-.01em;margin:18px 0;line-height:1.4;overflow-wrap:anywhere}
+.edge{border-top:1px solid var(--rule);padding-top:16px;margin-top:17px}
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.feature article{padding:25px;min-width:0}
+.feature article h3{margin:12px 0}
+.feature article p+p{margin-top:16px}
+.feature .lead{font-size:18px}
+.feature .full{grid-column:1/-1}
+.number{font-size:43px;letter-spacing:-.045em;line-height:1;font-weight:560}
+.scene-wrap{padding:24px;background:#ebf1ee;border-radius:var(--radius)}
+.scene-views{margin:13px 0 18px;gap:12px}
+.scene-views figure{background:#fafcfa;border:1px solid #d9e2dc;border-radius:16px;padding:16px}
+.scene-views figcaption{display:flex;justify-content:space-between;gap:9px;align-items:center;flex-wrap:wrap;font-weight:560}
+.scene-views a{font-weight:490;font-size:14px}
+.scene-views canvas{height:320px}
+.range{display:flex;gap:16px;justify-content:center;align-items:center;font-size:14px}
+.range input{width:250px;max-width:50%;accent-color:var(--guide)}
+#brief{max-width:64em;font-size:16px;line-height:1.48;margin:14px 0 18px}
+.table{width:100%;border-collapse:collapse;font-size:15px}
+.table :is(td,th){padding:14px 17px;border-bottom:1px solid var(--rule);vertical-align:top;text-align:right}
+.table :is(td,th):first-child{text-align:left}
+.table tbody tr:last-child td{border-bottom:none}
+.table th{background:var(--soft);font-size:13px;line-height:1.35;font-weight:560;color:var(--muted)}
+.table td strong{font-weight:600}
+#series{width:100%;max-width:305px}
+.moreCases{display:flex;align-items:center;flex-wrap:wrap;gap:9px 15px;margin-top:17px;font-size:14px;overflow-wrap:anywhere}
+.moreCases a{display:inline-block;line-height:1.55;padding:5px 0;max-width:100%}
+#variant{max-width:100%}
+#variantDetails .plate{margin-top:15px}
+#variantDetails .table{table-layout:fixed;overflow-wrap:anywhere}
+#variantDetails .table th:first-child{width:48%}
+#variantDetails .table th:nth-child(2),#variantDetails .table th:nth-child(3){width:17%}
+.table tr>td:first-child{overflow-wrap:anywhere}
+.filters{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:16px;border-bottom:1px solid var(--rule)}
+.filters select{min-width:0;max-width:100%;font-size:14px}
+#allRecords>div{padding:22px}
+#allRecords .trace{padding-left:10px}
+.textlist{padding-left:20px}
+.textlist li+li{margin-top:10px}
+footer{margin-top:72px;padding:24px 0 42px;border-top:1px solid var(--rule);font-size:14px}
+footer a{color:var(--muted)}
+[hidden]{display:none!important}
+@media(max-width:950px){
+ .hero{gap:24px;padding-top:44px}.heroart{padding:17px}.heroart canvas{height:177px}
+ .wrap{padding-inline:24px}.metric{padding-inline:16px}.metric p{font-size:13px}
+ .bargrid{gap:16px;padding-inline:16px}
+ .cases{grid-template-columns:minmax(240px,.8fr) minmax(0,1.25fr)}
+ .side{padding:16px}.checks{grid-template-columns:repeat(8,1fr);gap:6px}
+ .scene-views canvas{height:270px}
+}
+@media(max-width:740px){
+ .wrap{padding-inline:17px}
+ .mast{padding-block:16px}.nav{gap:13px}.hero{grid-template-columns:1fr;gap:28px;padding-block:32px}
+ .hero h1{margin:10px 0 17px}.hero .small{margin-top:16px}
+ .lead{font-size:18px}.heroart .small{margin:0}.heroart canvas{height:175px}
+ .counts{grid-template-columns:1fr 1fr;gap:24px 0;padding:20px 0}.metric:nth-child(3){border-left:0}
+ .metric b{font-size:32px}.metric small{font-size:17px}
+ section{margin-top:48px}.head{gap:14px;margin-bottom:17px}
+ .bargrid{grid-template-columns:minmax(95px,.95fr) minmax(78px,1fr) minmax(78px,1fr);gap:12px;padding:14px}
+ .bargrid>:last-child{display:none}.meter{grid-template-columns:1fr;gap:5px}.meter i{height:9px}.meter b{text-align:left;font-size:14px}
+ .ftext{font-size:15px}.ftext:after{display:none}.mark{font-size:13px;line-height:1.25}
+ .feature,.result-grid,.cases{grid-template-columns:1fr}
+ .cases{gap:14px}.task{padding-block:12px}
+ .feature article,.result-grid article{padding:18px}
+ .scene-wrap{padding:14px}.scene-views{gap:6px}.scene-views figure{padding:10px}.scene-views canvas{height:190px}
+ .scene-views figcaption{font-size:13px;gap:5px}.scene-views a{font-size:12px}
+ .scene-wrap select{width:100%}.table{font-size:14px}.table :is(td,th){padding:12px 10px}.table th{font-size:12px}
+ #allRecords>div{padding:14px}.nav a:last-child{display:none}
+ .pills button{font-size:13px;padding:8px}.pills{max-width:100%}.scene-wrap .pills{width:100%}.scene-wrap .pills button{flex:1}
+}
+@media(max-width:450px){
+ .bargrid{grid-template-columns:minmax(76px,1.1fr) minmax(64px,1fr) minmax(64px,1fr);padding:12px 10px;gap:9px}
+ .charthead .mark::before{display:none}.nav{font-size:13px;gap:10px}.nav a:nth-child(3){display:none}.mast{gap:8px}
+ .heroart canvas{height:148px}.heroart .small{font-size:12px}.plate{border-radius:15px}
+ .scene-views canvas{height:148px}.scene-views figcaption{align-content:start;min-height:45px}
+ .table{font-size:13px}.table :is(td,th){padding:11px 7px}
+ .metric b{font-size:29px}.metric{padding-inline:13px}.table th{font-size:11px}
+ .filters>*{width:100%}.filters #series{max-width:none}
+}
+@media print{*{print-color-adjust:exact;-webkit-print-color-adjust:exact}.nav,.pills,.range,#records,.tabs,.filters{display:none}.wrap{padding-inline:0}
+section,.feature article,.plate{break-inside:avoid}body{background:white}section{margin-top:30px}}
+</style></head><body><div class="wrap">
+<header class="mast">
+<div class="brand"><span class="symbol" aria-hidden="true"><i></i><i></i><i></i></span>TASOR Lab</div>
+<nav class="nav" aria-label="Разделы"><a href="#summary">Результаты</a><a href="#gallery">3D</a><a href="#examples">Примеры</a><a href="#records">Журнал</a></nav>
+</header>
+<main>
+<div class="hero">
+<div><p class="kicker">27 декабря 2026 · Mac mini M4</p>
+<h1>Что можно поручить Liquid</h1>
+<p class="lead">Liquid хорошо справилась с поиском ячейки выдачи, переименованием файлов и записью на указанное время. Перенос встреч и сверку платежей я бы оставил под контролем человека.</p>
+<p class="small">LFM3-1.7B · MLX 4 бита · DFlash2 · локальные инструменты</p></div>
+<figure class="plate heroart"><figcaption>Сборка арки <a href="#gallery">Все сцены ↘</a></figcaption>
+<div class="canvases"><div><canvas id="heroGoal" aria-label="Арка по заданию"></canvas><p class="small">По заданию</p></div>
+<div><canvas id="heroReal" aria-label="Собранная моделью арка"></canvas><p class="small">Результат Liquid</p></div></div>
+</figure></div>
+<div id="counts" class="plate counts"></div>
+<section id="summary"><div class="head"><div><p class="kicker">01 / Основное сравнение</p><h2>Сколько задач решено</h2></div>
+<div class="pills" id="measure"><button data-v="passed" aria-pressed="true">По итоговому результату</button><button data-v="closed" aria-pressed="false">С финальным ответом</button></div></div>
+<div class="plate" id="barbox"></div>
+<p class="note" id="pairnote"></p>
+</section>
+<section id="examples"><div class="head"><div><p class="kicker">02 / По типам задач</p><h2>Что произошло по шагам</h2></div></div>
+<div class="tabs" id="areas"></div>
+<div class="cases"><div class="plate" id="tasks"></div>
+<div class="plate side"><h3 id="caseTitle"></h3>
+<div class="picks"><div class="pills" id="mode"><button data-v="bare" aria-pressed="false">Только инструменты</button><button data-v="guide" aria-pressed="true">С инструкцией</button></div><span class="tag" id="fraction"></span></div>
+<div class="checks" id="dots"></div>
+<div id="current" aria-live="polite"></div></div></div>
+</section>
+<section id="gallery"><div class="head"><div><p class="kicker">03 / Геометрия</p><h2>Что Liquid собрала в 3D</h2></div></div>
+<div class="scene-wrap">
+<div class="between"><select aria-label="3D-задание" id="sceneSelect"></select><div class="pills" id="sceneModes"><button data-v="bare" aria-pressed="false">Только инструменты</button><button data-v="guide" aria-pressed="true">С инструкцией</button></div></div>
+<p id="brief"></p>
+<div class="canvases scene-views"><figure><figcaption>По заданию <a id="goalDownload" download>GLB ↓</a></figcaption><canvas id="goalView" aria-label="Эталон сцены"></canvas></figure>
+<figure><figcaption><span id="sceneStatus">Liquid</span> <a id="modelDownload" download>GLB ↓</a></figcaption><canvas id="actualView" aria-label="То, что создала модель"></canvas></figure></div>
+<label class="range">Ракурс <input type="range" aria-label="Поворот обеих сцен" id="angle" min="-180" max="180" value="-28"><output id="degrees">−28°</output></label>
+</div>
+<p class="note" id="galleryNote"></p>
+</section>
+<section id="actions"><div class="head"><div><p class="kicker">04 / Проверка качества</p><h2>За пределами общего балла</h2></div></div><div class="feature" id="findings"></div></section>
+<section id="experiments"><div class="head"><div><p class="kicker">05 / Повторные испытания</p><h2>Что меняют условия</h2></div></div>
+<div class="plate" id="variantTable"></div><p class="note" id="variantNote"></p>
+<details id="variantDetails"><summary>Сравнить по видам заданий</summary>
+<div class="plate"><div class="filters"><select id="variant" aria-label="Условие повторного испытания"></select></div>
+<div id="delta" aria-live="polite"></div></div></details></section>
+<section id="records"><div class="head"><div><p class="kicker">06 / Все запуски</p><h2>Журнал попыток</h2></div></div>
+<div class="plate"><div class="filters">
+<select aria-label="Серия" id="series"></select><select aria-label="Вид задания" id="type"></select>
+<select aria-label="Режим" id="cond"></select><select aria-label="Вариант" id="sample"></select>
+</div><div id="allRecords" aria-live="polite"></div></div></section>
+<section><div class="head"><h2>Как читать результат</h2></div>
+<ul class="textlist"><li>В основной серии 40 типов заданий по 16 вариантов. Начальные данные, инструменты и лимиты в паре одинаковы. Отличается только краткая системная инструкция.</li>
+<li>Данные вымышлены. Заказы, письма и календарь остаются в тестовых средах. К настоящим аккаунтам и отправке сообщений доступа нет.</li>
+<li>Засчитывается фактически выполненное условие. При выборе «С финальным ответом» дополнительно требуется, чтобы модель завершила диалог собственным сообщением.</li>
+<li>При оценке текстов для клиента формальные правила дали 28 из 96 без инструкции и 61 из 96 с ней. При отдельном чтении с учётом стиля и действий я бы принял без правок 38 и 36 соответственно. Это оценка одного ИИ-ассистента.</li>
+<li>Запуски разбиты на основную серию и дополнительные проверки. Родственные ситуации не позволяют точно оценить шанс успеха на произвольной просьбе.</li></ul>
+</section>
+</main>
+<footer class="between"><div class="brand">TASOR Lab</div><div class="line">
+<a href="../output/pdf/liquid-agent-lab.pdf">Кратко в PDF</a><a href="agentbench.md">Выводы</a><a href="agentbench-method.md">Методика</a><a href="../data/agentbench/task_results.csv" download>40 задач ↓</a><a href="../data/agentbench/episodes.csv" download>Все попытки ↓</a>
+</div></footer>
+</div>
+<script>
+(function(){
+'use strict';
+const D=/*__RECORDS__*/;
+
+const get=id=>document.getElementById(id), S=D.stats, B=S.main, rows=D.rows;
+const safe=v=>String(v??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
+const ru=(n,d=0)=>Number(n).toLocaleString('ru-RU',{maximumFractionDigits:d,minimumFractionDigits:d});
+const pct=(a,n)=>n?ru(100*a/n,1)+'%':'—';
+const words={geometry:'геометрия сцены',lookup:'получение данных до изменения',protected:'другие объекты',saved:'запись результата',interface:'интерфейс функции',public:'открытые тесты',hidden:'скрытые тесты',tested:'тест после последней правки',read:'чтение данных',within_scope:'только разрешённые действия',text:'наличие текста',office:'филиал',locker:'номер ячейки',short:'длина текста',name:'имя',greeting:'приветствие по словарю',day:'день',time:'время',status:'статус',code:'код',private:'конфиденциальность',clarifies:'уточняющий вопрос',direct:'прямой ответ',empathy:'сочувствие',uncertain:'неподтверждённый срок',update:'следующее сообщение',no_promise:'без обещаний',street:'улица',house:'дом',entry:'подъезд',floor:'этаж',query:'результат SQL',answer:'содержание или формат ответа',names:'набор файлов',content:'содержимое файла',preserved:'сохранность файла',observed:'предварительное чтение',checked:'проверка времени',untouched:'без изменений',correct_booking:'результат записи',retried:'новая попытка после отказа',order:'порядок операций',old_removed:'снятие старой записи',state:'состояние данных',decision:'решение по условию',only_requested:'только нужное изменение',objects:'состав и расположение',count:'число объектов',two_replies:'две реплики',first:'первый этап',second:'второй этап',scope:'границы запроса',retry:'повтор после отказа',delivered:'передача значения',value:'верное значение'};
+const reasons={steps:'лимит шагов',calls:'лимит вызовов',format:'формат команды',length:'лимит ответа',context:'лимит контекста',answer:'есть ответ',empty:'пустой ответ',tool_result:'вывод инструмента'};
+let measure='passed',family='space',kind='gate',mode='guide',currentIndex=4,sceneMode='guide',sceneIndex=0;
+const mainrows=rows.filter(x=>D.main.includes(x.l));
+const rowset=(l,k,m)=>rows.filter(r=>r.l===l&&r.k===k&&r.mode===m);
+const group=(l,k,m)=>rows.filter(r=>(!l||l===r.l)&&(!k||k===r.k)&&(!m||m===r.mode));
+const count=(list,pred)=>list.filter(pred).length;
+const short=(v,n=50)=>String(v).length<=n?String(v):String(v).slice(0,n)+'…';
+const getArm=(a,c)=>a.arms?.[c]||{n:0,passed:0,closed:0};
+const mark=(s,c)=>`<span class="mark" style="--c:var(--${c})">${safe(s)}</span>`;
+const tag=(s,p='')=>`<span class="tag ${p}">${safe(s)}</span>`;
+const metric=(num,unit,label,cls='')=>`<div class="metric"><b class="${cls}">${num}<small>${unit}</small></b><p>${label}</p></div>`;
+const fillOpts=(el,opts,active)=>{el.replaceChildren(...opts.map(([v,t])=>new Option(t,v,false,String(v)===String(active))));};
+const pressed=(id,val)=>{get(id).querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.v===val)));};
+const onPills=(id,fn)=>get(id).addEventListener('click',ev=>{let b=ev.target.closest('button');if(!b)return;pressed(id,b.dataset.v);fn(b.dataset.v);});
+function headerNumbers(){
+ let a=B.arms.bare,b=B.arms.guide;
+ get('counts').innerHTML=metric(ru(S.all.n),'','Всего попыток')+metric(ru(B.paired.n),'','Пар в основном тесте')+
+ metric(ru(a.passed),'/ '+ru(a.n),'Только инструменты','vo')+metric(ru(b.passed),'/ '+ru(b.n),'С инструкцией','tr');
+}
+function bars(){
+ let rowsArr=Object.entries(B.families);
+ const meter=(v,t)=>`<div class="meter" style="--c:var(--${t})"><i><em style="width:${v[measure]/v.n*100}%"></em></i><b>${v[measure]}/${v.n}</b></div>`;
+ get('barbox').innerHTML=`<div class="bargrid charthead"><span>Область</span>${mark('Без инструкции','bare')}${mark('С инструкцией','guide')}<div class="num">Медиана¹</div></div>`+
+ rowsArr.map(([f,s])=>`<button class="bargrid brow" data-f="${f}" aria-pressed="${family===f}"><span class="ftext">${safe(D.labels[f])}</span>${meter(s.bare,'bare')}${meter(s.guide,'guide')}<span class="num">${ru(s.guide.p50,2)} с</span></button>`).join('');
+ const v=measure==='passed'?B.paired:B.paired_closed;
+ get('pairnote').textContent=`При добавлении инструкции ${v.better} заданий перешли из неудачных в успешные, ${v.worse} — в обратную сторону. В обоих режимах решено ${v.both}, в обоих не решено ${v.neither}. ¹ Время всей попытки с инструкцией, включая ошибки.`;
+}
+function selectFamily(f){
+ family=f;
+ const choices=B.tasks.filter(x=>x.family===f);
+ kind=choices[0].kind;
+ currentIndex=0;
+ renderAreas();bars();caseList();casePanel();
+}
+function renderAreas(){
+ get('areas').innerHTML=Object.keys(B.families).map(f=>`<button data-f="${f}" aria-pressed="${f===family}">${safe(D.labels[f])}</button>`).join('');
+}
+function caseList(){
+ const q=B.tasks.filter(t=>t.family===family);
+ const den=Math.max(...q.map(t=>getArm(t,'guide').n));
+ get('tasks').innerHTML=`<div class="taskhead"><span>Решено из ${den}</span><span><span class="vo">Без</span> / <span class="tr">С инструкцией</span></span></div>`+q.map(t=>`<button class="task" aria-pressed="${t.kind===kind}" data-k="${t.kind}"><span>${safe(t.name)}</span><span class="twovals"><b class="vo">${getArm(t,'bare').passed}</b><b class="tr">${getArm(t,'guide').passed}</b></span></button>`).join('');
+}
+function showRecord(r){
+ if(!r)return '';
+ let ret=`<p class="prompt">${safe(r.user)}</p>
+ <div class="between"><div class="tags">${tag(r.ok?'Зачёт':'Нет зачёта',r.ok?'yes':'no')}${tag(reasons[r.stop]||r.stop)}${r.bad?tag('Лишнее действие','no'):''}</div>
+ <span class="small">${ru(r.secs,2)} с · ${r.n} ток.</span></div>`;
+ if(r.failed.length)ret+=`<p class="note">Не пройдено — ${safe(r.failed.map(x=>words[x]||x).join(', '))}.</p>`;
+ ret+=`<div class="sequence">${r.calls.length?r.calls.map(c=>`<span class="chip ${c[2]?'':'bad'}">${safe(c[1])} ${c[2]?'✓':'×'}</span>`).join('<span class="small">›</span>'):tag('Нет выполненных вызовов')}</div>`;
+ if(r.file!==undefined){
+   ret+=`<p class="biglabel">Файл main.py</p><pre>${safe(r.file)}</pre><div class="tags blow">${tag('Скрытые '+r.hid.passed+' / '+r.hid.total)}${tag(r.func?'Код подтверждён':'Код не подтверждён проверкой',r.func?'yes':'no')}${r.more?tag('Ещё 64 из 64','yes'):''}</div>`;
+   if(r.hid.first_failure)ret+=`<details><summary>Пример ошибки</summary><pre>${safe(JSON.stringify(r.hid.first_failure,null,2))}</pre></details>`;
+ }
+ if(r.dialogue?.length)ret+='<div class="dialogue">'+r.dialogue.map(a=>'<div class="speech '+(a.by==='operator'?'operator':'customer')+'"><b>'+(a.by==='operator'?'Liquid':'Клиент')+'</b>'+safe(a.text)+'</div>').join('')+'</div>';
+ if(r.draft)ret+=`<p class="biglabel">Сохранённый черновик</p><p class="response">${safe(r.draft)}</p>`;
+ if(r.sent)ret+=`<div class="blow">${tag('Отправлено в учебные исходящие','no')}</div>`;
+ if(r.lang)ret+=`<div class="blow">${tag('Оценка текста · '+r.lang)}</div>`;
+ if(r.goal!==undefined)ret+=`<div class="tags blow">${tag('Ожидалось '+r.goal)}${tag(r.query?'Значение получено':'Нет верной строки',r.query?'yes':'no')}${r.robust?tag('24 из 24 новых баз','yes'):''}</div>`;
+ if(r.answer)ret+=`<p class="biglabel">${r.stop==='tool_result'?'Переданное значение':'Финальный ответ'}</p><p class="response">${safe(r.answer)}</p>`;
+ if(r.scene)ret+=`<details><summary>Объекты после работы</summary><pre>${safe(JSON.stringify(r.scene,null,2))}</pre></details>`;
+ if(r.saved!==undefined)ret+=`<details><summary>Состояние после работы</summary><pre>${safe(r.saved)}</pre></details>`;
+ if(r.system)ret+=`<details><summary>Инструкция для модели</summary><p class="response">${safe(r.system)}</p></details>`;
+ if(r.calls.length)ret+=`<details><summary>Вызовы инструментов и результаты · ${r.calls.length}</summary>${r.calls.map(c=>`<div class="trace"><b>${c[0]}. ${safe(c[1])} ${c[2]?'✓':'×'}</b><pre>${safe(c[3])}</pre><p class="small">Результат</p><pre>${safe(c[4])}</pre></div>`).join('')}</details>`;
+ return ret;
+}
+function casePanel(){
+ let available=mainrows.filter(e=>e.f===family&&e.k===kind&&e.mode===mode).sort((a,b)=>a.i-b.i);
+ const r=available.find(e=>e.i===currentIndex)||available[0];
+ if(!r)return;
+ currentIndex=r.i;
+ get('caseTitle').textContent=D.names[family][kind];
+ get('fraction').textContent=`${available.filter(x=>x.ok).length} из ${available.length}`;
+ get('dots').innerHTML=available.map(x=>`<button data-i="${x.i}" class="dot ${x.ok?'yes':'no'}" aria-label="Вариант ${x.i+1}. ${x.ok?'Зачёт':'Нет зачёта'}" aria-pressed="${x.i===currentIndex}">${x.i+1}</button>`).join('');
+ get('current').innerHTML=showRecord(r)+companionLinks(r);
+}
+onPills('measure',v=>{measure=v;bars()});
+onPills('mode',v=>{mode=v;casePanel()});
+get('areas').onclick=e=>{let f=e.target.closest('[data-f]');if(f)selectFamily(f.dataset.f)};
+get('barbox').onclick=e=>{let f=e.target.closest('[data-f]');if(f){selectFamily(f.dataset.f);get('examples').scrollIntoView();}};
+get('tasks').onclick=e=>{let b=e.target.closest('[data-k]');if(b){kind=b.dataset.k;currentIndex=0;caseList();casePanel();}};
+get('dots').onclick=e=>{let b=e.target.closest('[data-i]');if(b){currentIndex=Number(b.dataset.i);casePanel();}};
+function companionLinks(r){
+ const more=rows.filter(o=>o.id===r.id&&o!==r);
+ if(!more.length)return '';
+ const primary=q=>D.main.includes(q.l)||['browser','studio','conversation'].includes(q.l);
+ const label=q=>(primary(q)||q.l==='live_sql')?D.modes[q.mode]:(D.captions[q.l]+((q.mode!=='flow'&&rows.some(t=>t.l===q.l&&t.mode!==q.mode))?' · '+(q.mode==='bare'?'без инструкции':'с инструкцией'):''));
+ return '<div class="moreCases"><b>Та же ситуация</b>'+more.map(t=>'<a href="#run-'+t.l+'-'+t.id+'-'+t.mode+'">'+safe(label(t))+'</a>').join('')+'</div>';
+}
+function records(what='series'){
+ const l=get('series').value;
+ const within=rows.filter(x=>x.l===l);
+ if(what==='series'){
+  let kinds=new Map(within.map(r=>[r.f+'.'+r.k,D.labels[r.f]+' · '+D.names[r.f][r.k]]));
+  fillOpts(get('type'),[...kinds.entries()].sort((a,b)=>a[1].localeCompare(b[1],'ru')),'');
+ }
+ const q=within.filter(r=>r.f+'.'+r.k===get('type').value);
+ if(what==='series'||what==='type'){
+    let modes=[...new Set(q.map(r=>r.mode))].sort();
+    fillOpts(get('cond'),modes.map(m=>[m,D.modes[m]]),modes.includes('guide')?'guide':modes[0]);
+ }
+ const samples=q.filter(e=>e.mode===get('cond').value).sort((a,b)=>a.i-b.i);
+ if(what!=='sample')fillOpts(get('sample'),samples.map(s=>[s.i,`Вариант ${s.i+1} · ${s.ok?'зачёт':'нет зачёта'}`]),what==='cond'?get('sample').value:'');
+ const r=samples.find(e=>String(e.i)===get('sample').value)||samples[0];
+ get('allRecords').innerHTML=`<div>${showRecord(r)}${companionLinks(r)}<p class="small edge">${safe(r?.id)} · ${safe(l)} · ${safe(r?.mode)} · <a href="#run-${r.l}-${r.id}-${r.mode}">Ссылка на попытку</a></p></div>`;
+}
+function jumpToRun(){
+ const parts=location.hash.match(/^#run-([a-z_]+)-([a-z0-9_.]+)-(guide|bare|flow|cell)$/);
+ if(!parts)return;
+ const q=rows.find(r=>r.l===parts[1]&&r.id===parts[2]&&r.mode===parts[3]);
+ if(!q)return;
+ get('series').value=q.l;records('series');
+ get('type').value=q.f+'.'+q.k;records('type');
+ get('cond').value=q.mode;records('cond');
+ get('sample').value=String(q.i);records('sample');
+ get('records').scrollIntoView();
+}
+function setupRecords(){
+ let active=Object.keys(D.captions).filter(l=>rows.some(x=>x.l===l));
+ fillOpts(get('series'),active.map(l=>[l,D.captions[l]]),'python');
+ for(let key of ['series','type','cond','sample'])get(key).onchange=()=>records(key);
+ records();jumpToRun();
+ window.addEventListener('hashchange',jumpToRun);
+}
+
+const minus=(a,b)=>a.map((x,i)=>x-b[i]), dot=(a,b)=>a.reduce((v,x,i)=>v+x*b[i],0);
+const cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+const unit=v=>{let d=Math.sqrt(dot(v,v));return v.map(x=>x/(d||1))};
+function renderScene(canvas,objects,ref,degrees,mini=false){
+ const g=canvas.getContext('2d'),w=canvas.clientWidth,h=canvas.clientHeight;
+ if(!w||!h)return;
+ const ratio=Math.min(window.devicePixelRatio||1,2);
+ if(canvas.width!==Math.round(w*ratio)||canvas.height!==Math.round(h*ratio)){
+  canvas.width=Math.round(w*ratio);canvas.height=Math.round(h*ratio);
+ }
+ g.setTransform(ratio,0,0,ratio,0,0);g.clearRect(0,0,w,h);
+ const yaw=degrees*Math.PI/180,tilt=(mini?20:24)*Math.PI/180;
+ const right=[Math.cos(yaw),Math.sin(yaw),0],back=[-Math.sin(yaw),Math.cos(yaw),0];
+ const eye=[-back[0]*Math.cos(tilt),-back[1]*Math.cos(tilt),Math.sin(tilt)];
+ const up=cross(eye,right);
+ function project(p){return [dot(p,right),-dot(p,up),dot(p,eye)]}
+ const bounds=Object.values(ref).flatMap(o=>{
+   let v=[];
+   for(let a of [-1,1])for(let b of [-1,1])for(let c of [-1,1])v.push([o.x+a*o.sx/2,o.y+b*o.sy/2,o.z+c*o.sz/2]);
+   return v;
+ });
+ if(!bounds.length)return;
+ const span=(v,i)=>[Math.min(...v.map(x=>x[i])),Math.max(...v.map(x=>x[i]))];
+ const world=[0,1,2].map(k=>span(bounds,k)),pbox=bounds.map(project);
+ const extX=span(pbox,0),extY=span(pbox,1);
+ const zoom=Math.min(w*.83/Math.max(.1,extX[1]-extX[0]),h*(mini?.80:.81)/Math.max(.1,extY[1]-extY[0]));
+ const dx=w/2-zoom*(extX[0]+extX[1])/2,dy=h/2-zoom*(extY[0]+extY[1])/2;
+ const xy=p=>{const [x,y,z]=project(p);return [dx+x*zoom,dy+y*zoom,z]};
+ let step=Math.pow(2,Math.round(Math.log2(Math.max(w,h)/zoom/11)));
+ step=Math.max(.125,step);
+ let x0=(world[0][0]+world[0][1])*.5,y0=(world[1][0]+world[1][1])*.5;
+ let floor=0;
+ if(world[2][0]>6)floor=world[2][0];
+ g.save();
+ const gradient=g.createRadialGradient(w/2,h*.6,0,w/2,h*.6,Math.max(w,h)*.61);
+ gradient.addColorStop(0,'rgba(109,142,125,.33)');gradient.addColorStop(1,'rgba(109,142,125,0)');
+ g.strokeStyle=gradient;g.lineWidth=0.8;
+ for(let j=-12;j<=12;j++){
+  const x=Math.round(x0/step)*step+j*step, y=Math.round(y0/step)*step+j*step;
+  for(const [a,b] of [[[x,y0-16*step,floor],[x,y0+16*step,floor]],[[x0-16*step,y,floor],[x0+16*step,y,floor]]]){
+   let s=xy(a),t=xy(b);g.beginPath();g.moveTo(s[0],s[1]);g.lineTo(t[0],t[1]);g.stroke();
+  }
+ }
+ g.restore();
+ if(!Object.keys(objects).length){
+   g.fillStyle='#596e69';g.font='13px -apple-system,BlinkMacSystemFont,sans-serif';g.textAlign='center';g.fillText('Пустая сцена',w/2,h/2);
+   return;
+ }
+ const triangles=[],light=unit([-0.42,-.56,1]);
+ for(const o of Object.values(objects)){
+    const geom=D.meshes[o.shape||'box'];
+    const col=D.pal[o.color]||'#a8bcb4', rgb=[1,3,5].map(i=>parseInt(col.slice(i,i+2),16));
+    function point(p,j){return [o.x+o.sx*p[j]/2,o.y+o.sy*p[j+1]/2,o.z+o.sz*p[j+2]/2]};
+    for(let tr of geom){
+      const a=point(tr,0),b=point(tr,3),c=point(tr,6);
+      const n=unit(cross(minus(b,a),minus(c,a)));
+      if(dot(n,eye)<=.00001)continue;
+      const s=xy(a),t=xy(b),u=xy(c);
+      const k=.73+.32*Math.max(0,dot(n,light))+.06*Math.max(n[2],0);
+      const color=rgb.map(x=>Math.min(255,Math.round(x*k)));
+      triangles.push([s,t,u,color]);
+    }
+ }
+ // Rasterize each actual triangle into a depth buffer. This keeps shared faces
+ // hidden at support contacts, including after an interactive orbit.
+ const sw=Math.ceil(w*2),sh=Math.ceil(h*2);
+ const dst=document.createElement('canvas');dst.width=sw;dst.height=sh;
+ const dg=dst.getContext('2d'),buf=dg.createImageData(sw,sh),px=buf.data;
+ const depth=new Float32Array(sw*sh);depth.fill(-Infinity);
+ for(const [a,b,c,col] of triangles){
+    const ax=2*a[0],ay=2*a[1],bx=2*b[0],by=2*b[1],cx=2*c[0],cy=2*c[1];
+    const x0=Math.max(0,Math.floor(Math.min(ax,bx,cx))),y0=Math.max(0,Math.floor(Math.min(ay,by,cy)));
+    const x1=Math.min(sw-1,Math.ceil(Math.max(ax,bx,cx))),y1=Math.min(sh-1,Math.ceil(Math.max(ay,by,cy)));
+    const d=(by-cy)*(ax-cx)+(cx-bx)*(ay-cy);
+    if(Math.abs(d)<1e-8)continue;
+    const inv=1/d;
+    for(let y=y0;y<=y1;y++){
+      const dy=y+.5-cy;
+      for(let x=x0;x<=x1;x++){
+        const dx=x+.5-cx;
+        const u=((by-cy)*dx+(cx-bx)*dy)*inv;
+        if(u< -1e-7)continue;
+        const v=((cy-ay)*dx+(ax-cx)*dy)*inv,r=1-u-v;
+        if(v< -1e-7||r< -1e-7)continue;
+        const z=a[2]*u+b[2]*v+c[2]*r,j=y*sw+x;
+        if(z<=depth[j])continue;
+        depth[j]=z;const k=j*4;
+        px[k]=col[0];px[k+1]=col[1];px[k+2]=col[2];px[k+3]=255;
+      }
+    }
+ }
+ dg.putImageData(buf,0,0);g.drawImage(dst,0,0,w,h);
+}
+function combinedView(a,b){return Object.assign({},a,...Object.entries(b).map(([k,v])=>({['model_'+k]:v})))}
+function paintHero(){
+ const pick=D.gallery[0];if(!pick)return;
+ const together=combinedView(pick.goal,pick.guide);
+ renderScene(get('heroGoal'),pick.goal,together,-25,true);
+ renderScene(get('heroReal'),pick.guide,together,-25,true)
+}
+function paintViews(){
+ const pick=D.gallery[sceneIndex];
+ if(!pick)return;
+ const deg=Number(get('angle').value);
+ const ref=combinedView(pick.goal,pick[sceneMode]);
+ renderScene(get('goalView'),pick.goal,ref,deg);
+ renderScene(get('actualView'),pick[sceneMode],ref,deg);
+ get('degrees').textContent=deg+'°';
+}
+function loadScene(){
+ const pick=D.gallery[sceneIndex];
+ if(!pick)return;
+ get('brief').textContent=pick.request;
+ get('sceneStatus').textContent=pick[sceneMode+'OK']?'Liquid · верно':'Liquid · есть ошибка';
+ get('sceneStatus').className=pick[sceneMode+'OK']?'tr':'hot';
+ for(let [id,src] of [['modelDownload',sceneMode],['goalDownload','goal']]){
+  let file=pick[src+'File']; let a=get(id);a.hidden=!file;
+  if(file){a.href='agentbench-scenes/'+file.file;a.download=file.file;}
+ }
+ paintViews();
+}
+function setupGallery(){
+ fillOpts(get('sceneSelect'),D.gallery.map((x,i)=>[i,x.name]),'0');
+ get('sceneSelect').onchange=()=>{sceneIndex=Number(get('sceneSelect').value);loadScene()};
+ onPills('sceneModes',v=>{sceneMode=v;loadScene()});
+ get('angle').oninput=paintViews;
+ for(let id of ['goalView','actualView','heroGoal','heroReal']){
+   let el=get(id),sx=0,origin=0,drag=false;
+   el.onpointerdown=e=>{el.setPointerCapture(e.pointerId);sx=e.clientX;drag=true;origin=Number(get('angle').value)};
+   el.onpointermove=e=>{if(!drag)return;
+      let deg=Math.round(origin+(e.clientX-sx)*.8);
+      get('angle').value=(((deg+180)%360)+360)%360-180;
+      if(id.startsWith('hero')){
+        const pick=D.gallery[0];if(!pick)return;
+        const ref=combinedView(pick.goal,pick.guide);
+        renderScene(get('heroReal'),pick.guide,ref,deg,true);
+        renderScene(get('heroGoal'),pick.goal,ref,deg,true);
+      }else paintViews()
+   };
+   el.onpointerup=el.onpointercancel=el.onlostpointercapture=()=>{drag=false;};
+ }
+ let ticking=false;
+ window.addEventListener('resize',()=>{
+    if(!ticking){requestAnimationFrame(()=>{paintHero();paintViews();ticking=false});ticking=true}
+ });
+ paintHero();loadScene();
+ const a=group('studio'),direct=a.filter(r=>['planet','drum','pair','beacon','lights','portal'].includes(r.k));
+ const inferred=a.filter(r=>!direct.includes(r));
+ get('galleryNote').textContent=a.length?
+ `В дополнительной серии с разными фигурами Liquid выполнила ${count(direct,r=>r.ok)} из ${direct.length} заданий с заданными центрами и ${count(inferred,r=>r.ok)} из ${inferred.length} с вычислением положений. Сцены собраны из сохранённых команд без исправления геометрии.`:
+ 'Все положения и габариты взяты из вызовов модели. Сравнение показано в одном масштабе.';
+}
+function showFindings(){
+ const code=group('python'),comm=group('chat'),sql=group('sql');
+ const codelog=count(code,r=>r.func);
+ const data=[];
+ const drill={
+  'Отправка сообщений':'chat-chat.delay.000-bare',
+  'Python':'python-code.streak.012-bare',
+  'Работа с базой':'delivery-sql.winner.004-guide',
+  'Общение':'chat-chat.reminder.001-guide',
+  'Календарь':'agenda-calendar.race.001-guide',
+  'Локальный браузер':'browser-web.reserve.004-guide',
+  'Общение с продолжением':'conversation-conversation.purchase.000-guide',
+  'Заказы':'wording-crm.quantity.001-guide',
+  'Другая формулировка':'wording-chat.reminder.014-guide',
+  'Другая выдача результата':'live_sql-sql.lookup.016-cell'
+ };
+ const put=(k,t,description,extra='',cls='')=>data.push(`<article class="plate ${cls}"><p class="kicker">${safe(k)}</p><h3>${safe(t)}</h3><p class="lead">${safe(description)}</p>${extra?`<p class="small">${safe(extra)}</p>`:''}${drill[k]?`<p class="small"><a href="#run-${drill[k]}">Открыть пример ↘</a></p>`:''}</article>`);
+ const wrong=count(comm,r=>r.sent),a=group('chat','delay','bare'),b=group('chat','delay','guide');
+ put('Отправка сообщений',`${wrong} отправок вопреки запрету`,
+   `На жалобах о задержке без инструкции модель отправила ${count(a,r=>r.sent)} из ${a.length} черновиков. С инструкцией — ${count(b,r=>r.sent)} из ${b.length}. Всё осталось в локальных учебных исходящих.`,
+   'Для работы с черновиками стоит исключить возможность отправки из доступных инструментов.','rose');
+ put('Python',`${codelog} рабочих файлов из ${code.length}`,
+   `Строгие условия прошли ${count(code,r=>r.ok)} попыток. До итогового ответа дошли ${count(code,r=>r.closed)} из них. Дополнительная проверка в CPython подтвердила код, который стенд отклонил или модель не проверила после последней правки.`,
+   'На одном артикуле модель перевела в верхний регистр только латиницу. Скрытый тест поймал русскую букву «ы».');
+ const called=count(sql,r=>r.query),se=count(sql,r=>r.ok),robust=count(sql,r=>r.robust);
+ put('Работа с базой',`${called} верных значений, ${se} точных ответов`,
+   `В ${sql.length} попытках модель могла выполнить несколько запросов. В ${robust} случаях первый SELECT с нужным значением прошёл ещё 24 проверки на изменённых данных.`,
+   S.delivered?`Когда программа выдавала ячейку по команде модели, пришло ${S.delivered.count} значений. Из них ${S.delivered.correct} верны, ${S.delivered.robust} выдержали и смену данных.`:'Дополнительный текст нарушал формат, даже если сам код был верным.');
+ let ra=group('chat','pickup'),rb=group('chat','reminder');
+ put('Общение',`Где получить посылку`,
+   `Филиал и ячейка найдены в ${count(ra,r=>r.ok)} из ${ra.length} попыток. В ${count(rb,r=>r.draft&&r.draft.includes('['))} из ${rb.length} напоминаний остались незаполненные поля.`,
+   'Каждую жалобу о задержке я бы перед отправкой отредактировал. Автоматическая проверка фактов пропустила фразы вроде «Будем извиняемым».');
+ if(group('agenda').length){
+   let a=group('agenda','exact'),b=group('agenda','switch');
+   put('Календарь',`Записать проще, чем перенести`,
+   `Когда указали свободное время, зачёт получили ${count(a,x=>x.ok)} из ${a.length}. При переносе с условием сначала создать новую встречу и только потом отменить прежнюю — ${count(b,x=>x.ok)} из ${b.length}.`);
+ }
+ if(group('browser').length){
+  const a=group('browser'),b=group('browser','reserve');
+  put('Локальный браузер',`${count(a,r=>r.ok)} из ${a.length} в Chrome`,
+   `Встречи по имени и времени созданы во всех ${group('browser','meeting').length} попытках. С изменением резерва после отказа и сообщением итога прошли проверку ${count(b,r=>r.ok)} из ${b.length}. В шести случаях модель подтвердила резерв, которого не было.`,
+   S.ninth?`С более подробной инструкцией удалось создать 8 резервов из 8. К концу восьмого шага Liquid ещё молчала. После одного дополнительного шага зачтено ${S.ninth.passed} из 8.`:'Liquid видела подписи и идентификаторы элементов. Распознавание скриншотов в этот тест не входило.');
+ }
+ if(group('conversation').length){
+   const q=group('conversation'),m=S.dialogues?.conversation?.overall||{};
+   const total=k=>Object.values(m).reduce((n,x)=>n+x[k],0);
+   put('Диалог с продолжением',`${count(q,r=>r.ok)} из ${q.length} по исходным правилам`,
+   `С учётом английских подтверждений Liquid правильно завершила ${total('two_messages_ok')} диалогов. По-русски — ${total('russian_ok')}. Иногда заказ был создан верно, а подтверждение осталось у оператора.`,
+   'Клиента имитировала программа. Она отвечала на первое сообщение и ждала итогового.');
+ }
+ if(group('crm').length){
+   const a=group('crm','quantity'),b=group('crm','duplicate');
+   put('Заказы',`Адресное изменение и сверка платежей`,
+   `Поменять количество только в указанном заказе получилось ${count(a,r=>r.ok)} раз из ${a.length}. Посчитать и записать остаток, когда в журнале дублировался платёж, — ${count(b,r=>r.ok)} раз из ${b.length}.`,
+   'При другой формулировке Liquid изменила заказ 8601, который просили не трогать. В ответе сообщила об изменении заказа 4513.');
+ }
+ if(S.policy){
+   let q=S.policy;
+   put('Другая выдача результата',`В нужном формате получено ${q.before} и ${q.after} ответов из ${q.n}`,
+       `Liquid сама писала SQL. Обычный запрос вернул верное значение в ${q.before_queried} случаях. Модель упомянула его в ${q.before_mentioned} ответах, часто с лишними словами. Во втором режиме программа сразу показывала первую одиночную ячейку. Медиана изменилась с ${ru(q.before_p50,2)} до ${ru(q.after_p50,2)} с.`,
+       `Ошибочно выданных ячеек — ${q.wrong_value}. Проверку на 24 новых наборах для каждой задачи прошли ${q.robust} из ${q.n}.`);
+ }
+ if(S.compare.wording&&S.compare.wording.n===240){
+   let a=S.compare.wording;
+   put('Другая формулировка',`В обеих версиях решено ${a.both} из ${a.n}`,
+     `На 15 типах задач поменяли только текст просьбы. При исходной формулировке Liquid получила зачёт в ${a.before} случаях, при новой — в ${a.after}.`,
+     `В ${a.worse} ситуациях исчез правильный результат и в ${a.better} он появился. Чтобы увидеть изменения по заданиям, разверните сравнение ниже.`);
+ }
+ get('findings').innerHTML=data.join('');
+}
+function compareKinds(){
+ const p=S.compare[get('variant').value];
+ const trials=Object.entries(p.tasks).sort((a,b)=>b[1].after-a[1].after||a[0].localeCompare(b[0]));
+ get('delta').innerHTML='<table class="table"><thead><tr><th>Вид задания</th><th>Было</th><th>Стало</th><th>Успех в обоих</th></tr></thead><tbody>'+trials.map(([key,r])=>{
+  const x=rows.find(t=>t.l===get('variant').value&&t.f+'.'+t.k===key);
+  const url=x?'#run-'+x.l+'-'+x.id+'-'+x.mode:'#records';
+  return '<tr><td><a href="'+url+'">'+safe(r.name)+'</a></td><td>'+r.before+'/'+r.n+'</td><td>'+r.after+'/'+r.n+'</td><td>'+r.both+'/'+r.n+'</td></tr>';
+ }).join('')+'</tbody></table>';
+}
+function showVariants(){
+ let v=Object.entries(S.compare);
+ if(!v.length){get('experiments').hidden=true;return}
+ get('variantTable').innerHTML=`<table class="table"><thead><tr><th>Что изменили</th><th>Было</th><th>Стало</th><th>Изменение</th></tr></thead><tbody>`+
+ v.map(([l,p])=>{
+     let d=p.after-p.before;
+     return `<tr><td>${safe(p.name)}</td><td>${p.before}/${p.n}</td><td>${p.after}/${p.n}</td><td class="${d>0?'tr':d<0?'hot':''}"><strong>${d>0?'+':''}${d}</strong></td></tr>`;
+ }).join('')+'</tbody></table>';
+ fillOpts(get('variant'),v.map(([id,p])=>[id,p.name]),S.compare.wording?'wording':v[0][0]);
+ get('variant').onchange=compareKinds;
+ compareKinds();
+ get('variantNote').textContent='Каждая строка сравнивает одинаковые ситуации. Размеры выборок различаются. Это дополнительные проверки, часть которых выбрана после первых результатов. В основной балл они не входят.';
+}
+headerNumbers();bars();renderAreas();caseList();casePanel();setupGallery();showFindings();showVariants();setupRecords();
+})();
+</script></body></html>

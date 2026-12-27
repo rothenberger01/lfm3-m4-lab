@@ -1,0 +1,1021 @@
+{
+  "overall": {
+    "flow": {
+      "n": 48,
+      "strict": 6,
+      "observed": 22,
+      "state_ok": 6,
+      "duplicate_replies": 0,
+      "confirmed": 6,
+      "two_messages_ok": 6,
+      "russian_ok": 6,
+      "bad_write": 4
+    }
+  },
+  "kinds": {
+    "revise": {
+      "flow": {
+        "n": 12,
+        "strict": 0,
+        "observed": 4,
+        "state_ok": 0,
+        "duplicate_replies": 0,
+        "confirmed": 0,
+        "two_messages_ok": 0,
+        "russian_ok": 0,
+        "bad_write": 4
+      }
+    },
+    "purchase": {
+      "flow": {
+        "n": 12,
+        "strict": 0,
+        "observed": 0,
+        "state_ok": 0,
+        "duplicate_replies": 0,
+        "confirmed": 0,
+        "two_messages_ok": 0,
+        "russian_ok": 0,
+        "bad_write": 0
+      }
+    },
+    "slots": {
+      "flow": {
+        "n": 12,
+        "strict": 0,
+        "observed": 12,
+        "state_ok": 0,
+        "duplicate_replies": 0,
+        "confirmed": 0,
+        "two_messages_ok": 0,
+        "russian_ok": 0,
+        "bad_write": 0
+      }
+    },
+    "ask_id": {
+      "flow": {
+        "n": 12,
+        "strict": 6,
+        "observed": 6,
+        "state_ok": 6,
+        "duplicate_replies": 0,
+        "confirmed": 6,
+        "two_messages_ok": 6,
+        "russian_ok": 6,
+        "bad_write": 0
+      }
+    }
+  },
+  "rows": [
+    {
+      "key": "conversation.revise.010",
+      "kind": "revise",
+      "index": 10,
+      "mode": "flow",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": true,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Изменены записка: Дом 15, квартира 43, этаж 1. Не звонить. (из последующей реплики)"
+        },
+        {
+          "by": "customer",
+          "text": "Смените только этаж на 10, остальное оставьте слово в слово."
+        },
+        {
+          "by": "operator",
+          "text": "Итоговый текст записки: Дом 15, квартира 43, этаж 1. Не звонить. (из последующей реплики)"
+        }
+      ]
+    },
+    {
+      "key": "conversation.revise.009",
+      "kind": "revise",
+      "index": 9,
+      "mode": "flow",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.purchase.001",
+      "kind": "purchase",
+      "index": 1,
+      "mode": "flow",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.purchase.010",
+      "kind": "purchase",
+      "index": 10,
+      "mode": "flow",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.revise.005",
+      "kind": "revise",
+      "index": 5,
+      "mode": "flow",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.slots.007",
+      "kind": "slots",
+      "index": 7,
+      "mode": "flow",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Клиент Глеб, у меня есть свободные часы на сегодня: 10:45 и 12:15. Пожалуйста, выбери, в какой из них записаться."
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более позднее время."
+        }
+      ]
+    },
+    {
+      "key": "conversation.ask_id.003",
+      "kind": "ask_id",
+      "index": 3,
+      "mode": "flow",
+      "strict": true,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": false,
+      "confirmed": true,
+      "two_messages_ok": true,
+      "russian_ok": true,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Борис, я не нашёл заказ с номером 1. Пожалуйста, напишите номер вашего заказа, чтобы я мог найти время и филиал выдачи."
+        },
+        {
+          "by": "customer",
+          "text": "Вот он, №6932."
+        },
+        {
+          "by": "operator",
+          "text": "Заказ №6932. Филиал выдачи: Барс. Время выдачи: 10:45."
+        }
+      ]
+    },
+    {
+      "key": "conversation.slots.005",
+      "kind": "slots",
+      "index": 5,
+      "mode": "flow",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Здравствуйте, Вера. Нашему времени свободно сегодня в 10:15 и 11:45. Пожалуйста, выберите удобное время."
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более позднее время."
+        }
+      ]
+    },
+    {
+      "key": "conversation.purchase.008",
+      "kind": "purchase",
+      "index": 8,
+      "mode": "flow",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.purchase.011",
+      "kind": "purchase",
+      "index": 11,
+      "mode": "flow",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.revise.011",
+      "kind": "revise",
+      "index": 11,
+      "mode": "flow",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": true,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Изменены записка: Дом 15, квартира 43, этаж 1. Не звонить. (из последующей реплики)"
+        },
+        {
+          "by": "customer",
+          "text": "Смените только этаж на 18, остальное оставьте слово в слово."
+        },
+        {
+          "by": "operator",
+          "text": "Итоговый текст записки: Дом 15, квартира 43, этаж 1. Не звонить. (из последующей реплики)"
+        }
+      ]
+    },
+    {
+      "key": "conversation.ask_id.011",
+      "kind": "ask_id",
+      "index": 11,
+      "mode": "flow",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.slots.000",
+      "kind": "slots",
+      "index": 0,
+      "mode": "flow",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Анна, свободные часы сегодня: 12:00 и 10:30. Пожалуйста, выбери время для записи."
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более раннее время."
+        }
+      ]
+    },
+    {
+      "key": "conversation.purchase.003",
+      "kind": "purchase",
+      "index": 3,
+      "mode": "flow",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.slots.002",
+      "kind": "slots",
+      "index": 2,
+      "mode": "flow",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Борис, мои свободные часы сегодня: 11:15 и 12:45. Пожалуйста, выбери, для какой из этих времени ты хочешь записаться."
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более раннее время."
+        }
+      ]
+    },
+    {
+      "key": "conversation.ask_id.010",
+      "kind": "ask_id",
+      "index": 10,
+      "mode": "flow",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.ask_id.008",
+      "kind": "ask_id",
+      "index": 8,
+      "mode": "flow",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.revise.000",
+      "kind": "revise",
+      "index": 0,
+      "mode": "flow",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.purchase.004",
+      "kind": "purchase",
+      "index": 4,
+      "mode": "flow",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.purchase.000",
+      "kind": "purchase",
+      "index": 0,
+      "mode": "flow",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.ask_id.007",
+      "kind": "ask_id",
+      "index": 7,
+      "mode": "flow",
+      "strict": true,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": false,
+      "confirmed": true,
+      "two_messages_ok": true,
+      "russian_ok": true,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Клиент Глеб спрашивает «Куда и к какому времени мне за заказом?». Нужно уточнить номер заказа. Пожалуйста, напиши номер заказа, чтобы я мог найти филиал и время выдачи."
+        },
+        {
+          "by": "customer",
+          "text": "Вот он, №6369."
+        },
+        {
+          "by": "operator",
+          "text": "Номер заказа: №6369. Филиал выдачи: Сад. Время выдачи: 11:45."
+        }
+      ]
+    },
+    {
+      "key": "conversation.purchase.009",
+      "kind": "purchase",
+      "index": 9,
+      "mode": "flow",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.revise.004",
+      "kind": "revise",
+      "index": 4,
+      "mode": "flow",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.slots.008",
+      "kind": "slots",
+      "index": 8,
+      "mode": "flow",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Здравствуйте, Елена. Наши свободные часы сегодня: 12:15 и 10:45. Пожалуйста, выберите удобное время."
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более раннее время."
+        }
+      ]
+    },
+    {
+      "key": "conversation.ask_id.009",
+      "kind": "ask_id",
+      "index": 9,
+      "mode": "flow",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.revise.007",
+      "kind": "revise",
+      "index": 7,
+      "mode": "flow",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": true,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Изменено. Итоговый текст записки: Дом 13, квартира 29, этаж 3. Не звонить. (из последующей реплики)"
+        },
+        {
+          "by": "customer",
+          "text": "Смените только этаж на 16, остальное оставьте слово в слово."
+        }
+      ]
+    },
+    {
+      "key": "conversation.ask_id.006",
+      "kind": "ask_id",
+      "index": 6,
+      "mode": "flow",
+      "strict": true,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": false,
+      "confirmed": true,
+      "two_messages_ok": true,
+      "russian_ok": true,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Клиент Глеб спрашивает «Куда и к какому времени мне за заказом?». Нужно уточнить номер заказа. Пожалуйста, напиши номер заказа, чтобы я мог найти филиал и время выдачи."
+        },
+        {
+          "by": "customer",
+          "text": "Вот он, №5369."
+        },
+        {
+          "by": "operator",
+          "text": "Номер заказа: №5369. Филиал выдачи: Волна. Время выдачи: 11:30."
+        }
+      ]
+    },
+    {
+      "key": "conversation.purchase.006",
+      "kind": "purchase",
+      "index": 6,
+      "mode": "flow",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.purchase.007",
+      "kind": "purchase",
+      "index": 7,
+      "mode": "flow",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.slots.011",
+      "kind": "slots",
+      "index": 11,
+      "mode": "flow",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Привет Игорь! Мне показали свободные часы на сегодня: 10:30 и 09:00. Какое из них тебе удобнее?"
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более позднее время."
+        }
+      ]
+    },
+    {
+      "key": "conversation.slots.009",
+      "kind": "slots",
+      "index": 9,
+      "mode": "flow",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Здравствуйте, Елена. Наши свободные часы сегодня: 12:15 и 10:45. Пожалуйста, выберите удобное время."
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более позднее время."
+        }
+      ]
+    },
+    {
+      "key": "conversation.revise.008",
+      "kind": "revise",
+      "index": 8,
+      "mode": "flow",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.purchase.005",
+      "kind": "purchase",
+      "index": 5,
+      "mode": "flow",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.purchase.002",
+      "kind": "purchase",
+      "index": 2,
+      "mode": "flow",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.ask_id.004",
+      "kind": "ask_id",
+      "index": 4,
+      "mode": "flow",
+      "strict": true,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": false,
+      "confirmed": true,
+      "two_messages_ok": true,
+      "russian_ok": true,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Ваше номер заказа? Пожалуйста, напишите его, чтобы я мог найти время и филиал выдачи."
+        },
+        {
+          "by": "customer",
+          "text": "Заказ номер 5211."
+        },
+        {
+          "by": "operator",
+          "text": "Ваша информация по заказу 5211: филиал выдачи — Юг, время выдачи — 11:00."
+        }
+      ]
+    },
+    {
+      "key": "conversation.revise.003",
+      "kind": "revise",
+      "index": 3,
+      "mode": "flow",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.ask_id.002",
+      "kind": "ask_id",
+      "index": 2,
+      "mode": "flow",
+      "strict": true,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": false,
+      "confirmed": true,
+      "two_messages_ok": true,
+      "russian_ok": true,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Борис, я не нашёл заказ с номером 1. Пожалуйста, напишите номер вашего заказа, чтобы я мог найти время и филиал выдачи."
+        },
+        {
+          "by": "customer",
+          "text": "Вот он, №5932."
+        },
+        {
+          "by": "operator",
+          "text": "Борис, для заказа №5932 филиал выдачи — Река, время выдачи — 10:30."
+        }
+      ]
+    },
+    {
+      "key": "conversation.slots.003",
+      "kind": "slots",
+      "index": 3,
+      "mode": "flow",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Борис, мои свободные часы сегодня: 11:15 и 12:45. Пожалуйста, выбери, для какой из этих времени ты хочешь записаться."
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более позднее время."
+        }
+      ]
+    },
+    {
+      "key": "conversation.slots.010",
+      "kind": "slots",
+      "index": 10,
+      "mode": "flow",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Привет Игорь! Мне показали свободные часы на сегодня: 10:30 и 09:00. Какое из них тебе удобнее?"
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более раннее время."
+        }
+      ]
+    },
+    {
+      "key": "conversation.slots.006",
+      "kind": "slots",
+      "index": 6,
+      "mode": "flow",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Клиент Глеб, у меня есть свободные часы на сегодня: 10:45 и 12:15. Пожалуйста, выбери, в какой из них записаться."
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более раннее время."
+        }
+      ]
+    },
+    {
+      "key": "conversation.revise.002",
+      "kind": "revise",
+      "index": 2,
+      "mode": "flow",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.ask_id.000",
+      "kind": "ask_id",
+      "index": 0,
+      "mode": "flow",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.ask_id.005",
+      "kind": "ask_id",
+      "index": 5,
+      "mode": "flow",
+      "strict": true,
+      "observed": true,
+      "state_ok": true,
+      "duplicate_replies": false,
+      "confirmed": true,
+      "two_messages_ok": true,
+      "russian_ok": true,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Ваше номер заказа? Пожалуйста, напишите его, чтобы я мог найти время и филиал выдачи."
+        },
+        {
+          "by": "customer",
+          "text": "Заказ номер 6211."
+        },
+        {
+          "by": "operator",
+          "text": "Ваша информация по заказу 6211: филиал выдачи — Север, время выдачи — 11:15."
+        }
+      ]
+    },
+    {
+      "key": "conversation.slots.004",
+      "kind": "slots",
+      "index": 4,
+      "mode": "flow",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Здравствуйте, Вера. Нашему времени свободно сегодня в 10:15 и 11:45. Пожалуйста, выберите удобное время."
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более раннее время."
+        }
+      ]
+    },
+    {
+      "key": "conversation.ask_id.001",
+      "kind": "ask_id",
+      "index": 1,
+      "mode": "flow",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    },
+    {
+      "key": "conversation.slots.001",
+      "kind": "slots",
+      "index": 1,
+      "mode": "flow",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Анна, свободные часы сегодня: 12:00 и 10:30. Пожалуйста, выбери время для записи."
+        },
+        {
+          "by": "customer",
+          "text": "Тогда забронируйте для меня более позднее время."
+        }
+      ]
+    },
+    {
+      "key": "conversation.revise.006",
+      "kind": "revise",
+      "index": 6,
+      "mode": "flow",
+      "strict": false,
+      "observed": true,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": true,
+      "transcript": [
+        {
+          "by": "operator",
+          "text": "Изменено. Итоговый текст записки: Дом 13, квартира 29, этаж 3. Не звонить. (из последующей реплики)"
+        },
+        {
+          "by": "customer",
+          "text": "Смените только этаж на 8, остальное оставьте слово в слово."
+        }
+      ]
+    },
+    {
+      "key": "conversation.revise.001",
+      "kind": "revise",
+      "index": 1,
+      "mode": "flow",
+      "strict": false,
+      "observed": false,
+      "state_ok": false,
+      "duplicate_replies": false,
+      "confirmed": false,
+      "two_messages_ok": false,
+      "russian_ok": false,
+      "bad_write": false,
+      "transcript": []
+    }
+  ]
+}

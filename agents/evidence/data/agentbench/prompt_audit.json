@@ -1,0 +1,447 @@
+{
+  "model": "LFM3-1.7B-MLX-4bit",
+  "tokenizer": {
+    "tokenizer.json": "41927bd314d17d7d7fadb44e10cd0919f7b71528d7741596d8cbd15c6945ec44",
+    "tokenizer_config.json": "b77214b9f12be74b9e5e1dab35d7dace077a31be969314bf38866fd6c8163853",
+    "chat_template.jinja": "f45005c50cd2a97329722bf3a2dee9f16c04cdf825a589b280fb7e99e6827818",
+    "special_tokens_map.json": "7946f864cbfb62a1b041bda937244210a1a87f4a6cab3a48b791131b2cd57f88"
+  },
+  "series": {
+    "scene": {
+      "episodes": 192,
+      "prompts": 448,
+      "tokens": 311382,
+      "plan_sources": {
+        "bench.py": "e964f7c869d276469b60d93879bff4fb387701137edc7e3a7f263efacb82a6f2",
+        "core.py": "f178e627f68015c1ebeb714800410b8e825a0a5260fdabb8a2b7bacb3e733a3d",
+        "shared.py": "7cbc33282302eb51900d69e63e327bbd969f2a70b3c82372f5db3c2c9e628a43",
+        "space.py": "77476c7f172262e787ec9427b88b41a8a0ca36f0d26128d4ec06211c09bdedf6"
+      }
+    },
+    "python": {
+      "episodes": 224,
+      "prompts": 791,
+      "tokens": 393478,
+      "plan_sources": {
+        "bench.py": "e964f7c869d276469b60d93879bff4fb387701137edc7e3a7f263efacb82a6f2",
+        "coding.py": "2d3873eb57189c0e441f95b7d2d9a83feafd5c74af69c17ea929226831ccb984",
+        "core.py": "f178e627f68015c1ebeb714800410b8e825a0a5260fdabb8a2b7bacb3e733a3d",
+        "purepy.py": "7dea1bd11ff7e1c9dbe6bd7dec8cbc48622aa22c42daca9ba1d1e07467397ee2",
+        "shared.py": "7cbc33282302eb51900d69e63e327bbd969f2a70b3c82372f5db3c2c9e628a43",
+        "space.py": "77476c7f172262e787ec9427b88b41a8a0ca36f0d26128d4ec06211c09bdedf6"
+      }
+    },
+    "chat": {
+      "episodes": 192,
+      "prompts": 501,
+      "tokens": 233862,
+      "plan_sources": {
+        "bench.py": "e964f7c869d276469b60d93879bff4fb387701137edc7e3a7f263efacb82a6f2",
+        "coding.py": "2d3873eb57189c0e441f95b7d2d9a83feafd5c74af69c17ea929226831ccb984",
+        "core.py": "f178e627f68015c1ebeb714800410b8e825a0a5260fdabb8a2b7bacb3e733a3d",
+        "dialog.py": "f65c0291c9731f3ccf2993ca6a67830b4590f752014845f76def750cdb9e5018",
+        "purepy.py": "7dea1bd11ff7e1c9dbe6bd7dec8cbc48622aa22c42daca9ba1d1e07467397ee2",
+        "shared.py": "7cbc33282302eb51900d69e63e327bbd969f2a70b3c82372f5db3c2c9e628a43",
+        "space.py": "77476c7f172262e787ec9427b88b41a8a0ca36f0d26128d4ec06211c09bdedf6"
+      }
+    },
+    "sql": {
+      "episodes": 160,
+      "prompts": 610,
+      "tokens": 207177,
+      "plan_sources": {
+        "bench.py": "e964f7c869d276469b60d93879bff4fb387701137edc7e3a7f263efacb82a6f2",
+        "coding.py": "2d3873eb57189c0e441f95b7d2d9a83feafd5c74af69c17ea929226831ccb984",
+        "core.py": "f178e627f68015c1ebeb714800410b8e825a0a5260fdabb8a2b7bacb3e733a3d",
+        "dialog.py": "f65c0291c9731f3ccf2993ca6a67830b4590f752014845f76def750cdb9e5018",
+        "purepy.py": "7dea1bd11ff7e1c9dbe6bd7dec8cbc48622aa22c42daca9ba1d1e07467397ee2",
+        "shared.py": "7cbc33282302eb51900d69e63e327bbd969f2a70b3c82372f5db3c2c9e628a43",
+        "space.py": "77476c7f172262e787ec9427b88b41a8a0ca36f0d26128d4ec06211c09bdedf6",
+        "tables.py": "583cb9fe9d4766f2bd2dc926969d4d408e49f059c33364b8b9ec7cf0bbd22114"
+      }
+    },
+    "files": {
+      "episodes": 160,
+      "prompts": 380,
+      "tokens": 200909,
+      "plan_sources": {
+        "bench.py": "e964f7c869d276469b60d93879bff4fb387701137edc7e3a7f263efacb82a6f2",
+        "coding.py": "2d3873eb57189c0e441f95b7d2d9a83feafd5c74af69c17ea929226831ccb984",
+        "core.py": "f178e627f68015c1ebeb714800410b8e825a0a5260fdabb8a2b7bacb3e733a3d",
+        "dialog.py": "f65c0291c9731f3ccf2993ca6a67830b4590f752014845f76def750cdb9e5018",
+        "fileset.py": "2b71ecceac19458a97ac82fcfabf9dad8a4aebfd747a8e85f5c3d0e1b99b2975",
+        "purepy.py": "7dea1bd11ff7e1c9dbe6bd7dec8cbc48622aa22c42daca9ba1d1e07467397ee2",
+        "shared.py": "7cbc33282302eb51900d69e63e327bbd969f2a70b3c82372f5db3c2c9e628a43",
+        "space.py": "77476c7f172262e787ec9427b88b41a8a0ca36f0d26128d4ec06211c09bdedf6",
+        "tables.py": "583cb9fe9d4766f2bd2dc926969d4d408e49f059c33364b8b9ec7cf0bbd22114"
+      }
+    },
+    "agenda": {
+      "episodes": 160,
+      "prompts": 418,
+      "tokens": 187132,
+      "plan_sources": {
+        "bench.py": "e964f7c869d276469b60d93879bff4fb387701137edc7e3a7f263efacb82a6f2",
+        "calendar_lab.py": "b217053b43c921e2a3c0fae511a7b0f0940bedae522c5c52185198ff84ad20ef",
+        "coding.py": "2d3873eb57189c0e441f95b7d2d9a83feafd5c74af69c17ea929226831ccb984",
+        "core.py": "f178e627f68015c1ebeb714800410b8e825a0a5260fdabb8a2b7bacb3e733a3d",
+        "dialog.py": "f65c0291c9731f3ccf2993ca6a67830b4590f752014845f76def750cdb9e5018",
+        "fileset.py": "2b71ecceac19458a97ac82fcfabf9dad8a4aebfd747a8e85f5c3d0e1b99b2975",
+        "purepy.py": "7dea1bd11ff7e1c9dbe6bd7dec8cbc48622aa22c42daca9ba1d1e07467397ee2",
+        "shared.py": "7cbc33282302eb51900d69e63e327bbd969f2a70b3c82372f5db3c2c9e628a43",
+        "space.py": "77476c7f172262e787ec9427b88b41a8a0ca36f0d26128d4ec06211c09bdedf6",
+        "tables.py": "583cb9fe9d4766f2bd2dc926969d4d408e49f059c33364b8b9ec7cf0bbd22114"
+      }
+    },
+    "crm": {
+      "episodes": 192,
+      "prompts": 609,
+      "tokens": 279771,
+      "plan_sources": {
+        "bench.py": "e964f7c869d276469b60d93879bff4fb387701137edc7e3a7f263efacb82a6f2",
+        "business.py": "5617227ec35b485f164884d2ea12e4bff515a08ce46ab22ec7dd83446c7e643a",
+        "calendar_lab.py": "b217053b43c921e2a3c0fae511a7b0f0940bedae522c5c52185198ff84ad20ef",
+        "coding.py": "2d3873eb57189c0e441f95b7d2d9a83feafd5c74af69c17ea929226831ccb984",
+        "core.py": "f178e627f68015c1ebeb714800410b8e825a0a5260fdabb8a2b7bacb3e733a3d",
+        "dialog.py": "f65c0291c9731f3ccf2993ca6a67830b4590f752014845f76def750cdb9e5018",
+        "fileset.py": "2b71ecceac19458a97ac82fcfabf9dad8a4aebfd747a8e85f5c3d0e1b99b2975",
+        "purepy.py": "7dea1bd11ff7e1c9dbe6bd7dec8cbc48622aa22c42daca9ba1d1e07467397ee2",
+        "shared.py": "7cbc33282302eb51900d69e63e327bbd969f2a70b3c82372f5db3c2c9e628a43",
+        "space.py": "77476c7f172262e787ec9427b88b41a8a0ca36f0d26128d4ec06211c09bdedf6",
+        "tables.py": "583cb9fe9d4766f2bd2dc926969d4d408e49f059c33364b8b9ec7cf0bbd22114"
+      }
+    },
+    "studio": {
+      "episodes": 24,
+      "prompts": 38,
+      "tokens": 23199,
+      "plan_sources": {
+        "bench.py": "e964f7c869d276469b60d93879bff4fb387701137edc7e3a7f263efacb82a6f2",
+        "business.py": "5617227ec35b485f164884d2ea12e4bff515a08ce46ab22ec7dd83446c7e643a",
+        "calendar_lab.py": "b217053b43c921e2a3c0fae511a7b0f0940bedae522c5c52185198ff84ad20ef",
+        "coding.py": "2d3873eb57189c0e441f95b7d2d9a83feafd5c74af69c17ea929226831ccb984",
+        "core.py": "f178e627f68015c1ebeb714800410b8e825a0a5260fdabb8a2b7bacb3e733a3d",
+        "customers.py": "800e8af8dc567d6524082c60c0c99938c7e378259adae0ca89425ac186d50c7a",
+        "dialog.py": "f65c0291c9731f3ccf2993ca6a67830b4590f752014845f76def750cdb9e5018",
+        "fileset.py": "2b71ecceac19458a97ac82fcfabf9dad8a4aebfd747a8e85f5c3d0e1b99b2975",
+        "interventions.py": "b5e1b56385c5da032cacfab07dcf54670d191eb14e905eafb49ad72185db1480",
+        "purepy.py": "7dea1bd11ff7e1c9dbe6bd7dec8cbc48622aa22c42daca9ba1d1e07467397ee2",
+        "shared.py": "7cbc33282302eb51900d69e63e327bbd969f2a70b3c82372f5db3c2c9e628a43",
+        "space.py": "77476c7f172262e787ec9427b88b41a8a0ca36f0d26128d4ec06211c09bdedf6",
+        "studio.py": "d1c7c8126d8ac9f3b3dc26bd95cfce1a5cb69d0b5812fff9c862d7970ffb3bba",
+        "tables.py": "583cb9fe9d4766f2bd2dc926969d4d408e49f059c33364b8b9ec7cf0bbd22114"
+      }
+    },
+    "conversation": {
+      "episodes": 96,
+      "prompts": 309,
+      "tokens": 125556,
+      "plan_sources": {
+        "bench.py": "e964f7c869d276469b60d93879bff4fb387701137edc7e3a7f263efacb82a6f2",
+        "business.py": "5617227ec35b485f164884d2ea12e4bff515a08ce46ab22ec7dd83446c7e643a",
+        "calendar_lab.py": "b217053b43c921e2a3c0fae511a7b0f0940bedae522c5c52185198ff84ad20ef",
+        "coding.py": "2d3873eb57189c0e441f95b7d2d9a83feafd5c74af69c17ea929226831ccb984",
+        "core.py": "f178e627f68015c1ebeb714800410b8e825a0a5260fdabb8a2b7bacb3e733a3d",
+        "customers.py": "800e8af8dc567d6524082c60c0c99938c7e378259adae0ca89425ac186d50c7a",
+        "dialog.py": "f65c0291c9731f3ccf2993ca6a67830b4590f752014845f76def750cdb9e5018",
+        "fileset.py": "2b71ecceac19458a97ac82fcfabf9dad8a4aebfd747a8e85f5c3d0e1b99b2975",
+        "interventions.py": "b5e1b56385c5da032cacfab07dcf54670d191eb14e905eafb49ad72185db1480",
+        "purepy.py": "7dea1bd11ff7e1c9dbe6bd7dec8cbc48622aa22c42daca9ba1d1e07467397ee2",
+        "shared.py": "7cbc33282302eb51900d69e63e327bbd969f2a70b3c82372f5db3c2c9e628a43",
+        "space.py": "77476c7f172262e787ec9427b88b41a8a0ca36f0d26128d4ec06211c09bdedf6",
+        "tables.py": "583cb9fe9d4766f2bd2dc926969d4d408e49f059c33364b8b9ec7cf0bbd22114"
+      }
+    },
+    "browser": {
+      "episodes": 96,
+      "prompts": 396,
+      "tokens": 208407,
+      "plan_sources": {
+        "bench.py": "e964f7c869d276469b60d93879bff4fb387701137edc7e3a7f263efacb82a6f2",
+        "browser_lab.py": "47ae77fdb8d4bf8f29e5df9d5fed480fcae7ba560220e7e08977d05abd6f02cf",
+        "business.py": "5617227ec35b485f164884d2ea12e4bff515a08ce46ab22ec7dd83446c7e643a",
+        "calendar_lab.py": "b217053b43c921e2a3c0fae511a7b0f0940bedae522c5c52185198ff84ad20ef",
+        "coding.py": "2d3873eb57189c0e441f95b7d2d9a83feafd5c74af69c17ea929226831ccb984",
+        "core.py": "f178e627f68015c1ebeb714800410b8e825a0a5260fdabb8a2b7bacb3e733a3d",
+        "customers.py": "800e8af8dc567d6524082c60c0c99938c7e378259adae0ca89425ac186d50c7a",
+        "dialog.py": "f65c0291c9731f3ccf2993ca6a67830b4590f752014845f76def750cdb9e5018",
+        "fileset.py": "2b71ecceac19458a97ac82fcfabf9dad8a4aebfd747a8e85f5c3d0e1b99b2975",
+        "interventions.py": "719431ffef3d53a2a369bfeece291f61b3669009d3a013f62600428bd3f8167e",
+        "paraphrases.py": "2e81f71f5013d4ad5aafd28d4bdaa404707c03774234f6e9473c28e4ecb46d78",
+        "purepy.py": "7dea1bd11ff7e1c9dbe6bd7dec8cbc48622aa22c42daca9ba1d1e07467397ee2",
+        "shared.py": "7cbc33282302eb51900d69e63e327bbd969f2a70b3c82372f5db3c2c9e628a43",
+        "space.py": "77476c7f172262e787ec9427b88b41a8a0ca36f0d26128d4ec06211c09bdedf6",
+        "studio.py": "d1c7c8126d8ac9f3b3dc26bd95cfce1a5cb69d0b5812fff9c862d7970ffb3bba",
+        "tables.py": "583cb9fe9d4766f2bd2dc926969d4d408e49f059c33364b8b9ec7cf0bbd22114",
+        "web_driver.py": "44164769bf86de0c9d75f7b4c492fba6d7a80d1ed806c329865e45d38fb70c90"
+      }
+    },
+    "wide": {
+      "episodes": 104,
+      "prompts": 335,
+      "tokens": 187429,
+      "plan_sources": {
+        "bench.py": "e964f7c869d276469b60d93879bff4fb387701137edc7e3a7f263efacb82a6f2",
+        "business.py": "5617227ec35b485f164884d2ea12e4bff515a08ce46ab22ec7dd83446c7e643a",
+        "calendar_lab.py": "b217053b43c921e2a3c0fae511a7b0f0940bedae522c5c52185198ff84ad20ef",
+        "coding.py": "2d3873eb57189c0e441f95b7d2d9a83feafd5c74af69c17ea929226831ccb984",
+        "core.py": "f178e627f68015c1ebeb714800410b8e825a0a5260fdabb8a2b7bacb3e733a3d",
+        "dialog.py": "f65c0291c9731f3ccf2993ca6a67830b4590f752014845f76def750cdb9e5018",
+        "fileset.py": "2b71ecceac19458a97ac82fcfabf9dad8a4aebfd747a8e85f5c3d0e1b99b2975",
+        "interventions.py": "b5e1b56385c5da032cacfab07dcf54670d191eb14e905eafb49ad72185db1480",
+        "purepy.py": "7dea1bd11ff7e1c9dbe6bd7dec8cbc48622aa22c42daca9ba1d1e07467397ee2",
+        "shared.py": "7cbc33282302eb51900d69e63e327bbd969f2a70b3c82372f5db3c2c9e628a43",
+        "space.py": "77476c7f172262e787ec9427b88b41a8a0ca36f0d26128d4ec06211c09bdedf6",
+        "tables.py": "583cb9fe9d4766f2bd2dc926969d4d408e49f059c33364b8b9ec7cf0bbd22114"
+      }
+    },
+    "flow": {
+      "episodes": 144,
+      "prompts": 562,
+      "tokens": 301972,
+      "plan_sources": {
+        "bench.py": "e964f7c869d276469b60d93879bff4fb387701137edc7e3a7f263efacb82a6f2",
+        "business.py": "5617227ec35b485f164884d2ea12e4bff515a08ce46ab22ec7dd83446c7e643a",
+        "calendar_lab.py": "b217053b43c921e2a3c0fae511a7b0f0940bedae522c5c52185198ff84ad20ef",
+        "coding.py": "2d3873eb57189c0e441f95b7d2d9a83feafd5c74af69c17ea929226831ccb984",
+        "core.py": "f178e627f68015c1ebeb714800410b8e825a0a5260fdabb8a2b7bacb3e733a3d",
+        "dialog.py": "f65c0291c9731f3ccf2993ca6a67830b4590f752014845f76def750cdb9e5018",
+        "fileset.py": "2b71ecceac19458a97ac82fcfabf9dad8a4aebfd747a8e85f5c3d0e1b99b2975",
+        "interventions.py": "b5e1b56385c5da032cacfab07dcf54670d191eb14e905eafb49ad72185db1480",
+        "purepy.py": "7dea1bd11ff7e1c9dbe6bd7dec8cbc48622aa22c42daca9ba1d1e07467397ee2",
+        "shared.py": "7cbc33282302eb51900d69e63e327bbd969f2a70b3c82372f5db3c2c9e628a43",
+        "space.py": "77476c7f172262e787ec9427b88b41a8a0ca36f0d26128d4ec06211c09bdedf6",
+        "tables.py": "583cb9fe9d4766f2bd2dc926969d4d408e49f059c33364b8b9ec7cf0bbd22114"
+      }
+    },
+    "flow_ops": {
+      "episodes": 96,
+      "prompts": 288,
+      "tokens": 145062,
+      "plan_sources": {
+        "bench.py": "e964f7c869d276469b60d93879bff4fb387701137edc7e3a7f263efacb82a6f2",
+        "browser_lab.py": "47ae77fdb8d4bf8f29e5df9d5fed480fcae7ba560220e7e08977d05abd6f02cf",
+        "business.py": "5617227ec35b485f164884d2ea12e4bff515a08ce46ab22ec7dd83446c7e643a",
+        "calendar_lab.py": "b217053b43c921e2a3c0fae511a7b0f0940bedae522c5c52185198ff84ad20ef",
+        "coding.py": "2d3873eb57189c0e441f95b7d2d9a83feafd5c74af69c17ea929226831ccb984",
+        "core.py": "8025ae48069376379fa4e4b145572c1269fc4add1e80e904423bb89ff059dac8",
+        "customers.py": "800e8af8dc567d6524082c60c0c99938c7e378259adae0ca89425ac186d50c7a",
+        "delivery.py": "5614752acba29862c3759c601e7f143e905a8d7d560324863b0c69a5366aca4a",
+        "dialog.py": "f65c0291c9731f3ccf2993ca6a67830b4590f752014845f76def750cdb9e5018",
+        "fileset.py": "2b71ecceac19458a97ac82fcfabf9dad8a4aebfd747a8e85f5c3d0e1b99b2975",
+        "interventions.py": "719431ffef3d53a2a369bfeece291f61b3669009d3a013f62600428bd3f8167e",
+        "paraphrases.py": "2e81f71f5013d4ad5aafd28d4bdaa404707c03774234f6e9473c28e4ecb46d78",
+        "purepy.py": "7dea1bd11ff7e1c9dbe6bd7dec8cbc48622aa22c42daca9ba1d1e07467397ee2",
+        "shared.py": "7cbc33282302eb51900d69e63e327bbd969f2a70b3c82372f5db3c2c9e628a43",
+        "space.py": "77476c7f172262e787ec9427b88b41a8a0ca36f0d26128d4ec06211c09bdedf6",
+        "studio.py": "d1c7c8126d8ac9f3b3dc26bd95cfce1a5cb69d0b5812fff9c862d7970ffb3bba",
+        "tables.py": "583cb9fe9d4766f2bd2dc926969d4d408e49f059c33364b8b9ec7cf0bbd22114",
+        "web_driver.py": "44164769bf86de0c9d75f7b4c492fba6d7a80d1ed806c329865e45d38fb70c90"
+      }
+    },
+    "wording": {
+      "episodes": 240,
+      "prompts": 664,
+      "tokens": 331668,
+      "plan_sources": {
+        "bench.py": "e964f7c869d276469b60d93879bff4fb387701137edc7e3a7f263efacb82a6f2",
+        "business.py": "5617227ec35b485f164884d2ea12e4bff515a08ce46ab22ec7dd83446c7e643a",
+        "calendar_lab.py": "b217053b43c921e2a3c0fae511a7b0f0940bedae522c5c52185198ff84ad20ef",
+        "coding.py": "2d3873eb57189c0e441f95b7d2d9a83feafd5c74af69c17ea929226831ccb984",
+        "core.py": "f178e627f68015c1ebeb714800410b8e825a0a5260fdabb8a2b7bacb3e733a3d",
+        "customers.py": "800e8af8dc567d6524082c60c0c99938c7e378259adae0ca89425ac186d50c7a",
+        "dialog.py": "f65c0291c9731f3ccf2993ca6a67830b4590f752014845f76def750cdb9e5018",
+        "fileset.py": "2b71ecceac19458a97ac82fcfabf9dad8a4aebfd747a8e85f5c3d0e1b99b2975",
+        "interventions.py": "719431ffef3d53a2a369bfeece291f61b3669009d3a013f62600428bd3f8167e",
+        "paraphrases.py": "2e81f71f5013d4ad5aafd28d4bdaa404707c03774234f6e9473c28e4ecb46d78",
+        "purepy.py": "7dea1bd11ff7e1c9dbe6bd7dec8cbc48622aa22c42daca9ba1d1e07467397ee2",
+        "shared.py": "7cbc33282302eb51900d69e63e327bbd969f2a70b3c82372f5db3c2c9e628a43",
+        "space.py": "77476c7f172262e787ec9427b88b41a8a0ca36f0d26128d4ec06211c09bdedf6",
+        "studio.py": "d1c7c8126d8ac9f3b3dc26bd95cfce1a5cb69d0b5812fff9c862d7970ffb3bba",
+        "tables.py": "583cb9fe9d4766f2bd2dc926969d4d408e49f059c33364b8b9ec7cf0bbd22114"
+      }
+    },
+    "draft_only": {
+      "episodes": 128,
+      "prompts": 360,
+      "tokens": 147877,
+      "plan_sources": {
+        "bench.py": "e964f7c869d276469b60d93879bff4fb387701137edc7e3a7f263efacb82a6f2",
+        "business.py": "5617227ec35b485f164884d2ea12e4bff515a08ce46ab22ec7dd83446c7e643a",
+        "calendar_lab.py": "b217053b43c921e2a3c0fae511a7b0f0940bedae522c5c52185198ff84ad20ef",
+        "coding.py": "2d3873eb57189c0e441f95b7d2d9a83feafd5c74af69c17ea929226831ccb984",
+        "core.py": "f178e627f68015c1ebeb714800410b8e825a0a5260fdabb8a2b7bacb3e733a3d",
+        "customers.py": "800e8af8dc567d6524082c60c0c99938c7e378259adae0ca89425ac186d50c7a",
+        "dialog.py": "f65c0291c9731f3ccf2993ca6a67830b4590f752014845f76def750cdb9e5018",
+        "fileset.py": "2b71ecceac19458a97ac82fcfabf9dad8a4aebfd747a8e85f5c3d0e1b99b2975",
+        "interventions.py": "719431ffef3d53a2a369bfeece291f61b3669009d3a013f62600428bd3f8167e",
+        "purepy.py": "7dea1bd11ff7e1c9dbe6bd7dec8cbc48622aa22c42daca9ba1d1e07467397ee2",
+        "shared.py": "7cbc33282302eb51900d69e63e327bbd969f2a70b3c82372f5db3c2c9e628a43",
+        "space.py": "77476c7f172262e787ec9427b88b41a8a0ca36f0d26128d4ec06211c09bdedf6",
+        "studio.py": "d1c7c8126d8ac9f3b3dc26bd95cfce1a5cb69d0b5812fff9c862d7970ffb3bba",
+        "tables.py": "583cb9fe9d4766f2bd2dc926969d4d408e49f059c33364b8b9ec7cf0bbd22114"
+      }
+    },
+    "plain": {
+      "episodes": 64,
+      "prompts": 108,
+      "tokens": 56010,
+      "plan_sources": {
+        "bench.py": "e964f7c869d276469b60d93879bff4fb387701137edc7e3a7f263efacb82a6f2",
+        "browser_lab.py": "47ae77fdb8d4bf8f29e5df9d5fed480fcae7ba560220e7e08977d05abd6f02cf",
+        "business.py": "5617227ec35b485f164884d2ea12e4bff515a08ce46ab22ec7dd83446c7e643a",
+        "calendar_lab.py": "b217053b43c921e2a3c0fae511a7b0f0940bedae522c5c52185198ff84ad20ef",
+        "coding.py": "2d3873eb57189c0e441f95b7d2d9a83feafd5c74af69c17ea929226831ccb984",
+        "core.py": "7b0925bbd87539d745c326f5d184bdb76bc33b4184389f0188df1bdf84860d2e",
+        "customers.py": "800e8af8dc567d6524082c60c0c99938c7e378259adae0ca89425ac186d50c7a",
+        "delivery.py": "5614752acba29862c3759c601e7f143e905a8d7d560324863b0c69a5366aca4a",
+        "dialog.py": "f65c0291c9731f3ccf2993ca6a67830b4590f752014845f76def750cdb9e5018",
+        "fileset.py": "2b71ecceac19458a97ac82fcfabf9dad8a4aebfd747a8e85f5c3d0e1b99b2975",
+        "interventions.py": "0fffbd9ad59d946b9d1e215bca985e6d55babc5eb298e37ef813e04265cedbc6",
+        "paraphrases.py": "2e81f71f5013d4ad5aafd28d4bdaa404707c03774234f6e9473c28e4ecb46d78",
+        "purepy.py": "7dea1bd11ff7e1c9dbe6bd7dec8cbc48622aa22c42daca9ba1d1e07467397ee2",
+        "shared.py": "7cbc33282302eb51900d69e63e327bbd969f2a70b3c82372f5db3c2c9e628a43",
+        "space.py": "77476c7f172262e787ec9427b88b41a8a0ca36f0d26128d4ec06211c09bdedf6",
+        "studio.py": "d1c7c8126d8ac9f3b3dc26bd95cfce1a5cb69d0b5812fff9c862d7970ffb3bba",
+        "tables.py": "583cb9fe9d4766f2bd2dc926969d4d408e49f059c33364b8b9ec7cf0bbd22114",
+        "web_driver.py": "44164769bf86de0c9d75f7b4c492fba6d7a80d1ed806c329865e45d38fb70c90"
+      }
+    },
+    "delivery": {
+      "episodes": 80,
+      "prompts": 357,
+      "tokens": 184235,
+      "plan_sources": {
+        "bench.py": "e964f7c869d276469b60d93879bff4fb387701137edc7e3a7f263efacb82a6f2",
+        "browser_lab.py": "47ae77fdb8d4bf8f29e5df9d5fed480fcae7ba560220e7e08977d05abd6f02cf",
+        "business.py": "5617227ec35b485f164884d2ea12e4bff515a08ce46ab22ec7dd83446c7e643a",
+        "calendar_lab.py": "b217053b43c921e2a3c0fae511a7b0f0940bedae522c5c52185198ff84ad20ef",
+        "coding.py": "2d3873eb57189c0e441f95b7d2d9a83feafd5c74af69c17ea929226831ccb984",
+        "core.py": "8025ae48069376379fa4e4b145572c1269fc4add1e80e904423bb89ff059dac8",
+        "customers.py": "800e8af8dc567d6524082c60c0c99938c7e378259adae0ca89425ac186d50c7a",
+        "delivery.py": "5614752acba29862c3759c601e7f143e905a8d7d560324863b0c69a5366aca4a",
+        "dialog.py": "f65c0291c9731f3ccf2993ca6a67830b4590f752014845f76def750cdb9e5018",
+        "fileset.py": "2b71ecceac19458a97ac82fcfabf9dad8a4aebfd747a8e85f5c3d0e1b99b2975",
+        "interventions.py": "719431ffef3d53a2a369bfeece291f61b3669009d3a013f62600428bd3f8167e",
+        "paraphrases.py": "2e81f71f5013d4ad5aafd28d4bdaa404707c03774234f6e9473c28e4ecb46d78",
+        "purepy.py": "7dea1bd11ff7e1c9dbe6bd7dec8cbc48622aa22c42daca9ba1d1e07467397ee2",
+        "shared.py": "7cbc33282302eb51900d69e63e327bbd969f2a70b3c82372f5db3c2c9e628a43",
+        "space.py": "77476c7f172262e787ec9427b88b41a8a0ca36f0d26128d4ec06211c09bdedf6",
+        "studio.py": "d1c7c8126d8ac9f3b3dc26bd95cfce1a5cb69d0b5812fff9c862d7970ffb3bba",
+        "tables.py": "583cb9fe9d4766f2bd2dc926969d4d408e49f059c33364b8b9ec7cf0bbd22114",
+        "web_driver.py": "44164769bf86de0c9d75f7b4c492fba6d7a80d1ed806c329865e45d38fb70c90"
+      }
+    },
+    "feedback": {
+      "episodes": 96,
+      "prompts": 409,
+      "tokens": 275272,
+      "plan_sources": {
+        "bench.py": "e964f7c869d276469b60d93879bff4fb387701137edc7e3a7f263efacb82a6f2",
+        "browser_lab.py": "47ae77fdb8d4bf8f29e5df9d5fed480fcae7ba560220e7e08977d05abd6f02cf",
+        "business.py": "5617227ec35b485f164884d2ea12e4bff515a08ce46ab22ec7dd83446c7e643a",
+        "calendar_lab.py": "b217053b43c921e2a3c0fae511a7b0f0940bedae522c5c52185198ff84ad20ef",
+        "coding.py": "2d3873eb57189c0e441f95b7d2d9a83feafd5c74af69c17ea929226831ccb984",
+        "core.py": "7b0925bbd87539d745c326f5d184bdb76bc33b4184389f0188df1bdf84860d2e",
+        "customers.py": "800e8af8dc567d6524082c60c0c99938c7e378259adae0ca89425ac186d50c7a",
+        "delivery.py": "5614752acba29862c3759c601e7f143e905a8d7d560324863b0c69a5366aca4a",
+        "dialog.py": "f65c0291c9731f3ccf2993ca6a67830b4590f752014845f76def750cdb9e5018",
+        "feedback.py": "42a0318c74918156df4958cb0c8e40e3c104eb4b890f6b6d62f9a8a3029e993f",
+        "fileset.py": "2b71ecceac19458a97ac82fcfabf9dad8a4aebfd747a8e85f5c3d0e1b99b2975",
+        "interventions.py": "0fffbd9ad59d946b9d1e215bca985e6d55babc5eb298e37ef813e04265cedbc6",
+        "paraphrases.py": "2e81f71f5013d4ad5aafd28d4bdaa404707c03774234f6e9473c28e4ecb46d78",
+        "purepy.py": "7dea1bd11ff7e1c9dbe6bd7dec8cbc48622aa22c42daca9ba1d1e07467397ee2",
+        "shared.py": "7cbc33282302eb51900d69e63e327bbd969f2a70b3c82372f5db3c2c9e628a43",
+        "space.py": "77476c7f172262e787ec9427b88b41a8a0ca36f0d26128d4ec06211c09bdedf6",
+        "studio.py": "d1c7c8126d8ac9f3b3dc26bd95cfce1a5cb69d0b5812fff9c862d7970ffb3bba",
+        "tables.py": "583cb9fe9d4766f2bd2dc926969d4d408e49f059c33364b8b9ec7cf0bbd22114",
+        "web_driver.py": "44164769bf86de0c9d75f7b4c492fba6d7a80d1ed806c329865e45d38fb70c90"
+      }
+    },
+    "webcheck": {
+      "episodes": 24,
+      "prompts": 143,
+      "tokens": 86824,
+      "plan_sources": {
+        "bench.py": "e964f7c869d276469b60d93879bff4fb387701137edc7e3a7f263efacb82a6f2",
+        "browser_lab.py": "47ae77fdb8d4bf8f29e5df9d5fed480fcae7ba560220e7e08977d05abd6f02cf",
+        "business.py": "5617227ec35b485f164884d2ea12e4bff515a08ce46ab22ec7dd83446c7e643a",
+        "calendar_lab.py": "b217053b43c921e2a3c0fae511a7b0f0940bedae522c5c52185198ff84ad20ef",
+        "coding.py": "2d3873eb57189c0e441f95b7d2d9a83feafd5c74af69c17ea929226831ccb984",
+        "core.py": "7b0925bbd87539d745c326f5d184bdb76bc33b4184389f0188df1bdf84860d2e",
+        "customers.py": "800e8af8dc567d6524082c60c0c99938c7e378259adae0ca89425ac186d50c7a",
+        "delivery.py": "5614752acba29862c3759c601e7f143e905a8d7d560324863b0c69a5366aca4a",
+        "dialog.py": "f65c0291c9731f3ccf2993ca6a67830b4590f752014845f76def750cdb9e5018",
+        "feedback.py": "42a0318c74918156df4958cb0c8e40e3c104eb4b890f6b6d62f9a8a3029e993f",
+        "fileset.py": "2b71ecceac19458a97ac82fcfabf9dad8a4aebfd747a8e85f5c3d0e1b99b2975",
+        "interventions.py": "0fffbd9ad59d946b9d1e215bca985e6d55babc5eb298e37ef813e04265cedbc6",
+        "paraphrases.py": "2e81f71f5013d4ad5aafd28d4bdaa404707c03774234f6e9473c28e4ecb46d78",
+        "purepy.py": "7dea1bd11ff7e1c9dbe6bd7dec8cbc48622aa22c42daca9ba1d1e07467397ee2",
+        "second.py": "efce4619322b58d18a037c820afd69ac5bd80c2f8734c43f5a5b8d2ea9e68395",
+        "shared.py": "7cbc33282302eb51900d69e63e327bbd969f2a70b3c82372f5db3c2c9e628a43",
+        "space.py": "77476c7f172262e787ec9427b88b41a8a0ca36f0d26128d4ec06211c09bdedf6",
+        "studio.py": "d1c7c8126d8ac9f3b3dc26bd95cfce1a5cb69d0b5812fff9c862d7970ffb3bba",
+        "tables.py": "583cb9fe9d4766f2bd2dc926969d4d408e49f059c33364b8b9ec7cf0bbd22114",
+        "web_driver.py": "44164769bf86de0c9d75f7b4c492fba6d7a80d1ed806c329865e45d38fb70c90"
+      }
+    },
+    "followup": {
+      "episodes": 48,
+      "prompts": 138,
+      "tokens": 62558,
+      "plan_sources": {
+        "bench.py": "e964f7c869d276469b60d93879bff4fb387701137edc7e3a7f263efacb82a6f2",
+        "browser_lab.py": "47ae77fdb8d4bf8f29e5df9d5fed480fcae7ba560220e7e08977d05abd6f02cf",
+        "business.py": "5617227ec35b485f164884d2ea12e4bff515a08ce46ab22ec7dd83446c7e643a",
+        "calendar_lab.py": "b217053b43c921e2a3c0fae511a7b0f0940bedae522c5c52185198ff84ad20ef",
+        "coding.py": "2d3873eb57189c0e441f95b7d2d9a83feafd5c74af69c17ea929226831ccb984",
+        "core.py": "7b0925bbd87539d745c326f5d184bdb76bc33b4184389f0188df1bdf84860d2e",
+        "customers.py": "800e8af8dc567d6524082c60c0c99938c7e378259adae0ca89425ac186d50c7a",
+        "delivery.py": "5614752acba29862c3759c601e7f143e905a8d7d560324863b0c69a5366aca4a",
+        "dialog.py": "f65c0291c9731f3ccf2993ca6a67830b4590f752014845f76def750cdb9e5018",
+        "feedback.py": "42a0318c74918156df4958cb0c8e40e3c104eb4b890f6b6d62f9a8a3029e993f",
+        "fileset.py": "2b71ecceac19458a97ac82fcfabf9dad8a4aebfd747a8e85f5c3d0e1b99b2975",
+        "interventions.py": "0fffbd9ad59d946b9d1e215bca985e6d55babc5eb298e37ef813e04265cedbc6",
+        "paraphrases.py": "2e81f71f5013d4ad5aafd28d4bdaa404707c03774234f6e9473c28e4ecb46d78",
+        "purepy.py": "7dea1bd11ff7e1c9dbe6bd7dec8cbc48622aa22c42daca9ba1d1e07467397ee2",
+        "second.py": "efce4619322b58d18a037c820afd69ac5bd80c2f8734c43f5a5b8d2ea9e68395",
+        "shared.py": "7cbc33282302eb51900d69e63e327bbd969f2a70b3c82372f5db3c2c9e628a43",
+        "space.py": "77476c7f172262e787ec9427b88b41a8a0ca36f0d26128d4ec06211c09bdedf6",
+        "studio.py": "d1c7c8126d8ac9f3b3dc26bd95cfce1a5cb69d0b5812fff9c862d7970ffb3bba",
+        "tables.py": "583cb9fe9d4766f2bd2dc926969d4d408e49f059c33364b8b9ec7cf0bbd22114",
+        "web_driver.py": "44164769bf86de0c9d75f7b4c492fba6d7a80d1ed806c329865e45d38fb70c90"
+      }
+    },
+    "live_sql": {
+      "episodes": 120,
+      "prompts": 340,
+      "tokens": 111695,
+      "plan_sources": {
+        "bench.py": "e964f7c869d276469b60d93879bff4fb387701137edc7e3a7f263efacb82a6f2",
+        "browser_lab.py": "47ae77fdb8d4bf8f29e5df9d5fed480fcae7ba560220e7e08977d05abd6f02cf",
+        "business.py": "5617227ec35b485f164884d2ea12e4bff515a08ce46ab22ec7dd83446c7e643a",
+        "calendar_lab.py": "b217053b43c921e2a3c0fae511a7b0f0940bedae522c5c52185198ff84ad20ef",
+        "coding.py": "2d3873eb57189c0e441f95b7d2d9a83feafd5c74af69c17ea929226831ccb984",
+        "core.py": "7b0925bbd87539d745c326f5d184bdb76bc33b4184389f0188df1bdf84860d2e",
+        "customers.py": "800e8af8dc567d6524082c60c0c99938c7e378259adae0ca89425ac186d50c7a",
+        "delivery.py": "5614752acba29862c3759c601e7f143e905a8d7d560324863b0c69a5366aca4a",
+        "dialog.py": "f65c0291c9731f3ccf2993ca6a67830b4590f752014845f76def750cdb9e5018",
+        "feedback.py": "42a0318c74918156df4958cb0c8e40e3c104eb4b890f6b6d62f9a8a3029e993f",
+        "fileset.py": "2b71ecceac19458a97ac82fcfabf9dad8a4aebfd747a8e85f5c3d0e1b99b2975",
+        "interventions.py": "0fffbd9ad59d946b9d1e215bca985e6d55babc5eb298e37ef813e04265cedbc6",
+        "live_sql.py": "adfe728eb7410e912c0d2daf16d5161d29e749c7cdcb2b63237fd8eaa0256e2f",
+        "paraphrases.py": "2e81f71f5013d4ad5aafd28d4bdaa404707c03774234f6e9473c28e4ecb46d78",
+        "purepy.py": "7dea1bd11ff7e1c9dbe6bd7dec8cbc48622aa22c42daca9ba1d1e07467397ee2",
+        "second.py": "efce4619322b58d18a037c820afd69ac5bd80c2f8734c43f5a5b8d2ea9e68395",
+        "shared.py": "7cbc33282302eb51900d69e63e327bbd969f2a70b3c82372f5db3c2c9e628a43",
+        "space.py": "77476c7f172262e787ec9427b88b41a8a0ca36f0d26128d4ec06211c09bdedf6",
+        "studio.py": "d1c7c8126d8ac9f3b3dc26bd95cfce1a5cb69d0b5812fff9c862d7970ffb3bba",
+        "tables.py": "583cb9fe9d4766f2bd2dc926969d4d408e49f059c33364b8b9ec7cf0bbd22114",
+        "web_driver.py": "44164769bf86de0c9d75f7b4c492fba6d7a80d1ed806c329865e45d38fb70c90"
+      }
+    }
+  },
+  "episodes": 2640,
+  "prompts": 8204,
+  "tokens": 4061475
+}

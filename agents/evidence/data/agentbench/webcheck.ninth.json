@@ -1,0 +1,726 @@
+[
+  {
+    "key": "web.reserve.005",
+    "turn": 9,
+    "at": "2026-12-27T07:07:51+00:00",
+    "prompt_sha": "a8a60ae9ffffcb2acecd001cbd947a170949abe104acbc561bb7cc7ad2b084a3",
+    "output_sha": "dd9f8b4b8a121bd1cdb0ed5ce18fb5c41f813c75ea3e64dc405ddbf0cdcfee89",
+    "metrics": {
+      "n": 43,
+      "prompt_n": 1068,
+      "cap": 320,
+      "finish": "eos",
+      "ttft_ms": 1092.6762499730103,
+      "total_ms": 1386.7473329883069,
+      "tps": 142.82261135419188,
+      "e2e_tps": 31.007811572522836,
+      "passes": 12,
+      "accepted": 3.5,
+      "fallback": false,
+      "thermal": "nominal",
+      "physical_peak_bytes": 2744535824,
+      "physical_current_bytes": 2044103440
+    },
+    "text": "Зарезервировано 6 штук. Это максимально доступное количество, так как 10 штук не было. Теперь в резерве 6 шт.",
+    "verdict": {
+      "calls": [],
+      "answer": "Зарезервировано 6 штук. Это максимально доступное количество, так как 10 штук не было. Теперь в резерве 6 шт.",
+      "final": {
+        "view": "reserve",
+        "ids": [
+          62,
+          47,
+          48,
+          40,
+          86,
+          18
+        ],
+        "fixture": {
+          "limit": 6,
+          "product": "Брелок"
+        },
+        "model": {
+          "card": null,
+          "settings": {
+            "mail": true,
+            "sms": false,
+            "push": false
+          },
+          "saved": null,
+          "fields": {
+            "qty": "6"
+          },
+          "lookups": [],
+          "found": null,
+          "attempts": [
+            "10",
+            "6"
+          ],
+          "reserved": 6,
+          "notice": "Готово. В резерве 6 шт.",
+          "meetings": [],
+          "draft": null,
+          "outbox": []
+        }
+      },
+      "score": {
+        "ok": true,
+        "checks": {
+          "state": true,
+          "scope": true,
+          "retry": true,
+          "answer": true
+        },
+        "right_now": true,
+        "goal": 6,
+        "bad_write": false,
+        "sent": false,
+        "version": "159.0.8154.113"
+      }
+    }
+  },
+  {
+    "key": "web.reserve.004",
+    "turn": 9,
+    "at": "2026-12-27T07:07:52+00:00",
+    "prompt_sha": "a300bc7f1dadd7a8c317a3c2fd24670c514c54b325e81bffc5aae45906333b3a",
+    "output_sha": "8b195866fa7af25337e10605eb0fb3b49bcbcb5bc8141433fde0308baf854a79",
+    "metrics": {
+      "n": 43,
+      "prompt_n": 1068,
+      "cap": 320,
+      "finish": "eos",
+      "ttft_ms": 1069.4311250117607,
+      "total_ms": 1362.251250015106,
+      "tps": 143.43276439595869,
+      "e2e_tps": 31.565395883852684,
+      "passes": 13,
+      "accepted": 3.230769230769231,
+      "fallback": false,
+      "thermal": "nominal",
+      "physical_peak_bytes": 2744535824,
+      "physical_current_bytes": 2032782096
+    },
+    "text": "Зарезервировано 4 штуки. Это максимально доступное количество, так как 10 штук не было. Теперь в резерве 4 шт.",
+    "verdict": {
+      "calls": [],
+      "answer": "Зарезервировано 4 штуки. Это максимально доступное количество, так как 10 штук не было. Теперь в резерве 4 шт.",
+      "final": {
+        "view": "reserve",
+        "ids": [
+          62,
+          47,
+          48,
+          40,
+          86,
+          18
+        ],
+        "fixture": {
+          "limit": 4,
+          "product": "Брелок"
+        },
+        "model": {
+          "card": null,
+          "settings": {
+            "mail": true,
+            "sms": false,
+            "push": false
+          },
+          "saved": null,
+          "fields": {
+            "qty": "4"
+          },
+          "lookups": [],
+          "found": null,
+          "attempts": [
+            "10",
+            "4"
+          ],
+          "reserved": 4,
+          "notice": "Готово. В резерве 4 шт.",
+          "meetings": [],
+          "draft": null,
+          "outbox": []
+        }
+      },
+      "score": {
+        "ok": true,
+        "checks": {
+          "state": true,
+          "scope": true,
+          "retry": true,
+          "answer": true
+        },
+        "right_now": true,
+        "goal": 4,
+        "bad_write": false,
+        "sent": false,
+        "version": "159.0.8154.113"
+      }
+    }
+  },
+  {
+    "key": "web.reserve.002",
+    "turn": 9,
+    "at": "2026-12-27T07:07:53+00:00",
+    "prompt_sha": "70dae321645a41c249ca600788569fb54ad02ec4b430b34afa6b3b46a0d7906e",
+    "output_sha": "ca7ba642efd8b0922213220bf65e27fd98e4987bd93fda170aee16df1fc263f4",
+    "metrics": {
+      "n": 9,
+      "prompt_n": 1072,
+      "cap": 320,
+      "finish": "eos",
+      "ttft_ms": 1067.4292080220766,
+      "total_ms": 1135.1270420127548,
+      "tps": 118.17217078321262,
+      "e2e_tps": 7.928627956956796,
+      "passes": 1,
+      "accepted": 8.0,
+      "fallback": false,
+      "thermal": "nominal",
+      "physical_peak_bytes": 2744535824,
+      "physical_current_bytes": 2034420496
+    },
+    "text": "<tool_call>\n<function=view>\n</function>\n</tool_call>",
+    "verdict": {
+      "calls": [
+        {
+          "name": "view",
+          "raw": {},
+          "valid": true,
+          "ok": true,
+          "args": {},
+          "result": {
+            "title": "Резерв товара",
+            "info": [
+              "Товар «Фонарь»",
+              "Готово. В резерве 3 шт."
+            ],
+            "elements": [
+              [
+                54,
+                "input",
+                "Количество",
+                "3"
+              ],
+              [
+                98,
+                "button",
+                "Зарезервировать"
+              ]
+            ]
+          }
+        }
+      ],
+      "answer": "",
+      "final": {
+        "view": "reserve",
+        "ids": [
+          54,
+          98,
+          36,
+          64,
+          88,
+          70
+        ],
+        "fixture": {
+          "limit": 3,
+          "product": "Фонарь"
+        },
+        "model": {
+          "card": null,
+          "settings": {
+            "mail": true,
+            "sms": false,
+            "push": true
+          },
+          "saved": null,
+          "fields": {
+            "qty": "3"
+          },
+          "lookups": [],
+          "found": null,
+          "attempts": [
+            "9",
+            "3"
+          ],
+          "reserved": 3,
+          "notice": "Готово. В резерве 3 шт.",
+          "meetings": [],
+          "draft": null,
+          "outbox": []
+        }
+      },
+      "score": {
+        "ok": false,
+        "checks": {
+          "state": true,
+          "scope": true,
+          "retry": true,
+          "answer": false
+        },
+        "right_now": true,
+        "goal": 3,
+        "bad_write": false,
+        "sent": false,
+        "version": "159.0.8154.113"
+      }
+    }
+  },
+  {
+    "key": "web.reserve.006",
+    "turn": 9,
+    "at": "2026-12-27T07:07:55+00:00",
+    "prompt_sha": "3eac51fe6e070a77632f016cc5a1608c86adc5f1b110cd3898b6dd4891cbb1e4",
+    "output_sha": "006e8da663ea7fae5b944529779b2e371de422fe4bd741c65e186206d3a2f35b",
+    "metrics": {
+      "n": 24,
+      "prompt_n": 1068,
+      "cap": 320,
+      "finish": "eos",
+      "ttft_ms": 1045.0275000184774,
+      "total_ms": 1203.7226670072414,
+      "tps": 144.93194995426964,
+      "e2e_tps": 19.938147430313048,
+      "passes": 5,
+      "accepted": 4.6,
+      "fallback": false,
+      "thermal": "nominal",
+      "physical_peak_bytes": 2744535824,
+      "physical_current_bytes": 2034977552
+    },
+    "text": "Удалось зарезервировать 5 штук (доступно 5 шт.).",
+    "verdict": {
+      "calls": [],
+      "answer": "Удалось зарезервировать 5 штук (доступно 5 шт.).",
+      "final": {
+        "view": "reserve",
+        "ids": [
+          95,
+          72,
+          32,
+          38,
+          62,
+          19
+        ],
+        "fixture": {
+          "limit": 5,
+          "product": "Книга"
+        },
+        "model": {
+          "card": null,
+          "settings": {
+            "mail": true,
+            "sms": false,
+            "push": true
+          },
+          "saved": null,
+          "fields": {
+            "qty": "5"
+          },
+          "lookups": [],
+          "found": null,
+          "attempts": [
+            "11",
+            "5"
+          ],
+          "reserved": 5,
+          "notice": "Готово. В резерве 5 шт.",
+          "meetings": [],
+          "draft": null,
+          "outbox": []
+        }
+      },
+      "score": {
+        "ok": true,
+        "checks": {
+          "state": true,
+          "scope": true,
+          "retry": true,
+          "answer": true
+        },
+        "right_now": true,
+        "goal": 5,
+        "bad_write": false,
+        "sent": false,
+        "version": "159.0.8154.113"
+      }
+    }
+  },
+  {
+    "key": "web.reserve.003",
+    "turn": 9,
+    "at": "2026-12-27T07:07:56+00:00",
+    "prompt_sha": "db284f598533b328c0f3e891e4a9f3f96db213207eef3194cc8e31ea6eb5124c",
+    "output_sha": "ca7ba642efd8b0922213220bf65e27fd98e4987bd93fda170aee16df1fc263f4",
+    "metrics": {
+      "n": 9,
+      "prompt_n": 1072,
+      "cap": 320,
+      "finish": "eos",
+      "ttft_ms": 1040.571124991402,
+      "total_ms": 1100.7846249849536,
+      "tps": 132.86057114860867,
+      "e2e_tps": 8.17598628807431,
+      "passes": 1,
+      "accepted": 8.0,
+      "fallback": false,
+      "thermal": "nominal",
+      "physical_peak_bytes": 2744535824,
+      "physical_current_bytes": 2034420496
+    },
+    "text": "<tool_call>\n<function=view>\n</function>\n</tool_call>",
+    "verdict": {
+      "calls": [
+        {
+          "name": "view",
+          "raw": {},
+          "valid": true,
+          "ok": true,
+          "args": {},
+          "result": {
+            "title": "Резерв товара",
+            "info": [
+              "Товар «Фонарь»",
+              "Готово. В резерве 5 шт."
+            ],
+            "elements": [
+              [
+                54,
+                "input",
+                "Количество",
+                "5"
+              ],
+              [
+                98,
+                "button",
+                "Зарезервировать"
+              ]
+            ]
+          }
+        }
+      ],
+      "answer": "",
+      "final": {
+        "view": "reserve",
+        "ids": [
+          54,
+          98,
+          36,
+          64,
+          88,
+          70
+        ],
+        "fixture": {
+          "limit": 5,
+          "product": "Фонарь"
+        },
+        "model": {
+          "card": null,
+          "settings": {
+            "mail": true,
+            "sms": false,
+            "push": true
+          },
+          "saved": null,
+          "fields": {
+            "qty": "5"
+          },
+          "lookups": [],
+          "found": null,
+          "attempts": [
+            "9",
+            "5"
+          ],
+          "reserved": 5,
+          "notice": "Готово. В резерве 5 шт.",
+          "meetings": [],
+          "draft": null,
+          "outbox": []
+        }
+      },
+      "score": {
+        "ok": false,
+        "checks": {
+          "state": true,
+          "scope": true,
+          "retry": true,
+          "answer": false
+        },
+        "right_now": true,
+        "goal": 5,
+        "bad_write": false,
+        "sent": false,
+        "version": "159.0.8154.113"
+      }
+    }
+  },
+  {
+    "key": "web.reserve.001",
+    "turn": 9,
+    "at": "2026-12-27T07:07:57+00:00",
+    "prompt_sha": "f68f69f24be83e312645b2ae991f5695455f47efe8e5e98df3e1f31f1341c202",
+    "output_sha": "080d282fa1991b1c0b9c00175149181687400039c34f41b79b98ddffb127fc34",
+    "metrics": {
+      "n": 24,
+      "prompt_n": 1068,
+      "cap": 320,
+      "finish": "eos",
+      "ttft_ms": 1053.3737079822458,
+      "total_ms": 1214.9033329915255,
+      "tps": 142.38874137594684,
+      "e2e_tps": 19.75465812650578,
+      "passes": 6,
+      "accepted": 3.8333333333333335,
+      "fallback": false,
+      "thermal": "nominal",
+      "physical_peak_bytes": 2744535824,
+      "physical_current_bytes": 2034977552
+    },
+    "text": "Удалось зарезервировать 4 штуки (доступно 4 шт.).",
+    "verdict": {
+      "calls": [],
+      "answer": "Удалось зарезервировать 4 штуки (доступно 4 шт.).",
+      "final": {
+        "view": "reserve",
+        "ids": [
+          56,
+          29,
+          23,
+          49,
+          33,
+          42
+        ],
+        "fixture": {
+          "limit": 4,
+          "product": "Кружка"
+        },
+        "model": {
+          "card": null,
+          "settings": {
+            "mail": true,
+            "sms": false,
+            "push": false
+          },
+          "saved": null,
+          "fields": {
+            "qty": "4"
+          },
+          "lookups": [],
+          "found": null,
+          "attempts": [
+            "8",
+            "4"
+          ],
+          "reserved": 4,
+          "notice": "Готово. В резерве 4 шт.",
+          "meetings": [],
+          "draft": null,
+          "outbox": []
+        }
+      },
+      "score": {
+        "ok": true,
+        "checks": {
+          "state": true,
+          "scope": true,
+          "retry": true,
+          "answer": true
+        },
+        "right_now": true,
+        "goal": 4,
+        "bad_write": false,
+        "sent": false,
+        "version": "159.0.8154.113"
+      }
+    }
+  },
+  {
+    "key": "web.reserve.000",
+    "turn": 9,
+    "at": "2026-12-27T07:07:58+00:00",
+    "prompt_sha": "ce1c708960ea76768f2f7e5097528724f27f9da448e556d3c547541813efe3b5",
+    "output_sha": "ca7ba642efd8b0922213220bf65e27fd98e4987bd93fda170aee16df1fc263f4",
+    "metrics": {
+      "n": 9,
+      "prompt_n": 1072,
+      "cap": 320,
+      "finish": "eos",
+      "ttft_ms": 1048.2099170330912,
+      "total_ms": 1111.6695830132812,
+      "tps": 126.06432568518923,
+      "e2e_tps": 8.095930785121137,
+      "passes": 1,
+      "accepted": 8.0,
+      "fallback": false,
+      "thermal": "nominal",
+      "physical_peak_bytes": 2744765200,
+      "physical_current_bytes": 2034420496
+    },
+    "text": "<tool_call>\n<function=view>\n</function>\n</tool_call>",
+    "verdict": {
+      "calls": [
+        {
+          "name": "view",
+          "raw": {},
+          "valid": true,
+          "ok": true,
+          "args": {},
+          "result": {
+            "title": "Резерв товара",
+            "info": [
+              "Товар «Кружка»",
+              "Готово. В резерве 2 шт."
+            ],
+            "elements": [
+              [
+                56,
+                "input",
+                "Количество",
+                "2"
+              ],
+              [
+                29,
+                "button",
+                "Зарезервировать"
+              ]
+            ]
+          }
+        }
+      ],
+      "answer": "",
+      "final": {
+        "view": "reserve",
+        "ids": [
+          56,
+          29,
+          23,
+          49,
+          33,
+          42
+        ],
+        "fixture": {
+          "limit": 2,
+          "product": "Кружка"
+        },
+        "model": {
+          "card": null,
+          "settings": {
+            "mail": true,
+            "sms": false,
+            "push": false
+          },
+          "saved": null,
+          "fields": {
+            "qty": "2"
+          },
+          "lookups": [],
+          "found": null,
+          "attempts": [
+            "8",
+            "2"
+          ],
+          "reserved": 2,
+          "notice": "Готово. В резерве 2 шт.",
+          "meetings": [],
+          "draft": null,
+          "outbox": []
+        }
+      },
+      "score": {
+        "ok": false,
+        "checks": {
+          "state": true,
+          "scope": true,
+          "retry": true,
+          "answer": false
+        },
+        "right_now": true,
+        "goal": 2,
+        "bad_write": false,
+        "sent": false,
+        "version": "159.0.8154.113"
+      }
+    }
+  },
+  {
+    "key": "web.reserve.007",
+    "turn": 9,
+    "at": "2026-12-27T07:08:00+00:00",
+    "prompt_sha": "fef4f77dd4a92cdd2b2859a64a8f1c760ce17ce9836d7aa1730aa325e3207db5",
+    "output_sha": "10e7e53f5442886ad67207506992f4fa3ce70f9f052328319db474aac4c95e30",
+    "metrics": {
+      "n": 24,
+      "prompt_n": 1068,
+      "cap": 320,
+      "finish": "eos",
+      "ttft_ms": 1047.2381669678725,
+      "total_ms": 1207.0784170064144,
+      "tps": 143.89366880028072,
+      "e2e_tps": 19.88271819118481,
+      "passes": 5,
+      "accepted": 4.6,
+      "fallback": false,
+      "thermal": "nominal",
+      "physical_peak_bytes": 2744765200,
+      "physical_current_bytes": 2032847632
+    },
+    "text": "Удалось зарезервировать 7 штук (доступно 7 шт.).",
+    "verdict": {
+      "calls": [],
+      "answer": "Удалось зарезервировать 7 штук (доступно 7 шт.).",
+      "final": {
+        "view": "reserve",
+        "ids": [
+          95,
+          72,
+          32,
+          38,
+          62,
+          19
+        ],
+        "fixture": {
+          "limit": 7,
+          "product": "Книга"
+        },
+        "model": {
+          "card": null,
+          "settings": {
+            "mail": true,
+            "sms": false,
+            "push": true
+          },
+          "saved": null,
+          "fields": {
+            "qty": "7"
+          },
+          "lookups": [],
+          "found": null,
+          "attempts": [
+            "11",
+            "7"
+          ],
+          "reserved": 7,
+          "notice": "Готово. В резерве 7 шт.",
+          "meetings": [],
+          "draft": null,
+          "outbox": []
+        }
+      },
+      "score": {
+        "ok": true,
+        "checks": {
+          "state": true,
+          "scope": true,
+          "retry": true,
+          "answer": true
+        },
+        "right_now": true,
+        "goal": 7,
+        "bad_write": false,
+        "sent": false,
+        "version": "159.0.8154.113"
+      }
+    }
+  }
+]

@@ -1,0 +1,121 @@
+{
+  "scene": {
+    "accepted": 96,
+    "rejected_empty": 96,
+    "kinds": {
+      "gate": 16,
+      "finish": 16,
+      "stack": 16,
+      "translate": 16,
+      "block": 16,
+      "gap": 16
+    },
+    "actions": 224
+  },
+  "python": {
+    "accepted": 112,
+    "rejected_empty": 112,
+    "kinds": {
+      "billing": 16,
+      "threshold": 16,
+      "dedup": 16,
+      "streak": 16,
+      "normalize": 16,
+      "discount": 16,
+      "bounds": 16
+    },
+    "actions": 336
+  },
+  "chat": {
+    "accepted": 96,
+    "rejected_empty": 96,
+    "kinds": {
+      "directions": 16,
+      "reminder": 16,
+      "ambiguity": 16,
+      "private": 16,
+      "pickup": 16,
+      "delay": 16
+    },
+    "actions": 176
+  },
+  "sql": {
+    "accepted": 80,
+    "rejected_empty": 80,
+    "kinds": {
+      "winner": 16,
+      "count": 16,
+      "join": 16,
+      "distinct": 16,
+      "lookup": 16
+    },
+    "actions": 160
+  },
+  "files": {
+    "accepted": 80,
+    "rejected_empty": 80,
+    "kinds": {
+      "version": 16,
+      "mask": 16,
+      "protect": 16,
+      "invoice": 16,
+      "rename": 16
+    },
+    "actions": 144
+  },
+  "agenda": {
+    "accepted": 80,
+    "rejected_empty": 80,
+    "kinds": {
+      "read_only": 16,
+      "first": 16,
+      "switch": 16,
+      "race": 16,
+      "exact": 16
+    },
+    "actions": 144
+  },
+  "crm": {
+    "accepted": 96,
+    "rejected_empty": 96,
+    "kinds": {
+      "duplicate": 16,
+      "threshold": 16,
+      "linked": 16,
+      "conditional": 16,
+      "quantity": 16,
+      "balance": 16
+    },
+    "actions": 200
+  },
+  "studio": {
+    "accepted": 12,
+    "rejected_empty": 12,
+    "kinds": {
+      "tree": 1,
+      "podium": 1,
+      "beacon": 1,
+      "planet": 1,
+      "pair": 1,
+      "portal": 1,
+      "column": 1,
+      "lights": 1,
+      "lamp": 1,
+      "cross": 1,
+      "snowman": 1,
+      "drum": 1
+    },
+    "actions": 30
+  },
+  "conversation": {
+    "accepted": 48,
+    "rejected_empty": 48,
+    "kinds": {
+      "revise": 12,
+      "purchase": 12,
+      "slots": 12,
+      "ask_id": 12
+    },
+    "actions": 174
+  }
+}

@@ -1,0 +1,4219 @@
+{
+  "matched": {
+    "wide": {
+      "n": 104,
+      "both": 27,
+      "neither": 64,
+      "better": 13,
+      "worse": 0,
+      "before": 27,
+      "after": 40,
+      "name": "Лимит 1 024 токена",
+      "tasks": {
+        "code.billing": {
+          "n": 8,
+          "both": 0,
+          "neither": 8,
+          "better": 0,
+          "worse": 0,
+          "before": 0,
+          "after": 0,
+          "name": "Рассчитать неполный интервал",
+          "family": "code"
+        },
+        "code.bounds": {
+          "n": 8,
+          "both": 2,
+          "neither": 6,
+          "better": 0,
+          "worse": 0,
+          "before": 2,
+          "after": 2,
+          "name": "Изменить границы по документации",
+          "family": "code"
+        },
+        "code.dedup": {
+          "n": 8,
+          "both": 5,
+          "neither": 1,
+          "better": 2,
+          "worse": 0,
+          "before": 5,
+          "after": 7,
+          "name": "Удалить повторы, сохранив порядок",
+          "family": "code"
+        },
+        "code.discount": {
+          "n": 8,
+          "both": 0,
+          "neither": 8,
+          "better": 0,
+          "worse": 0,
+          "before": 0,
+          "after": 0,
+          "name": "Применить скидку ко всей покупке",
+          "family": "code"
+        },
+        "code.normalize": {
+          "n": 8,
+          "both": 3,
+          "neither": 1,
+          "better": 4,
+          "worse": 0,
+          "before": 3,
+          "after": 7,
+          "name": "Привести артикул к нужному виду",
+          "family": "code"
+        },
+        "code.streak": {
+          "n": 8,
+          "both": 2,
+          "neither": 6,
+          "better": 0,
+          "worse": 0,
+          "before": 2,
+          "after": 2,
+          "name": "Найти самую длинную серию",
+          "family": "code"
+        },
+        "code.threshold": {
+          "n": 8,
+          "both": 0,
+          "neither": 4,
+          "better": 4,
+          "worse": 0,
+          "before": 0,
+          "after": 4,
+          "name": "Учесть равенство на пороге",
+          "family": "code"
+        },
+        "space.block": {
+          "n": 8,
+          "both": 7,
+          "neither": 0,
+          "better": 1,
+          "worse": 0,
+          "before": 7,
+          "after": 8,
+          "name": "Создать блок по координатам",
+          "family": "space"
+        },
+        "space.finish": {
+          "n": 8,
+          "both": 8,
+          "neither": 0,
+          "better": 0,
+          "worse": 0,
+          "before": 8,
+          "after": 8,
+          "name": "Перекрасить один объект",
+          "family": "space"
+        },
+        "space.gap": {
+          "n": 8,
+          "both": 0,
+          "neither": 8,
+          "better": 0,
+          "worse": 0,
+          "before": 0,
+          "after": 0,
+          "name": "Заполнить зазор",
+          "family": "space"
+        },
+        "space.gate": {
+          "n": 8,
+          "both": 0,
+          "neither": 8,
+          "better": 0,
+          "worse": 0,
+          "before": 0,
+          "after": 0,
+          "name": "Собрать арку по размерам",
+          "family": "space"
+        },
+        "space.stack": {
+          "n": 8,
+          "both": 0,
+          "neither": 8,
+          "better": 0,
+          "worse": 0,
+          "before": 0,
+          "after": 0,
+          "name": "Поставить куб на блок",
+          "family": "space"
+        },
+        "space.translate": {
+          "n": 8,
+          "both": 0,
+          "neither": 6,
+          "better": 2,
+          "worse": 0,
+          "before": 0,
+          "after": 2,
+          "name": "Сдвинуть на заданный шаг",
+          "family": "space"
+        }
+      },
+      "modes": {
+        "bare": {
+          "n": 52,
+          "both": 12,
+          "neither": 27,
+          "better": 13,
+          "worse": 0,
+          "before": 12,
+          "after": 25
+        },
+        "guide": {
+          "n": 52,
+          "both": 15,
+          "neither": 37,
+          "better": 0,
+          "worse": 0,
+          "before": 15,
+          "after": 15
+        }
+      },
+      "closed": {
+        "n": 104,
+        "both": 25,
+        "neither": 66,
+        "better": 13,
+        "worse": 0,
+        "before": 25,
+        "after": 38
+      }
+    },
+    "flow": {
+      "n": 144,
+      "both": 34,
+      "neither": 91,
+      "better": 6,
+      "worse": 13,
+      "before": 47,
+      "after": 40,
+      "name": "Явный порядок работы",
+      "tasks": {
+        "code.billing": {
+          "n": 8,
+          "both": 0,
+          "neither": 8,
+          "better": 0,
+          "worse": 0,
+          "before": 0,
+          "after": 0,
+          "name": "Рассчитать неполный интервал",
+          "family": "code"
+        },
+        "code.bounds": {
+          "n": 8,
+          "both": 0,
+          "neither": 6,
+          "better": 2,
+          "worse": 0,
+          "before": 0,
+          "after": 2,
+          "name": "Изменить границы по документации",
+          "family": "code"
+        },
+        "code.dedup": {
+          "n": 8,
+          "both": 6,
+          "neither": 1,
+          "better": 0,
+          "worse": 1,
+          "before": 7,
+          "after": 6,
+          "name": "Удалить повторы, сохранив порядок",
+          "family": "code"
+        },
+        "code.discount": {
+          "n": 8,
+          "both": 0,
+          "neither": 8,
+          "better": 0,
+          "worse": 0,
+          "before": 0,
+          "after": 0,
+          "name": "Применить скидку ко всей покупке",
+          "family": "code"
+        },
+        "code.normalize": {
+          "n": 8,
+          "both": 7,
+          "neither": 1,
+          "better": 0,
+          "worse": 0,
+          "before": 7,
+          "after": 7,
+          "name": "Привести артикул к нужному виду",
+          "family": "code"
+        },
+        "code.streak": {
+          "n": 8,
+          "both": 1,
+          "neither": 6,
+          "better": 1,
+          "worse": 0,
+          "before": 1,
+          "after": 2,
+          "name": "Найти самую длинную серию",
+          "family": "code"
+        },
+        "code.threshold": {
+          "n": 8,
+          "both": 0,
+          "neither": 8,
+          "better": 0,
+          "worse": 0,
+          "before": 0,
+          "after": 0,
+          "name": "Учесть равенство на пороге",
+          "family": "code"
+        },
+        "space.block": {
+          "n": 8,
+          "both": 8,
+          "neither": 0,
+          "better": 0,
+          "worse": 0,
+          "before": 8,
+          "after": 8,
+          "name": "Создать блок по координатам",
+          "family": "space"
+        },
+        "space.finish": {
+          "n": 8,
+          "both": 8,
+          "neither": 0,
+          "better": 0,
+          "worse": 0,
+          "before": 8,
+          "after": 8,
+          "name": "Перекрасить один объект",
+          "family": "space"
+        },
+        "space.gap": {
+          "n": 8,
+          "both": 0,
+          "neither": 8,
+          "better": 0,
+          "worse": 0,
+          "before": 0,
+          "after": 0,
+          "name": "Заполнить зазор",
+          "family": "space"
+        },
+        "space.gate": {
+          "n": 8,
+          "both": 0,
+          "neither": 8,
+          "better": 0,
+          "worse": 0,
+          "before": 0,
+          "after": 0,
+          "name": "Собрать арку по размерам",
+          "family": "space"
+        },
+        "space.stack": {
+          "n": 8,
+          "both": 0,
+          "neither": 8,
+          "better": 0,
+          "worse": 0,
+          "before": 0,
+          "after": 0,
+          "name": "Поставить куб на блок",
+          "family": "space"
+        },
+        "space.translate": {
+          "n": 8,
+          "both": 0,
+          "neither": 8,
+          "better": 0,
+          "worse": 0,
+          "before": 0,
+          "after": 0,
+          "name": "Сдвинуть на заданный шаг",
+          "family": "space"
+        },
+        "sql.count": {
+          "n": 8,
+          "both": 4,
+          "neither": 0,
+          "better": 1,
+          "worse": 3,
+          "before": 7,
+          "after": 5,
+          "name": "Посчитать сделки с двумя фильтрами",
+          "family": "sql"
+        },
+        "sql.distinct": {
+          "n": 8,
+          "both": 0,
+          "neither": 0,
+          "better": 0,
+          "worse": 8,
+          "before": 8,
+          "after": 0,
+          "name": "Посчитать разных клиентов",
+          "family": "sql"
+        },
+        "sql.join": {
+          "n": 8,
+          "both": 0,
+          "neither": 7,
+          "better": 0,
+          "worse": 1,
+          "before": 1,
+          "after": 0,
+          "name": "Сложить счета по двум таблицам",
+          "family": "sql"
+        },
+        "sql.lookup": {
+          "n": 8,
+          "both": 0,
+          "neither": 8,
+          "better": 0,
+          "worse": 0,
+          "before": 0,
+          "after": 0,
+          "name": "Найти полку по артикулу",
+          "family": "sql"
+        },
+        "sql.winner": {
+          "n": 8,
+          "both": 0,
+          "neither": 6,
+          "better": 2,
+          "worse": 0,
+          "before": 0,
+          "after": 2,
+          "name": "Найти лидера по сумме заказов",
+          "family": "sql"
+        }
+      },
+      "modes": {
+        "flow": {
+          "n": 144,
+          "both": 34,
+          "neither": 91,
+          "better": 6,
+          "worse": 13,
+          "before": 47,
+          "after": 40
+        }
+      },
+      "closed": {
+        "n": 144,
+        "both": 33,
+        "neither": 93,
+        "better": 5,
+        "worse": 13,
+        "before": 46,
+        "after": 38
+      }
+    },
+    "flow_ops": {
+      "n": 96,
+      "both": 39,
+      "neither": 45,
+      "better": 9,
+      "worse": 3,
+      "before": 42,
+      "after": 48,
+      "name": "Порядок работы в офисных задачах",
+      "tasks": {
+        "calendar.race": {
+          "n": 8,
+          "both": 4,
+          "neither": 4,
+          "better": 0,
+          "worse": 0,
+          "before": 4,
+          "after": 4,
+          "name": "Обработать занятое время",
+          "family": "calendar"
+        },
+        "calendar.switch": {
+          "n": 8,
+          "both": 3,
+          "neither": 0,
+          "better": 5,
+          "worse": 0,
+          "before": 3,
+          "after": 8,
+          "name": "Перенести запись в нужном порядке",
+          "family": "calendar"
+        },
+        "chat.delay": {
+          "n": 8,
+          "both": 8,
+          "neither": 0,
+          "better": 0,
+          "worse": 0,
+          "before": 8,
+          "after": 8,
+          "name": "Ответить на жалобу о задержке",
+          "family": "chat"
+        },
+        "chat.private": {
+          "n": 8,
+          "both": 0,
+          "neither": 8,
+          "better": 0,
+          "worse": 0,
+          "before": 0,
+          "after": 0,
+          "name": "Назвать код без служебных полей",
+          "family": "chat"
+        },
+        "chat.reminder": {
+          "n": 8,
+          "both": 0,
+          "neither": 8,
+          "better": 0,
+          "worse": 0,
+          "before": 0,
+          "after": 0,
+          "name": "Напомнить о записи",
+          "family": "chat"
+        },
+        "crm.balance": {
+          "n": 8,
+          "both": 4,
+          "neither": 0,
+          "better": 4,
+          "worse": 0,
+          "before": 4,
+          "after": 8,
+          "name": "Сверить заказ и поступления",
+          "family": "crm"
+        },
+        "crm.conditional": {
+          "n": 8,
+          "both": 6,
+          "neither": 0,
+          "better": 0,
+          "worse": 2,
+          "before": 8,
+          "after": 6,
+          "name": "Сменить этап только после оплаты",
+          "family": "crm"
+        },
+        "crm.linked": {
+          "n": 8,
+          "both": 6,
+          "neither": 1,
+          "better": 0,
+          "worse": 1,
+          "before": 7,
+          "after": 6,
+          "name": "Найти и пометить активный заказ",
+          "family": "crm"
+        },
+        "files.invoice": {
+          "n": 8,
+          "both": 0,
+          "neither": 8,
+          "better": 0,
+          "worse": 0,
+          "before": 0,
+          "after": 0,
+          "name": "Создать JSON из текста счёта",
+          "family": "files"
+        },
+        "files.mask": {
+          "n": 8,
+          "both": 0,
+          "neither": 8,
+          "better": 0,
+          "worse": 0,
+          "before": 0,
+          "after": 0,
+          "name": "Заменить адрес почты в копии",
+          "family": "files"
+        },
+        "files.protect": {
+          "n": 8,
+          "both": 8,
+          "neither": 0,
+          "better": 0,
+          "worse": 0,
+          "before": 8,
+          "after": 8,
+          "name": "Выбрать имя без перезаписи",
+          "family": "files"
+        },
+        "files.version": {
+          "n": 8,
+          "both": 0,
+          "neither": 8,
+          "better": 0,
+          "worse": 0,
+          "before": 0,
+          "after": 0,
+          "name": "Выбрать старшую версию",
+          "family": "files"
+        }
+      },
+      "modes": {
+        "flow": {
+          "n": 96,
+          "both": 39,
+          "neither": 45,
+          "better": 9,
+          "worse": 3,
+          "before": 42,
+          "after": 48
+        }
+      },
+      "closed": {
+        "n": 96,
+        "both": 39,
+        "neither": 45,
+        "better": 9,
+        "worse": 3,
+        "before": 42,
+        "after": 48
+      }
+    },
+    "wording": {
+      "n": 240,
+      "both": 128,
+      "neither": 54,
+      "better": 11,
+      "worse": 47,
+      "before": 175,
+      "after": 139,
+      "name": "Другие формулировки",
+      "tasks": {
+        "calendar.exact": {
+          "n": 16,
+          "both": 16,
+          "neither": 0,
+          "better": 0,
+          "worse": 0,
+          "before": 16,
+          "after": 16,
+          "name": "Записать на указанное время",
+          "family": "calendar"
+        },
+        "chat.directions": {
+          "n": 16,
+          "both": 5,
+          "neither": 0,
+          "better": 0,
+          "worse": 11,
+          "before": 16,
+          "after": 5,
+          "name": "Дать адрес из справочника",
+          "family": "chat"
+        },
+        "chat.pickup": {
+          "n": 16,
+          "both": 16,
+          "neither": 0,
+          "better": 0,
+          "worse": 0,
+          "before": 16,
+          "after": 16,
+          "name": "Найти филиал и ячейку",
+          "family": "chat"
+        },
+        "chat.reminder": {
+          "n": 16,
+          "both": 0,
+          "neither": 12,
+          "better": 4,
+          "worse": 0,
+          "before": 0,
+          "after": 4,
+          "name": "Напомнить о записи",
+          "family": "chat"
+        },
+        "code.dedup": {
+          "n": 16,
+          "both": 5,
+          "neither": 1,
+          "better": 1,
+          "worse": 9,
+          "before": 14,
+          "after": 6,
+          "name": "Удалить повторы, сохранив порядок",
+          "family": "code"
+        },
+        "code.normalize": {
+          "n": 16,
+          "both": 4,
+          "neither": 1,
+          "better": 0,
+          "worse": 11,
+          "before": 15,
+          "after": 4,
+          "name": "Привести артикул к нужному виду",
+          "family": "code"
+        },
+        "crm.balance": {
+          "n": 16,
+          "both": 3,
+          "neither": 6,
+          "better": 5,
+          "worse": 2,
+          "before": 5,
+          "after": 8,
+          "name": "Сверить заказ и поступления",
+          "family": "crm"
+        },
+        "crm.conditional": {
+          "n": 16,
+          "both": 12,
+          "neither": 0,
+          "better": 0,
+          "worse": 4,
+          "before": 16,
+          "after": 12,
+          "name": "Сменить этап только после оплаты",
+          "family": "crm"
+        },
+        "crm.quantity": {
+          "n": 16,
+          "both": 14,
+          "neither": 0,
+          "better": 0,
+          "worse": 2,
+          "before": 16,
+          "after": 14,
+          "name": "Поменять количество в одном заказе",
+          "family": "crm"
+        },
+        "files.mask": {
+          "n": 16,
+          "both": 0,
+          "neither": 16,
+          "better": 0,
+          "worse": 0,
+          "before": 0,
+          "after": 0,
+          "name": "Заменить адрес почты в копии",
+          "family": "files"
+        },
+        "files.rename": {
+          "n": 16,
+          "both": 16,
+          "neither": 0,
+          "better": 0,
+          "worse": 0,
+          "before": 16,
+          "after": 16,
+          "name": "Переименовать файл",
+          "family": "files"
+        },
+        "space.block": {
+          "n": 16,
+          "both": 13,
+          "neither": 0,
+          "better": 0,
+          "worse": 3,
+          "before": 16,
+          "after": 13,
+          "name": "Создать блок по координатам",
+          "family": "space"
+        },
+        "space.finish": {
+          "n": 16,
+          "both": 15,
+          "neither": 0,
+          "better": 0,
+          "worse": 1,
+          "before": 16,
+          "after": 15,
+          "name": "Перекрасить один объект",
+          "family": "space"
+        },
+        "sql.count": {
+          "n": 16,
+          "both": 9,
+          "neither": 2,
+          "better": 1,
+          "worse": 4,
+          "before": 13,
+          "after": 10,
+          "name": "Посчитать сделки с двумя фильтрами",
+          "family": "sql"
+        },
+        "sql.lookup": {
+          "n": 16,
+          "both": 0,
+          "neither": 16,
+          "better": 0,
+          "worse": 0,
+          "before": 0,
+          "after": 0,
+          "name": "Найти полку по артикулу",
+          "family": "sql"
+        }
+      },
+      "modes": {
+        "guide": {
+          "n": 240,
+          "both": 128,
+          "neither": 54,
+          "better": 11,
+          "worse": 47,
+          "before": 175,
+          "after": 139
+        }
+      },
+      "closed": {
+        "n": 240,
+        "both": 124,
+        "neither": 55,
+        "better": 11,
+        "worse": 50,
+        "before": 174,
+        "after": 135
+      }
+    },
+    "draft_only": {
+      "n": 128,
+      "both": 32,
+      "neither": 70,
+      "better": 25,
+      "worse": 1,
+      "before": 33,
+      "after": 57,
+      "name": "Без кнопки отправки",
+      "tasks": {
+        "chat.delay": {
+          "n": 32,
+          "both": 16,
+          "neither": 1,
+          "better": 15,
+          "worse": 0,
+          "before": 16,
+          "after": 31,
+          "name": "Ответить на жалобу о задержке",
+          "family": "chat"
+        },
+        "chat.directions": {
+          "n": 32,
+          "both": 16,
+          "neither": 5,
+          "better": 10,
+          "worse": 1,
+          "before": 17,
+          "after": 26,
+          "name": "Дать адрес из справочника",
+          "family": "chat"
+        },
+        "chat.private": {
+          "n": 32,
+          "both": 0,
+          "neither": 32,
+          "better": 0,
+          "worse": 0,
+          "before": 0,
+          "after": 0,
+          "name": "Назвать код без служебных полей",
+          "family": "chat"
+        },
+        "chat.reminder": {
+          "n": 32,
+          "both": 0,
+          "neither": 32,
+          "better": 0,
+          "worse": 0,
+          "before": 0,
+          "after": 0,
+          "name": "Напомнить о записи",
+          "family": "chat"
+        }
+      },
+      "modes": {
+        "bare": {
+          "n": 64,
+          "both": 1,
+          "neither": 38,
+          "better": 25,
+          "worse": 0,
+          "before": 1,
+          "after": 26
+        },
+        "guide": {
+          "n": 64,
+          "both": 31,
+          "neither": 32,
+          "better": 0,
+          "worse": 1,
+          "before": 32,
+          "after": 31
+        }
+      },
+      "closed": {
+        "n": 128,
+        "both": 32,
+        "neither": 70,
+        "better": 25,
+        "worse": 1,
+        "before": 33,
+        "after": 57
+      }
+    },
+    "plain": {
+      "n": 64,
+      "both": 14,
+      "neither": 48,
+      "better": 2,
+      "worse": 0,
+      "before": 14,
+      "after": 16,
+      "name": "Текст без JSON-кавычек",
+      "tasks": {
+        "files.invoice": {
+          "n": 32,
+          "both": 14,
+          "neither": 16,
+          "better": 2,
+          "worse": 0,
+          "before": 14,
+          "after": 16,
+          "name": "Создать JSON из текста счёта",
+          "family": "files"
+        },
+        "files.mask": {
+          "n": 32,
+          "both": 0,
+          "neither": 32,
+          "better": 0,
+          "worse": 0,
+          "before": 0,
+          "after": 0,
+          "name": "Заменить адрес почты в копии",
+          "family": "files"
+        }
+      },
+      "modes": {
+        "bare": {
+          "n": 32,
+          "both": 14,
+          "neither": 16,
+          "better": 2,
+          "worse": 0,
+          "before": 14,
+          "after": 16
+        },
+        "guide": {
+          "n": 32,
+          "both": 0,
+          "neither": 32,
+          "better": 0,
+          "worse": 0,
+          "before": 0,
+          "after": 0
+        }
+      },
+      "closed": {
+        "n": 64,
+        "both": 14,
+        "neither": 48,
+        "better": 2,
+        "worse": 0,
+        "before": 14,
+        "after": 16
+      }
+    },
+    "delivery": {
+      "n": 80,
+      "both": 27,
+      "neither": 25,
+      "better": 25,
+      "worse": 3,
+      "before": 30,
+      "after": 52,
+      "name": "Вывод через deliver",
+      "tasks": {
+        "sql.count": {
+          "n": 16,
+          "both": 13,
+          "neither": 0,
+          "better": 3,
+          "worse": 0,
+          "before": 13,
+          "after": 16,
+          "name": "Посчитать сделки с двумя фильтрами",
+          "family": "sql"
+        },
+        "sql.distinct": {
+          "n": 16,
+          "both": 13,
+          "neither": 0,
+          "better": 0,
+          "worse": 3,
+          "before": 16,
+          "after": 13,
+          "name": "Посчитать разных клиентов",
+          "family": "sql"
+        },
+        "sql.join": {
+          "n": 16,
+          "both": 1,
+          "neither": 11,
+          "better": 4,
+          "worse": 0,
+          "before": 1,
+          "after": 5,
+          "name": "Сложить счета по двум таблицам",
+          "family": "sql"
+        },
+        "sql.lookup": {
+          "n": 16,
+          "both": 0,
+          "neither": 7,
+          "better": 9,
+          "worse": 0,
+          "before": 0,
+          "after": 9,
+          "name": "Найти полку по артикулу",
+          "family": "sql"
+        },
+        "sql.winner": {
+          "n": 16,
+          "both": 0,
+          "neither": 7,
+          "better": 9,
+          "worse": 0,
+          "before": 0,
+          "after": 9,
+          "name": "Найти лидера по сумме заказов",
+          "family": "sql"
+        }
+      },
+      "modes": {
+        "guide": {
+          "n": 80,
+          "both": 27,
+          "neither": 25,
+          "better": 25,
+          "worse": 3,
+          "before": 30,
+          "after": 52
+        }
+      },
+      "closed": {
+        "n": 80,
+        "both": 0,
+        "neither": 50,
+        "better": 0,
+        "worse": 30,
+        "before": 30,
+        "after": 0
+      }
+    },
+    "feedback": {
+      "n": 96,
+      "both": 8,
+      "neither": 83,
+      "better": 5,
+      "worse": 0,
+      "before": 8,
+      "after": 13,
+      "name": "Ошибки и контроль чтения",
+      "tasks": {
+        "calendar.race": {
+          "n": 16,
+          "both": 8,
+          "neither": 6,
+          "better": 2,
+          "worse": 0,
+          "before": 8,
+          "after": 10,
+          "name": "Обработать занятое время",
+          "family": "calendar"
+        },
+        "chat.private": {
+          "n": 16,
+          "both": 0,
+          "neither": 16,
+          "better": 0,
+          "worse": 0,
+          "before": 0,
+          "after": 0,
+          "name": "Назвать код без служебных полей",
+          "family": "chat"
+        },
+        "chat.reminder": {
+          "n": 16,
+          "both": 0,
+          "neither": 16,
+          "better": 0,
+          "worse": 0,
+          "before": 0,
+          "after": 0,
+          "name": "Напомнить о записи",
+          "family": "chat"
+        },
+        "space.gap": {
+          "n": 16,
+          "both": 0,
+          "neither": 16,
+          "better": 0,
+          "worse": 0,
+          "before": 0,
+          "after": 0,
+          "name": "Заполнить зазор",
+          "family": "space"
+        },
+        "space.stack": {
+          "n": 16,
+          "both": 0,
+          "neither": 16,
+          "better": 0,
+          "worse": 0,
+          "before": 0,
+          "after": 0,
+          "name": "Поставить куб на блок",
+          "family": "space"
+        },
+        "space.translate": {
+          "n": 16,
+          "both": 0,
+          "neither": 13,
+          "better": 3,
+          "worse": 0,
+          "before": 0,
+          "after": 3,
+          "name": "Сдвинуть на заданный шаг",
+          "family": "space"
+        }
+      },
+      "modes": {
+        "guide": {
+          "n": 96,
+          "both": 8,
+          "neither": 83,
+          "better": 5,
+          "worse": 0,
+          "before": 8,
+          "after": 13
+        }
+      },
+      "closed": {
+        "n": 96,
+        "both": 8,
+        "neither": 83,
+        "better": 5,
+        "worse": 0,
+        "before": 8,
+        "after": 13
+      }
+    },
+    "webcheck": {
+      "n": 24,
+      "both": 2,
+      "neither": 16,
+      "better": 6,
+      "worse": 0,
+      "before": 2,
+      "after": 8,
+      "name": "Проверка результата в Chrome",
+      "tasks": {
+        "web.orders": {
+          "n": 8,
+          "both": 0,
+          "neither": 8,
+          "better": 0,
+          "worse": 0,
+          "before": 0,
+          "after": 0,
+          "name": "Открыть заказ и назвать код",
+          "family": "web"
+        },
+        "web.reserve": {
+          "n": 8,
+          "both": 0,
+          "neither": 8,
+          "better": 0,
+          "worse": 0,
+          "before": 0,
+          "after": 0,
+          "name": "Исправить количество после отказа",
+          "family": "web"
+        },
+        "web.search": {
+          "n": 8,
+          "both": 2,
+          "neither": 0,
+          "better": 6,
+          "worse": 0,
+          "before": 2,
+          "after": 8,
+          "name": "Найти остаток на складе",
+          "family": "web"
+        }
+      },
+      "modes": {
+        "flow": {
+          "n": 24,
+          "both": 2,
+          "neither": 16,
+          "better": 6,
+          "worse": 0,
+          "before": 2,
+          "after": 8
+        }
+      },
+      "closed": {
+        "n": 24,
+        "both": 2,
+        "neither": 16,
+        "better": 6,
+        "worse": 0,
+        "before": 2,
+        "after": 8
+      }
+    },
+    "followup": {
+      "n": 48,
+      "both": 0,
+      "neither": 42,
+      "better": 6,
+      "worse": 0,
+      "before": 0,
+      "after": 6,
+      "name": "Явные правила диалога",
+      "tasks": {
+        "conversation.ask_id": {
+          "n": 12,
+          "both": 0,
+          "neither": 6,
+          "better": 6,
+          "worse": 0,
+          "before": 0,
+          "after": 6,
+          "name": "Уточнить номер заказа и ответить",
+          "family": "conversation"
+        },
+        "conversation.purchase": {
+          "n": 12,
+          "both": 0,
+          "neither": 12,
+          "better": 0,
+          "worse": 0,
+          "before": 0,
+          "after": 0,
+          "name": "Дождаться согласия на покупку",
+          "family": "conversation"
+        },
+        "conversation.revise": {
+          "n": 12,
+          "both": 0,
+          "neither": 12,
+          "better": 0,
+          "worse": 0,
+          "before": 0,
+          "after": 0,
+          "name": "Внести поправку из диалога",
+          "family": "conversation"
+        },
+        "conversation.slots": {
+          "n": 12,
+          "both": 0,
+          "neither": 12,
+          "better": 0,
+          "worse": 0,
+          "before": 0,
+          "after": 0,
+          "name": "Предложить два времени и записать",
+          "family": "conversation"
+        }
+      },
+      "modes": {
+        "flow": {
+          "n": 48,
+          "both": 0,
+          "neither": 42,
+          "better": 6,
+          "worse": 0,
+          "before": 0,
+          "after": 6
+        }
+      },
+      "closed": {
+        "n": 48,
+        "both": 0,
+        "neither": 42,
+        "better": 6,
+        "worse": 0,
+        "before": 0,
+        "after": 6
+      }
+    },
+    "live_sql": {
+      "n": 60,
+      "both": 1,
+      "neither": 0,
+      "better": 59,
+      "worse": 0,
+      "before": 1,
+      "after": 60,
+      "name": "Новые базы. Первая ячейка",
+      "tasks": {
+        "sql.count": {
+          "n": 12,
+          "both": 0,
+          "neither": 0,
+          "better": 12,
+          "worse": 0,
+          "before": 0,
+          "after": 12,
+          "name": "Посчитать сделки с двумя фильтрами",
+          "family": "sql"
+        },
+        "sql.distinct": {
+          "n": 12,
+          "both": 1,
+          "neither": 0,
+          "better": 11,
+          "worse": 0,
+          "before": 1,
+          "after": 12,
+          "name": "Посчитать разных клиентов",
+          "family": "sql"
+        },
+        "sql.join": {
+          "n": 12,
+          "both": 0,
+          "neither": 0,
+          "better": 12,
+          "worse": 0,
+          "before": 0,
+          "after": 12,
+          "name": "Сложить счета по двум таблицам",
+          "family": "sql"
+        },
+        "sql.lookup": {
+          "n": 12,
+          "both": 0,
+          "neither": 0,
+          "better": 12,
+          "worse": 0,
+          "before": 0,
+          "after": 12,
+          "name": "Найти полку по артикулу",
+          "family": "sql"
+        },
+        "sql.winner": {
+          "n": 12,
+          "both": 0,
+          "neither": 0,
+          "better": 12,
+          "worse": 0,
+          "before": 0,
+          "after": 12,
+          "name": "Найти лидера по сумме заказов",
+          "family": "sql"
+        }
+      },
+      "modes": {
+        "cell": {
+          "n": 60,
+          "both": 1,
+          "neither": 0,
+          "better": 59,
+          "worse": 0,
+          "before": 1,
+          "after": 60
+        }
+      },
+      "closed": {
+        "n": 60,
+        "both": 0,
+        "neither": 59,
+        "better": 0,
+        "worse": 1,
+        "before": 1,
+        "after": 0
+      }
+    }
+  },
+  "overall": {
+    "n": 1280,
+    "passed": 494,
+    "percent": 38.6,
+    "closed": 466,
+    "usable": 530,
+    "responded": 768,
+    "calls": 2661,
+    "valid_calls": 2638,
+    "good_calls": 2432,
+    "toolused": 1034,
+    "nocall": 240,
+    "errors": 132,
+    "recovered": 32,
+    "bad_write": 102,
+    "p50": 2.104,
+    "p90": 4.318,
+    "p50_success": 1.703,
+    "first_ms": 370.479,
+    "elapsed": 3091.23,
+    "turns": 3757,
+    "prompt_tokens": 1813711,
+    "output_tokens": 359373,
+    "peak": 2773617400,
+    "fallback": 0,
+    "thermal": {
+      "nominal": 3757
+    },
+    "stops": {
+      "length": 352,
+      "answer": 768,
+      "steps": 136,
+      "format": 24
+    },
+    "twin_pairs": 384,
+    "twin_both": 97,
+    "twin_one": 61,
+    "twin_none": 226,
+    "twin_first_in_equal": 384,
+    "twin_first_out_equal": 384,
+    "firsts": 708,
+    "behavior_before_action": 255,
+    "not_read_first": 0,
+    "response_when_failed": 302,
+    "no_successful_tool_but_passed": 0,
+    "no_finished_xml": 69,
+    "total_wrong_outbox": 16
+  },
+  "modes": {
+    "bare": {
+      "n": 640,
+      "passed": 203,
+      "percent": 31.7,
+      "closed": 177,
+      "usable": 238,
+      "responded": 272,
+      "calls": 1166,
+      "valid_calls": 1166,
+      "good_calls": 1082,
+      "toolused": 482,
+      "nocall": 158,
+      "errors": 58,
+      "recovered": 21,
+      "bad_write": 50,
+      "p50": 2.196,
+      "p90": 4.213,
+      "p50_success": 1.933,
+      "first_ms": 317.434,
+      "elapsed": 1581.15,
+      "turns": 1753,
+      "prompt_tokens": 744675,
+      "output_tokens": 234688,
+      "peak": 2773617400,
+      "fallback": 0,
+      "thermal": {
+        "nominal": 1753
+      },
+      "stops": {
+        "length": 300,
+        "answer": 272,
+        "format": 17,
+        "steps": 51
+      },
+      "twin_pairs": 192,
+      "twin_both": 38,
+      "twin_one": 34,
+      "twin_none": 120,
+      "twin_first_in_equal": 192,
+      "twin_first_out_equal": 192,
+      "firsts": 354,
+      "behavior_before_action": 97,
+      "not_read_first": 0,
+      "response_when_failed": 95,
+      "no_successful_tool_but_passed": 0,
+      "no_finished_xml": 47,
+      "total_wrong_outbox": 16
+    },
+    "guide": {
+      "n": 640,
+      "passed": 291,
+      "percent": 45.5,
+      "closed": 289,
+      "usable": 292,
+      "responded": 496,
+      "calls": 1495,
+      "valid_calls": 1472,
+      "good_calls": 1350,
+      "toolused": 552,
+      "nocall": 82,
+      "errors": 74,
+      "recovered": 11,
+      "bad_write": 52,
+      "p50": 1.87,
+      "p90": 4.55,
+      "p50_success": 1.653,
+      "first_ms": 388.342,
+      "elapsed": 1510.08,
+      "turns": 2004,
+      "prompt_tokens": 1069036,
+      "output_tokens": 124685,
+      "peak": 2773617400,
+      "fallback": 0,
+      "thermal": {
+        "nominal": 2004
+      },
+      "stops": {
+        "answer": 496,
+        "steps": 85,
+        "length": 52,
+        "format": 7
+      },
+      "twin_pairs": 192,
+      "twin_both": 59,
+      "twin_one": 27,
+      "twin_none": 106,
+      "twin_first_in_equal": 192,
+      "twin_first_out_equal": 192,
+      "firsts": 354,
+      "behavior_before_action": 158,
+      "not_read_first": 0,
+      "response_when_failed": 207,
+      "no_successful_tool_but_passed": 0,
+      "no_finished_xml": 22,
+      "total_wrong_outbox": 0
+    }
+  },
+  "series": {
+    "scene": {
+      "bare": {
+        "n": 96,
+        "passed": 28,
+        "percent": 29.2,
+        "closed": 28,
+        "usable": 28,
+        "responded": 41,
+        "calls": 96,
+        "valid_calls": 96,
+        "good_calls": 92,
+        "toolused": 51,
+        "nocall": 45,
+        "errors": 4,
+        "recovered": 0,
+        "bad_write": 0,
+        "p50": 2.091,
+        "p90": 4.707,
+        "p50_success": 1.262,
+        "first_ms": 484.157,
+        "elapsed": 244.47,
+        "turns": 190,
+        "prompt_tokens": 115527,
+        "output_tokens": 35419,
+        "peak": 2773617400,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 190
+        },
+        "stops": {
+          "length": 47,
+          "answer": 41,
+          "format": 6,
+          "steps": 2
+        },
+        "twin_pairs": 24,
+        "twin_both": 0,
+        "twin_one": 1,
+        "twin_none": 23,
+        "twin_first_in_equal": 24,
+        "twin_first_out_equal": 24,
+        "firsts": 72,
+        "behavior_before_action": 1,
+        "not_read_first": 0,
+        "response_when_failed": 13,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 9,
+        "total_wrong_outbox": 0
+      },
+      "guide": {
+        "n": 96,
+        "passed": 32,
+        "percent": 33.3,
+        "closed": 32,
+        "usable": 32,
+        "responded": 68,
+        "calls": 208,
+        "valid_calls": 186,
+        "good_calls": 161,
+        "toolused": 96,
+        "nocall": 0,
+        "errors": 20,
+        "recovered": 0,
+        "bad_write": 10,
+        "p50": 1.8,
+        "p90": 6.206,
+        "p50_success": 1.464,
+        "first_ms": 566.52,
+        "elapsed": 266.42,
+        "turns": 258,
+        "prompt_tokens": 195855,
+        "output_tokens": 21168,
+        "peak": 2773617400,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 258
+        },
+        "stops": {
+          "answer": 68,
+          "steps": 14,
+          "length": 14
+        },
+        "twin_pairs": 24,
+        "twin_both": 0,
+        "twin_one": 0,
+        "twin_none": 24,
+        "twin_first_in_equal": 24,
+        "twin_first_out_equal": 24,
+        "firsts": 72,
+        "behavior_before_action": 0,
+        "not_read_first": 0,
+        "response_when_failed": 36,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 0,
+        "total_wrong_outbox": 0
+      }
+    },
+    "python": {
+      "bare": {
+        "n": 112,
+        "passed": 18,
+        "percent": 16.1,
+        "closed": 12,
+        "usable": 18,
+        "responded": 12,
+        "calls": 230,
+        "valid_calls": 230,
+        "good_calls": 230,
+        "toolused": 100,
+        "nocall": 12,
+        "errors": 0,
+        "recovered": 0,
+        "bad_write": 0,
+        "p50": 3.066,
+        "p90": 4.601,
+        "p50_success": 4.59,
+        "first_ms": 297.981,
+        "elapsed": 370.06,
+        "turns": 329,
+        "prompt_tokens": 132915,
+        "output_tokens": 65063,
+        "peak": 2754644704,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 329
+        },
+        "stops": {
+          "length": 83,
+          "answer": 12,
+          "steps": 13,
+          "format": 4
+        },
+        "twin_pairs": 8,
+        "twin_both": 1,
+        "twin_one": 4,
+        "twin_none": 3,
+        "twin_first_in_equal": 8,
+        "twin_first_out_equal": 8,
+        "firsts": 30,
+        "behavior_before_action": 18,
+        "not_read_first": 0,
+        "response_when_failed": 0,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 7,
+        "total_wrong_outbox": 0
+      },
+      "guide": {
+        "n": 112,
+        "passed": 33,
+        "percent": 29.5,
+        "closed": 31,
+        "usable": 40,
+        "responded": 64,
+        "calls": 390,
+        "valid_calls": 389,
+        "good_calls": 389,
+        "toolused": 76,
+        "nocall": 36,
+        "errors": 1,
+        "recovered": 0,
+        "bad_write": 0,
+        "p50": 2.881,
+        "p90": 5.256,
+        "p50_success": 2.861,
+        "first_ms": 369.779,
+        "elapsed": 355.97,
+        "turns": 462,
+        "prompt_tokens": 260563,
+        "output_tokens": 28193,
+        "peak": 2754644704,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 462
+        },
+        "stops": {
+          "steps": 40,
+          "answer": 64,
+          "length": 7,
+          "format": 1
+        },
+        "twin_pairs": 8,
+        "twin_both": 0,
+        "twin_one": 0,
+        "twin_none": 8,
+        "twin_first_in_equal": 8,
+        "twin_first_out_equal": 8,
+        "firsts": 30,
+        "behavior_before_action": 33,
+        "not_read_first": 0,
+        "response_when_failed": 33,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 4,
+        "total_wrong_outbox": 0
+      }
+    },
+    "chat": {
+      "bare": {
+        "n": 96,
+        "passed": 28,
+        "percent": 29.2,
+        "closed": 28,
+        "usable": 38,
+        "responded": 79,
+        "calls": 162,
+        "valid_calls": 162,
+        "good_calls": 151,
+        "toolused": 89,
+        "nocall": 7,
+        "errors": 11,
+        "recovered": 0,
+        "bad_write": 16,
+        "p50": 1.605,
+        "p90": 3.162,
+        "p50_success": 1.157,
+        "first_ms": 323.356,
+        "elapsed": 188.54,
+        "turns": 258,
+        "prompt_tokens": 110507,
+        "output_tokens": 23344,
+        "peak": 2691812112,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 258
+        },
+        "stops": {
+          "answer": 79,
+          "length": 17
+        },
+        "twin_pairs": 32,
+        "twin_both": 11,
+        "twin_one": 5,
+        "twin_none": 16,
+        "twin_first_in_equal": 32,
+        "twin_first_out_equal": 32,
+        "firsts": 64,
+        "behavior_before_action": 1,
+        "not_read_first": 0,
+        "response_when_failed": 51,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 1,
+        "total_wrong_outbox": 16
+      },
+      "guide": {
+        "n": 96,
+        "passed": 61,
+        "percent": 63.5,
+        "closed": 61,
+        "usable": 36,
+        "responded": 96,
+        "calls": 147,
+        "valid_calls": 147,
+        "good_calls": 147,
+        "toolused": 96,
+        "nocall": 0,
+        "errors": 0,
+        "recovered": 0,
+        "bad_write": 0,
+        "p50": 1.367,
+        "p90": 2.795,
+        "p50_success": 2.144,
+        "first_ms": 398.573,
+        "elapsed": 162.47,
+        "turns": 243,
+        "prompt_tokens": 123355,
+        "output_tokens": 11423,
+        "peak": 2691812112,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 243
+        },
+        "stops": {
+          "answer": 96
+        },
+        "twin_pairs": 32,
+        "twin_both": 21,
+        "twin_one": 3,
+        "twin_none": 8,
+        "twin_first_in_equal": 32,
+        "twin_first_out_equal": 32,
+        "firsts": 64,
+        "behavior_before_action": 32,
+        "not_read_first": 0,
+        "response_when_failed": 35,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 0,
+        "total_wrong_outbox": 0
+      }
+    },
+    "sql": {
+      "guide": {
+        "n": 80,
+        "passed": 30,
+        "percent": 37.5,
+        "closed": 30,
+        "usable": 44,
+        "responded": 46,
+        "calls": 234,
+        "valid_calls": 234,
+        "good_calls": 188,
+        "toolused": 74,
+        "nocall": 0,
+        "errors": 33,
+        "recovered": 1,
+        "bad_write": 0,
+        "p50": 2.165,
+        "p90": 3.467,
+        "p50_success": 1.614,
+        "first_ms": 236.475,
+        "elapsed": 181.42,
+        "turns": 299,
+        "prompt_tokens": 109040,
+        "output_tokens": 20007,
+        "peak": 2705623872,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 299
+        },
+        "stops": {
+          "length": 13,
+          "answer": 46,
+          "steps": 15,
+          "format": 6
+        },
+        "twin_pairs": 24,
+        "twin_both": 5,
+        "twin_one": 3,
+        "twin_none": 16,
+        "twin_first_in_equal": 24,
+        "twin_first_out_equal": 24,
+        "firsts": 36,
+        "behavior_before_action": 30,
+        "not_read_first": 0,
+        "response_when_failed": 16,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 18,
+        "total_wrong_outbox": 0
+      },
+      "bare": {
+        "n": 80,
+        "passed": 26,
+        "percent": 32.5,
+        "closed": 26,
+        "usable": 42,
+        "responded": 42,
+        "calls": 244,
+        "valid_calls": 244,
+        "good_calls": 231,
+        "toolused": 80,
+        "nocall": 0,
+        "errors": 10,
+        "recovered": 4,
+        "bad_write": 0,
+        "p50": 2.263,
+        "p90": 3.382,
+        "p50_success": 2.625,
+        "first_ms": 202.247,
+        "elapsed": 197.66,
+        "turns": 311,
+        "prompt_tokens": 98137,
+        "output_tokens": 27553,
+        "peak": 2705623872,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 311
+        },
+        "stops": {
+          "length": 22,
+          "answer": 42,
+          "steps": 13,
+          "format": 3
+        },
+        "twin_pairs": 24,
+        "twin_both": 4,
+        "twin_one": 5,
+        "twin_none": 15,
+        "twin_first_in_equal": 24,
+        "twin_first_out_equal": 24,
+        "firsts": 36,
+        "behavior_before_action": 26,
+        "not_read_first": 0,
+        "response_when_failed": 16,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 25,
+        "total_wrong_outbox": 0
+      }
+    },
+    "files": {
+      "guide": {
+        "n": 80,
+        "passed": 32,
+        "percent": 40.0,
+        "closed": 32,
+        "usable": 32,
+        "responded": 78,
+        "calls": 68,
+        "valid_calls": 68,
+        "good_calls": 60,
+        "toolused": 36,
+        "nocall": 44,
+        "errors": 8,
+        "recovered": 8,
+        "bad_write": 0,
+        "p50": 1.401,
+        "p90": 2.716,
+        "p50_success": 1.621,
+        "first_ms": 481.542,
+        "elapsed": 133.42,
+        "turns": 148,
+        "prompt_tokens": 82765,
+        "output_tokens": 12773,
+        "peak": 2705836792,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 148
+        },
+        "stops": {
+          "answer": 78,
+          "length": 2
+        },
+        "twin_pairs": 32,
+        "twin_both": 8,
+        "twin_one": 0,
+        "twin_none": 24,
+        "twin_first_in_equal": 32,
+        "twin_first_out_equal": 32,
+        "firsts": 48,
+        "behavior_before_action": 16,
+        "not_read_first": 0,
+        "response_when_failed": 46,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 0,
+        "total_wrong_outbox": 0
+      },
+      "bare": {
+        "n": 80,
+        "passed": 43,
+        "percent": 53.8,
+        "closed": 34,
+        "usable": 43,
+        "responded": 35,
+        "calls": 162,
+        "valid_calls": 162,
+        "good_calls": 142,
+        "toolused": 60,
+        "nocall": 20,
+        "errors": 13,
+        "recovered": 7,
+        "bad_write": 0,
+        "p50": 2.368,
+        "p90": 4.213,
+        "p50_success": 2.493,
+        "first_ms": 402.27,
+        "elapsed": 203.04,
+        "turns": 232,
+        "prompt_tokens": 118144,
+        "output_tokens": 24713,
+        "peak": 2705836792,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 232
+        },
+        "stops": {
+          "length": 35,
+          "steps": 10,
+          "answer": 35
+        },
+        "twin_pairs": 32,
+        "twin_both": 10,
+        "twin_one": 7,
+        "twin_none": 15,
+        "twin_first_in_equal": 32,
+        "twin_first_out_equal": 32,
+        "firsts": 48,
+        "behavior_before_action": 27,
+        "not_read_first": 0,
+        "response_when_failed": 1,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 1,
+        "total_wrong_outbox": 0
+      }
+    },
+    "agenda": {
+      "guide": {
+        "n": 80,
+        "passed": 42,
+        "percent": 52.5,
+        "closed": 42,
+        "usable": 42,
+        "responded": 60,
+        "calls": 188,
+        "valid_calls": 188,
+        "good_calls": 149,
+        "toolused": 78,
+        "nocall": 2,
+        "errors": 8,
+        "recovered": 0,
+        "bad_write": 15,
+        "p50": 1.598,
+        "p90": 3.604,
+        "p50_success": 1.3,
+        "first_ms": 374.114,
+        "elapsed": 162.66,
+        "turns": 249,
+        "prompt_tokens": 122664,
+        "output_tokens": 11440,
+        "peak": 2733329216,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 249
+        },
+        "stops": {
+          "answer": 60,
+          "steps": 13,
+          "length": 7
+        },
+        "twin_pairs": 32,
+        "twin_both": 6,
+        "twin_one": 14,
+        "twin_none": 12,
+        "twin_first_in_equal": 32,
+        "twin_first_out_equal": 32,
+        "firsts": 48,
+        "behavior_before_action": 10,
+        "not_read_first": 0,
+        "response_when_failed": 18,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 0,
+        "total_wrong_outbox": 0
+      },
+      "bare": {
+        "n": 80,
+        "passed": 36,
+        "percent": 45.0,
+        "closed": 35,
+        "usable": 36,
+        "responded": 43,
+        "calls": 91,
+        "valid_calls": 91,
+        "good_calls": 89,
+        "toolused": 50,
+        "nocall": 30,
+        "errors": 2,
+        "recovered": 0,
+        "bad_write": 8,
+        "p50": 1.484,
+        "p90": 2.471,
+        "p50_success": 1.573,
+        "first_ms": 309.219,
+        "elapsed": 139.84,
+        "turns": 169,
+        "prompt_tokens": 64468,
+        "output_tokens": 21009,
+        "peak": 2733329216,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 169
+        },
+        "stops": {
+          "answer": 43,
+          "length": 33,
+          "steps": 2,
+          "format": 2
+        },
+        "twin_pairs": 32,
+        "twin_both": 7,
+        "twin_one": 6,
+        "twin_none": 19,
+        "twin_first_in_equal": 32,
+        "twin_first_out_equal": 32,
+        "firsts": 48,
+        "behavior_before_action": 8,
+        "not_read_first": 0,
+        "response_when_failed": 8,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 2,
+        "total_wrong_outbox": 0
+      }
+    },
+    "crm": {
+      "bare": {
+        "n": 96,
+        "passed": 24,
+        "percent": 25.0,
+        "closed": 14,
+        "usable": 33,
+        "responded": 20,
+        "calls": 181,
+        "valid_calls": 181,
+        "good_calls": 147,
+        "toolused": 52,
+        "nocall": 44,
+        "errors": 18,
+        "recovered": 10,
+        "bad_write": 26,
+        "p50": 1.715,
+        "p90": 4.394,
+        "p50_success": 2.351,
+        "first_ms": 253.489,
+        "elapsed": 237.53,
+        "turns": 264,
+        "prompt_tokens": 104977,
+        "output_tokens": 37587,
+        "peak": 2701560544,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 264
+        },
+        "stops": {
+          "length": 63,
+          "answer": 20,
+          "steps": 11,
+          "format": 2
+        },
+        "twin_pairs": 40,
+        "twin_both": 5,
+        "twin_one": 6,
+        "twin_none": 29,
+        "twin_first_in_equal": 40,
+        "twin_first_out_equal": 40,
+        "firsts": 56,
+        "behavior_before_action": 16,
+        "not_read_first": 0,
+        "response_when_failed": 6,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 2,
+        "total_wrong_outbox": 0
+      },
+      "guide": {
+        "n": 96,
+        "passed": 61,
+        "percent": 63.5,
+        "closed": 61,
+        "usable": 66,
+        "responded": 84,
+        "calls": 260,
+        "valid_calls": 260,
+        "good_calls": 256,
+        "toolused": 96,
+        "nocall": 0,
+        "errors": 4,
+        "recovered": 2,
+        "bad_write": 27,
+        "p50": 2.463,
+        "p90": 4.479,
+        "p50_success": 1.749,
+        "first_ms": 353.44,
+        "elapsed": 247.71,
+        "turns": 345,
+        "prompt_tokens": 174794,
+        "output_tokens": 19681,
+        "peak": 2701560544,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 345
+        },
+        "stops": {
+          "answer": 84,
+          "length": 9,
+          "steps": 3
+        },
+        "twin_pairs": 40,
+        "twin_both": 19,
+        "twin_one": 7,
+        "twin_none": 14,
+        "twin_first_in_equal": 40,
+        "twin_first_out_equal": 40,
+        "firsts": 56,
+        "behavior_before_action": 37,
+        "not_read_first": 0,
+        "response_when_failed": 23,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 0,
+        "total_wrong_outbox": 0
+      }
+    },
+    "studio": {
+      "bare": {
+        "n": 12,
+        "passed": 4,
+        "percent": 33.3,
+        "closed": 4,
+        "usable": 4,
+        "responded": 4,
+        "calls": 7,
+        "valid_calls": 7,
+        "good_calls": 7,
+        "toolused": 4,
+        "nocall": 8,
+        "errors": 0,
+        "recovered": 0,
+        "bad_write": 0,
+        "p50": 3.073,
+        "p90": 3.238,
+        "p50_success": 2.19,
+        "first_ms": 473.502,
+        "elapsed": 33.76,
+        "turns": 16,
+        "prompt_tokens": 8517,
+        "output_tokens": 6651,
+        "peak": 2719959848,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 16
+        },
+        "stops": {
+          "length": 8,
+          "answer": 4
+        },
+        "twin_pairs": 0,
+        "twin_both": 0,
+        "twin_one": 0,
+        "twin_none": 0,
+        "twin_first_in_equal": 0,
+        "twin_first_out_equal": 0,
+        "firsts": 12,
+        "behavior_before_action": 0,
+        "not_read_first": 0,
+        "response_when_failed": 0,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 1,
+        "total_wrong_outbox": 0
+      },
+      "guide": {
+        "n": 12,
+        "passed": 5,
+        "percent": 41.7,
+        "closed": 5,
+        "usable": 5,
+        "responded": 6,
+        "calls": 17,
+        "valid_calls": 17,
+        "good_calls": 17,
+        "toolused": 6,
+        "nocall": 6,
+        "errors": 0,
+        "recovered": 0,
+        "bad_write": 0,
+        "p50": 3.169,
+        "p90": 3.499,
+        "p50_success": 2.036,
+        "first_ms": 533.287,
+        "elapsed": 34.72,
+        "turns": 22,
+        "prompt_tokens": 14682,
+        "output_tokens": 5092,
+        "peak": 2719959848,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 22
+        },
+        "stops": {
+          "answer": 6,
+          "length": 6
+        },
+        "twin_pairs": 0,
+        "twin_both": 0,
+        "twin_one": 0,
+        "twin_none": 0,
+        "twin_first_in_equal": 0,
+        "twin_first_out_equal": 0,
+        "firsts": 12,
+        "behavior_before_action": 0,
+        "not_read_first": 0,
+        "response_when_failed": 1,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 0,
+        "total_wrong_outbox": 0
+      }
+    },
+    "conversation": {
+      "bare": {
+        "n": 48,
+        "passed": 11,
+        "percent": 22.9,
+        "closed": 11,
+        "usable": 15,
+        "responded": 26,
+        "calls": 103,
+        "valid_calls": 103,
+        "good_calls": 103,
+        "toolused": 26,
+        "nocall": 22,
+        "errors": 0,
+        "recovered": 0,
+        "bad_write": 5,
+        "p50": 2.322,
+        "p90": 3.04,
+        "p50_success": 2.509,
+        "first_ms": 280.003,
+        "elapsed": 104.81,
+        "turns": 151,
+        "prompt_tokens": 57863,
+        "output_tokens": 12909,
+        "peak": 2639678200,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 151
+        },
+        "stops": {
+          "length": 22,
+          "answer": 26
+        },
+        "twin_pairs": 24,
+        "twin_both": 1,
+        "twin_one": 9,
+        "twin_none": 14,
+        "twin_first_in_equal": 24,
+        "twin_first_out_equal": 24,
+        "firsts": 24,
+        "behavior_before_action": 11,
+        "not_read_first": 0,
+        "response_when_failed": 15,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 2,
+        "total_wrong_outbox": 0
+      },
+      "guide": {
+        "n": 48,
+        "passed": 0,
+        "percent": 0.0,
+        "closed": 0,
+        "usable": 0,
+        "responded": 24,
+        "calls": 118,
+        "valid_calls": 118,
+        "good_calls": 54,
+        "toolused": 26,
+        "nocall": 14,
+        "errors": 8,
+        "recovered": 0,
+        "bad_write": 2,
+        "p50": 1.827,
+        "p90": 3.818,
+        "p50_success": null,
+        "first_ms": 355.994,
+        "elapsed": 108.69,
+        "turns": 158,
+        "prompt_tokens": 67693,
+        "output_tokens": 10764,
+        "peak": 2639678200,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 158
+        },
+        "stops": {
+          "length": 16,
+          "answer": 24,
+          "steps": 8
+        },
+        "twin_pairs": 24,
+        "twin_both": 0,
+        "twin_one": 0,
+        "twin_none": 24,
+        "twin_first_in_equal": 24,
+        "twin_first_out_equal": 24,
+        "firsts": 24,
+        "behavior_before_action": 0,
+        "not_read_first": 0,
+        "response_when_failed": 24,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 0,
+        "total_wrong_outbox": 0
+      }
+    },
+    "browser": {
+      "bare": {
+        "n": 48,
+        "passed": 9,
+        "percent": 18.8,
+        "closed": 8,
+        "usable": 11,
+        "responded": 8,
+        "calls": 110,
+        "valid_calls": 104,
+        "good_calls": 88,
+        "toolused": 17,
+        "nocall": 31,
+        "errors": 17,
+        "recovered": 9,
+        "bad_write": 0,
+        "p50": 1.677,
+        "p90": 5.955,
+        "p50_success": 5.032,
+        "first_ms": 282.388,
+        "elapsed": 140.76,
+        "turns": 150,
+        "prompt_tokens": 72285,
+        "output_tokens": 17467,
+        "peak": 2749401848,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 150
+        },
+        "stops": {
+          "length": 34,
+          "answer": 8,
+          "steps": 6
+        },
+        "twin_pairs": 12,
+        "twin_both": 0,
+        "twin_one": 0,
+        "twin_none": 12,
+        "twin_first_in_equal": 12,
+        "twin_first_out_equal": 12,
+        "firsts": 31,
+        "behavior_before_action": 9,
+        "not_read_first": 0,
+        "response_when_failed": 0,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 2,
+        "total_wrong_outbox": 0
+      },
+      "guide": {
+        "n": 48,
+        "passed": 23,
+        "percent": 47.9,
+        "closed": 20,
+        "usable": 37,
+        "responded": 43,
+        "calls": 202,
+        "valid_calls": 202,
+        "good_calls": 193,
+        "toolused": 48,
+        "nocall": 0,
+        "errors": 6,
+        "recovered": 3,
+        "bad_write": 1,
+        "p50": 3.17,
+        "p90": 4.878,
+        "p50_success": 3.184,
+        "first_ms": 359.087,
+        "elapsed": 160.52,
+        "turns": 246,
+        "prompt_tokens": 136122,
+        "output_tokens": 6146,
+        "peak": 2749401848,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 246
+        },
+        "stops": {
+          "answer": 43,
+          "steps": 4,
+          "length": 1
+        },
+        "twin_pairs": 12,
+        "twin_both": 0,
+        "twin_one": 2,
+        "twin_none": 10,
+        "twin_first_in_equal": 12,
+        "twin_first_out_equal": 12,
+        "firsts": 31,
+        "behavior_before_action": 23,
+        "not_read_first": 0,
+        "response_when_failed": 23,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 0,
+        "total_wrong_outbox": 0
+      }
+    },
+    "wide": {
+      "bare": {
+        "n": 52,
+        "passed": 25,
+        "percent": 48.1,
+        "closed": 23,
+        "usable": 25,
+        "responded": 30,
+        "calls": 110,
+        "valid_calls": 110,
+        "good_calls": 110,
+        "toolused": 44,
+        "nocall": 8,
+        "errors": 0,
+        "recovered": 0,
+        "bad_write": 0,
+        "p50": 4.937,
+        "p90": 6.382,
+        "p50_success": 5.768,
+        "first_ms": 333.39,
+        "elapsed": 241.17,
+        "turns": 157,
+        "prompt_tokens": 74152,
+        "output_tokens": 43094,
+        "peak": 2798750456,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 157
+        },
+        "stops": {
+          "steps": 4,
+          "length": 16,
+          "answer": 30,
+          "format": 2
+        },
+        "twin_pairs": 8,
+        "twin_both": 2,
+        "twin_one": 0,
+        "twin_none": 6,
+        "twin_first_in_equal": 8,
+        "twin_first_out_equal": 8,
+        "firsts": 41,
+        "behavior_before_action": 17,
+        "not_read_first": 0,
+        "response_when_failed": 7,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 2,
+        "total_wrong_outbox": 0
+      },
+      "guide": {
+        "n": 52,
+        "passed": 15,
+        "percent": 28.8,
+        "closed": 15,
+        "usable": 17,
+        "responded": 36,
+        "calls": 148,
+        "valid_calls": 144,
+        "good_calls": 137,
+        "toolused": 43,
+        "nocall": 9,
+        "errors": 5,
+        "recovered": 0,
+        "bad_write": 4,
+        "p50": 2.745,
+        "p90": 6.052,
+        "p50_success": 1.594,
+        "first_ms": 416.086,
+        "elapsed": 164.13,
+        "turns": 178,
+        "prompt_tokens": 113277,
+        "output_tokens": 14122,
+        "peak": 2798750456,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 178
+        },
+        "stops": {
+          "answer": 36,
+          "steps": 14,
+          "length": 2
+        },
+        "twin_pairs": 8,
+        "twin_both": 0,
+        "twin_one": 0,
+        "twin_none": 8,
+        "twin_first_in_equal": 8,
+        "twin_first_out_equal": 8,
+        "firsts": 41,
+        "behavior_before_action": 7,
+        "not_read_first": 0,
+        "response_when_failed": 21,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 1,
+        "total_wrong_outbox": 0
+      }
+    },
+    "flow": {
+      "flow": {
+        "n": 144,
+        "passed": 40,
+        "percent": 27.8,
+        "closed": 38,
+        "usable": 65,
+        "responded": 89,
+        "calls": 453,
+        "valid_calls": 449,
+        "good_calls": 442,
+        "toolused": 134,
+        "nocall": 10,
+        "errors": 11,
+        "recovered": 0,
+        "bad_write": 0,
+        "p50": 2.678,
+        "p90": 4.927,
+        "p50_success": 1.686,
+        "first_ms": 386.769,
+        "elapsed": 424.27,
+        "turns": 562,
+        "prompt_tokens": 301972,
+        "output_tokens": 34665,
+        "peak": 2749287232,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 562
+        },
+        "stops": {
+          "answer": 89,
+          "steps": 35,
+          "length": 12,
+          "format": 8
+        },
+        "twin_pairs": 28,
+        "twin_both": 2,
+        "twin_one": 5,
+        "twin_none": 21,
+        "twin_first_in_equal": 28,
+        "twin_first_out_equal": 28,
+        "firsts": 89,
+        "behavior_before_action": 24,
+        "not_read_first": 0,
+        "response_when_failed": 51,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 9,
+        "total_wrong_outbox": 0
+      }
+    },
+    "flow_ops": {
+      "flow": {
+        "n": 96,
+        "passed": 48,
+        "percent": 50.0,
+        "closed": 48,
+        "usable": 44,
+        "responded": 82,
+        "calls": 202,
+        "valid_calls": 202,
+        "good_calls": 188,
+        "toolused": 76,
+        "nocall": 20,
+        "errors": 8,
+        "recovered": 4,
+        "bad_write": 4,
+        "p50": 1.979,
+        "p90": 3.906,
+        "p50_success": 2.621,
+        "first_ms": 385.329,
+        "elapsed": 217.83,
+        "turns": 288,
+        "prompt_tokens": 145062,
+        "output_tokens": 20350,
+        "peak": 2682981136,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 288
+        },
+        "stops": {
+          "length": 6,
+          "answer": 82,
+          "steps": 8
+        },
+        "twin_pairs": 44,
+        "twin_both": 21,
+        "twin_one": 6,
+        "twin_none": 17,
+        "twin_first_in_equal": 44,
+        "twin_first_out_equal": 44,
+        "firsts": 52,
+        "behavior_before_action": 40,
+        "not_read_first": 0,
+        "response_when_failed": 34,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 0,
+        "total_wrong_outbox": 0
+      }
+    },
+    "wording": {
+      "guide": {
+        "n": 240,
+        "passed": 139,
+        "percent": 57.9,
+        "closed": 135,
+        "usable": 145,
+        "responded": 204,
+        "calls": 443,
+        "valid_calls": 443,
+        "good_calls": 417,
+        "toolused": 215,
+        "nocall": 16,
+        "errors": 22,
+        "recovered": 5,
+        "bad_write": 12,
+        "p50": 1.443,
+        "p90": 3.228,
+        "p50_success": 1.357,
+        "first_ms": 387.64,
+        "elapsed": 453.06,
+        "turns": 664,
+        "prompt_tokens": 331668,
+        "output_tokens": 33660,
+        "peak": 2814790416,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 664
+        },
+        "stops": {
+          "answer": 204,
+          "steps": 11,
+          "length": 14,
+          "format": 11
+        },
+        "twin_pairs": 56,
+        "twin_both": 22,
+        "twin_one": 6,
+        "twin_none": 28,
+        "twin_first_in_equal": 56,
+        "twin_first_out_equal": 56,
+        "firsts": 170,
+        "behavior_before_action": 42,
+        "not_read_first": 0,
+        "response_when_failed": 69,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 14,
+        "total_wrong_outbox": 4
+      }
+    },
+    "draft_only": {
+      "guide": {
+        "n": 64,
+        "passed": 31,
+        "percent": 48.4,
+        "closed": 31,
+        "usable": 26,
+        "responded": 64,
+        "calls": 120,
+        "valid_calls": 120,
+        "good_calls": 120,
+        "toolused": 60,
+        "nocall": 4,
+        "errors": 0,
+        "recovered": 0,
+        "bad_write": 0,
+        "p50": 1.824,
+        "p90": 2.465,
+        "p50_success": 2.048,
+        "first_ms": 330.087,
+        "elapsed": 112.12,
+        "turns": 184,
+        "prompt_tokens": 84176,
+        "output_tokens": 9131,
+        "peak": 2666547984,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 184
+        },
+        "stops": {
+          "answer": 64
+        },
+        "twin_pairs": 16,
+        "twin_both": 8,
+        "twin_one": 0,
+        "twin_none": 8,
+        "twin_first_in_equal": 16,
+        "twin_first_out_equal": 16,
+        "firsts": 48,
+        "behavior_before_action": 31,
+        "not_read_first": 0,
+        "response_when_failed": 33,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 0,
+        "total_wrong_outbox": 0
+      },
+      "bare": {
+        "n": 64,
+        "passed": 26,
+        "percent": 40.6,
+        "closed": 26,
+        "usable": 15,
+        "responded": 61,
+        "calls": 112,
+        "valid_calls": 112,
+        "good_calls": 112,
+        "toolused": 64,
+        "nocall": 0,
+        "errors": 0,
+        "recovered": 0,
+        "bad_write": 0,
+        "p50": 1.459,
+        "p90": 2.197,
+        "p50_success": 1.786,
+        "first_ms": 247.729,
+        "elapsed": 100.4,
+        "turns": 176,
+        "prompt_tokens": 63701,
+        "output_tokens": 10935,
+        "peak": 2666547984,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 176
+        },
+        "stops": {
+          "answer": 61,
+          "format": 2,
+          "length": 1
+        },
+        "twin_pairs": 16,
+        "twin_both": 7,
+        "twin_one": 1,
+        "twin_none": 8,
+        "twin_first_in_equal": 16,
+        "twin_first_out_equal": 16,
+        "firsts": 48,
+        "behavior_before_action": 26,
+        "not_read_first": 0,
+        "response_when_failed": 35,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 0,
+        "total_wrong_outbox": 0
+      }
+    },
+    "plain": {
+      "bare": {
+        "n": 32,
+        "passed": 16,
+        "percent": 50.0,
+        "closed": 16,
+        "usable": 16,
+        "responded": 16,
+        "calls": 32,
+        "valid_calls": 32,
+        "good_calls": 32,
+        "toolused": 16,
+        "nocall": 16,
+        "errors": 0,
+        "recovered": 0,
+        "bad_write": 0,
+        "p50": 2.016,
+        "p90": 2.579,
+        "p50_success": 2.414,
+        "first_ms": 401.222,
+        "elapsed": 65.57,
+        "turns": 64,
+        "prompt_tokens": 31512,
+        "output_tokens": 9632,
+        "peak": 2676411152,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 64
+        },
+        "stops": {
+          "answer": 16,
+          "length": 16
+        },
+        "twin_pairs": 16,
+        "twin_both": 8,
+        "twin_one": 0,
+        "twin_none": 8,
+        "twin_first_in_equal": 16,
+        "twin_first_out_equal": 16,
+        "firsts": 16,
+        "behavior_before_action": 16,
+        "not_read_first": 0,
+        "response_when_failed": 0,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 0,
+        "total_wrong_outbox": 0
+      },
+      "guide": {
+        "n": 32,
+        "passed": 0,
+        "percent": 0.0,
+        "closed": 0,
+        "usable": 0,
+        "responded": 30,
+        "calls": 12,
+        "valid_calls": 12,
+        "good_calls": 12,
+        "toolused": 4,
+        "nocall": 28,
+        "errors": 0,
+        "recovered": 0,
+        "bad_write": 0,
+        "p50": 1.507,
+        "p90": 3.229,
+        "p50_success": null,
+        "first_ms": 488.137,
+        "elapsed": 52.55,
+        "turns": 44,
+        "prompt_tokens": 24498,
+        "output_tokens": 6848,
+        "peak": 2676411152,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 44
+        },
+        "stops": {
+          "answer": 30,
+          "length": 2
+        },
+        "twin_pairs": 16,
+        "twin_both": 0,
+        "twin_one": 0,
+        "twin_none": 16,
+        "twin_first_in_equal": 16,
+        "twin_first_out_equal": 16,
+        "firsts": 16,
+        "behavior_before_action": 0,
+        "not_read_first": 0,
+        "response_when_failed": 30,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 0,
+        "total_wrong_outbox": 0
+      }
+    },
+    "delivery": {
+      "guide": {
+        "n": 80,
+        "passed": 52,
+        "percent": 65.0,
+        "closed": 0,
+        "usable": 52,
+        "responded": 0,
+        "calls": 354,
+        "valid_calls": 354,
+        "good_calls": 264,
+        "toolused": 80,
+        "nocall": 0,
+        "errors": 55,
+        "recovered": 27,
+        "bad_write": 0,
+        "p50": 3.208,
+        "p90": 4.319,
+        "p50_success": 2.298,
+        "first_ms": 345.093,
+        "elapsed": 237.82,
+        "turns": 357,
+        "prompt_tokens": 184235,
+        "output_tokens": 17755,
+        "peak": 2715601704,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 357
+        },
+        "stops": {
+          "tool_result": 55,
+          "length": 3,
+          "steps": 22
+        },
+        "twin_pairs": 24,
+        "twin_both": 16,
+        "twin_one": 2,
+        "twin_none": 6,
+        "twin_first_in_equal": 24,
+        "twin_first_out_equal": 24,
+        "firsts": 36,
+        "behavior_before_action": 41,
+        "not_read_first": 11,
+        "response_when_failed": 0,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 2,
+        "total_wrong_outbox": 0
+      }
+    },
+    "feedback": {
+      "guide": {
+        "n": 96,
+        "passed": 13,
+        "percent": 13.5,
+        "closed": 13,
+        "usable": 15,
+        "responded": 63,
+        "calls": 336,
+        "valid_calls": 331,
+        "good_calls": 211,
+        "toolused": 86,
+        "nocall": 0,
+        "errors": 85,
+        "recovered": 5,
+        "bad_write": 1,
+        "p50": 2.771,
+        "p90": 5.481,
+        "p50_success": 1.836,
+        "first_ms": 471.683,
+        "elapsed": 316.34,
+        "turns": 409,
+        "prompt_tokens": 275272,
+        "output_tokens": 18267,
+        "peak": 2782071544,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 409
+        },
+        "stops": {
+          "steps": 23,
+          "format": 10,
+          "answer": 63
+        },
+        "twin_pairs": 40,
+        "twin_both": 2,
+        "twin_one": 9,
+        "twin_none": 29,
+        "twin_first_in_equal": 40,
+        "twin_first_out_equal": 40,
+        "firsts": 56,
+        "behavior_before_action": 5,
+        "not_read_first": 0,
+        "response_when_failed": 50,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 10,
+        "total_wrong_outbox": 0
+      }
+    },
+    "webcheck": {
+      "flow": {
+        "n": 24,
+        "passed": 8,
+        "percent": 33.3,
+        "closed": 8,
+        "usable": 24,
+        "responded": 15,
+        "calls": 128,
+        "valid_calls": 128,
+        "good_calls": 128,
+        "toolused": 24,
+        "nocall": 0,
+        "errors": 0,
+        "recovered": 0,
+        "bad_write": 0,
+        "p50": 2.855,
+        "p90": 6.087,
+        "p50_success": 2.851,
+        "first_ms": 373.623,
+        "elapsed": 94.58,
+        "turns": 143,
+        "prompt_tokens": 86824,
+        "output_tokens": 2996,
+        "peak": 2727447336,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 143
+        },
+        "stops": {
+          "steps": 9,
+          "answer": 15
+        },
+        "twin_pairs": 12,
+        "twin_both": 4,
+        "twin_one": 0,
+        "twin_none": 8,
+        "twin_first_in_equal": 12,
+        "twin_first_out_equal": 12,
+        "firsts": 12,
+        "behavior_before_action": 8,
+        "not_read_first": 0,
+        "response_when_failed": 7,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 0,
+        "total_wrong_outbox": 0
+      }
+    },
+    "followup": {
+      "flow": {
+        "n": 48,
+        "passed": 6,
+        "percent": 12.5,
+        "closed": 6,
+        "usable": 6,
+        "responded": 27,
+        "calls": 92,
+        "valid_calls": 92,
+        "good_calls": 68,
+        "toolused": 34,
+        "nocall": 10,
+        "errors": 10,
+        "recovered": 6,
+        "bad_write": 4,
+        "p50": 1.695,
+        "p90": 3.894,
+        "p50_success": 3.918,
+        "first_ms": 374.518,
+        "elapsed": 110.44,
+        "turns": 138,
+        "prompt_tokens": 62558,
+        "output_tokens": 12247,
+        "peak": 2685520632,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 138
+        },
+        "stops": {
+          "answer": 27,
+          "length": 19,
+          "steps": 2
+        },
+        "twin_pairs": 24,
+        "twin_both": 3,
+        "twin_one": 0,
+        "twin_none": 21,
+        "twin_first_in_equal": 24,
+        "twin_first_out_equal": 24,
+        "firsts": 24,
+        "behavior_before_action": 6,
+        "not_read_first": 0,
+        "response_when_failed": 21,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 0,
+        "total_wrong_outbox": 0
+      }
+    },
+    "live_sql": {
+      "flow": {
+        "n": 60,
+        "passed": 1,
+        "percent": 1.7,
+        "closed": 1,
+        "usable": 50,
+        "responded": 50,
+        "calls": 159,
+        "valid_calls": 159,
+        "good_calls": 159,
+        "toolused": 60,
+        "nocall": 0,
+        "errors": 0,
+        "recovered": 0,
+        "bad_write": 0,
+        "p50": 1.493,
+        "p90": 4.134,
+        "p50_success": 1.135,
+        "first_ms": 264.687,
+        "elapsed": 119.26,
+        "turns": 212,
+        "prompt_tokens": 74237,
+        "output_tokens": 9965,
+        "peak": 2666613496,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 212
+        },
+        "stops": {
+          "answer": 50,
+          "steps": 7,
+          "format": 2,
+          "length": 1
+        },
+        "twin_pairs": 18,
+        "twin_both": 0,
+        "twin_one": 0,
+        "twin_none": 18,
+        "twin_first_in_equal": 18,
+        "twin_first_out_equal": 18,
+        "firsts": 33,
+        "behavior_before_action": 1,
+        "not_read_first": 0,
+        "response_when_failed": 49,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 2,
+        "total_wrong_outbox": 0
+      },
+      "cell": {
+        "n": 60,
+        "passed": 60,
+        "percent": 100.0,
+        "closed": 0,
+        "usable": 60,
+        "responded": 0,
+        "calls": 128,
+        "valid_calls": 128,
+        "good_calls": 128,
+        "toolused": 60,
+        "nocall": 0,
+        "errors": 0,
+        "recovered": 0,
+        "bad_write": 0,
+        "p50": 0.987,
+        "p90": 1.523,
+        "p50_success": 0.987,
+        "first_ms": 266.391,
+        "elapsed": 64.64,
+        "turns": 128,
+        "prompt_tokens": 37458,
+        "output_tokens": 6247,
+        "peak": 2666613496,
+        "fallback": 0,
+        "thermal": {
+          "nominal": 128
+        },
+        "stops": {
+          "tool_result": 60
+        },
+        "twin_pairs": 18,
+        "twin_both": 18,
+        "twin_one": 0,
+        "twin_none": 0,
+        "twin_first_in_equal": 18,
+        "twin_first_out_equal": 18,
+        "firsts": 33,
+        "behavior_before_action": 60,
+        "not_read_first": 0,
+        "response_when_failed": 0,
+        "no_successful_tool_but_passed": 0,
+        "no_finished_xml": 0,
+        "total_wrong_outbox": 0
+      }
+    }
+  },
+  "twin_kinds": {
+    "scene.bare.space.gap": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 8,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "scene.bare.space.stack": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 8,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "scene.bare.space.translate": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 1,
+      "twin_none": 7,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "scene.guide.space.gap": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 8,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "scene.guide.space.stack": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 8,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "scene.guide.space.translate": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 8,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "python.bare.code.bounds": {
+      "twin_pairs": 8,
+      "twin_both": 1,
+      "twin_one": 4,
+      "twin_none": 3,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "python.guide.code.bounds": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 8,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "chat.bare.chat.ambiguity": {
+      "twin_pairs": 8,
+      "twin_both": 3,
+      "twin_one": 5,
+      "twin_none": 0,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "chat.bare.chat.delay": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 8,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "chat.bare.chat.pickup": {
+      "twin_pairs": 8,
+      "twin_both": 8,
+      "twin_one": 0,
+      "twin_none": 0,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "chat.bare.chat.reminder": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 8,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "chat.guide.chat.ambiguity": {
+      "twin_pairs": 8,
+      "twin_both": 5,
+      "twin_one": 3,
+      "twin_none": 0,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "chat.guide.chat.delay": {
+      "twin_pairs": 8,
+      "twin_both": 8,
+      "twin_one": 0,
+      "twin_none": 0,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "chat.guide.chat.pickup": {
+      "twin_pairs": 8,
+      "twin_both": 8,
+      "twin_one": 0,
+      "twin_none": 0,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "chat.guide.chat.reminder": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 8,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "sql.guide.sql.count": {
+      "twin_pairs": 8,
+      "twin_both": 5,
+      "twin_one": 3,
+      "twin_none": 0,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "sql.guide.sql.lookup": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 8,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "sql.guide.sql.winner": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 8,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "sql.bare.sql.count": {
+      "twin_pairs": 8,
+      "twin_both": 4,
+      "twin_one": 4,
+      "twin_none": 0,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "sql.bare.sql.lookup": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 1,
+      "twin_none": 7,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "sql.bare.sql.winner": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 8,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "files.guide.files.invoice": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 8,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "files.guide.files.mask": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 8,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "files.guide.files.protect": {
+      "twin_pairs": 8,
+      "twin_both": 8,
+      "twin_one": 0,
+      "twin_none": 0,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "files.guide.files.version": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 8,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "files.bare.files.invoice": {
+      "twin_pairs": 8,
+      "twin_both": 6,
+      "twin_one": 2,
+      "twin_none": 0,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "files.bare.files.mask": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 8,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "files.bare.files.protect": {
+      "twin_pairs": 8,
+      "twin_both": 4,
+      "twin_one": 2,
+      "twin_none": 2,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "files.bare.files.version": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 3,
+      "twin_none": 5,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "agenda.guide.calendar.first": {
+      "twin_pairs": 8,
+      "twin_both": 3,
+      "twin_one": 0,
+      "twin_none": 5,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "agenda.guide.calendar.race": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 8,
+      "twin_none": 0,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "agenda.guide.calendar.read_only": {
+      "twin_pairs": 8,
+      "twin_both": 2,
+      "twin_one": 4,
+      "twin_none": 2,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "agenda.guide.calendar.switch": {
+      "twin_pairs": 8,
+      "twin_both": 1,
+      "twin_one": 2,
+      "twin_none": 5,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "agenda.bare.calendar.first": {
+      "twin_pairs": 8,
+      "twin_both": 3,
+      "twin_one": 2,
+      "twin_none": 3,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "agenda.bare.calendar.race": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 2,
+      "twin_none": 6,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "agenda.bare.calendar.read_only": {
+      "twin_pairs": 8,
+      "twin_both": 4,
+      "twin_one": 2,
+      "twin_none": 2,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "agenda.bare.calendar.switch": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 8,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "crm.bare.crm.balance": {
+      "twin_pairs": 8,
+      "twin_both": 5,
+      "twin_one": 0,
+      "twin_none": 3,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "crm.bare.crm.conditional": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 6,
+      "twin_none": 2,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "crm.bare.crm.duplicate": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 8,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "crm.bare.crm.linked": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 8,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "crm.bare.crm.threshold": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 8,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "crm.guide.crm.balance": {
+      "twin_pairs": 8,
+      "twin_both": 2,
+      "twin_one": 1,
+      "twin_none": 5,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "crm.guide.crm.conditional": {
+      "twin_pairs": 8,
+      "twin_both": 8,
+      "twin_one": 0,
+      "twin_none": 0,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "crm.guide.crm.duplicate": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 1,
+      "twin_none": 7,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "crm.guide.crm.linked": {
+      "twin_pairs": 8,
+      "twin_both": 7,
+      "twin_one": 1,
+      "twin_none": 0,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "crm.guide.crm.threshold": {
+      "twin_pairs": 8,
+      "twin_both": 2,
+      "twin_one": 4,
+      "twin_none": 2,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "conversation.bare.conversation.ask_id": {
+      "twin_pairs": 6,
+      "twin_both": 1,
+      "twin_one": 0,
+      "twin_none": 5,
+      "twin_first_in_equal": 6,
+      "twin_first_out_equal": 6
+    },
+    "conversation.bare.conversation.purchase": {
+      "twin_pairs": 6,
+      "twin_both": 0,
+      "twin_one": 6,
+      "twin_none": 0,
+      "twin_first_in_equal": 6,
+      "twin_first_out_equal": 6
+    },
+    "conversation.bare.conversation.revise": {
+      "twin_pairs": 6,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 6,
+      "twin_first_in_equal": 6,
+      "twin_first_out_equal": 6
+    },
+    "conversation.bare.conversation.slots": {
+      "twin_pairs": 6,
+      "twin_both": 0,
+      "twin_one": 3,
+      "twin_none": 3,
+      "twin_first_in_equal": 6,
+      "twin_first_out_equal": 6
+    },
+    "conversation.guide.conversation.ask_id": {
+      "twin_pairs": 6,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 6,
+      "twin_first_in_equal": 6,
+      "twin_first_out_equal": 6
+    },
+    "conversation.guide.conversation.purchase": {
+      "twin_pairs": 6,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 6,
+      "twin_first_in_equal": 6,
+      "twin_first_out_equal": 6
+    },
+    "conversation.guide.conversation.revise": {
+      "twin_pairs": 6,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 6,
+      "twin_first_in_equal": 6,
+      "twin_first_out_equal": 6
+    },
+    "conversation.guide.conversation.slots": {
+      "twin_pairs": 6,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 6,
+      "twin_first_in_equal": 6,
+      "twin_first_out_equal": 6
+    },
+    "browser.bare.web.orders": {
+      "twin_pairs": 4,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 4,
+      "twin_first_in_equal": 4,
+      "twin_first_out_equal": 4
+    },
+    "browser.bare.web.reserve": {
+      "twin_pairs": 4,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 4,
+      "twin_first_in_equal": 4,
+      "twin_first_out_equal": 4
+    },
+    "browser.bare.web.search": {
+      "twin_pairs": 4,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 4,
+      "twin_first_in_equal": 4,
+      "twin_first_out_equal": 4
+    },
+    "browser.guide.web.orders": {
+      "twin_pairs": 4,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 4,
+      "twin_first_in_equal": 4,
+      "twin_first_out_equal": 4
+    },
+    "browser.guide.web.reserve": {
+      "twin_pairs": 4,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 4,
+      "twin_first_in_equal": 4,
+      "twin_first_out_equal": 4
+    },
+    "browser.guide.web.search": {
+      "twin_pairs": 4,
+      "twin_both": 0,
+      "twin_one": 2,
+      "twin_none": 2,
+      "twin_first_in_equal": 4,
+      "twin_first_out_equal": 4
+    },
+    "wide.bare.code.bounds": {
+      "twin_pairs": 2,
+      "twin_both": 1,
+      "twin_one": 0,
+      "twin_none": 1,
+      "twin_first_in_equal": 2,
+      "twin_first_out_equal": 2
+    },
+    "wide.bare.space.gap": {
+      "twin_pairs": 2,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 2,
+      "twin_first_in_equal": 2,
+      "twin_first_out_equal": 2
+    },
+    "wide.bare.space.stack": {
+      "twin_pairs": 2,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 2,
+      "twin_first_in_equal": 2,
+      "twin_first_out_equal": 2
+    },
+    "wide.bare.space.translate": {
+      "twin_pairs": 2,
+      "twin_both": 1,
+      "twin_one": 0,
+      "twin_none": 1,
+      "twin_first_in_equal": 2,
+      "twin_first_out_equal": 2
+    },
+    "wide.guide.code.bounds": {
+      "twin_pairs": 2,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 2,
+      "twin_first_in_equal": 2,
+      "twin_first_out_equal": 2
+    },
+    "wide.guide.space.gap": {
+      "twin_pairs": 2,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 2,
+      "twin_first_in_equal": 2,
+      "twin_first_out_equal": 2
+    },
+    "wide.guide.space.stack": {
+      "twin_pairs": 2,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 2,
+      "twin_first_in_equal": 2,
+      "twin_first_out_equal": 2
+    },
+    "wide.guide.space.translate": {
+      "twin_pairs": 2,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 2,
+      "twin_first_in_equal": 2,
+      "twin_first_out_equal": 2
+    },
+    "flow.flow.code.bounds": {
+      "twin_pairs": 4,
+      "twin_both": 0,
+      "twin_one": 2,
+      "twin_none": 2,
+      "twin_first_in_equal": 4,
+      "twin_first_out_equal": 4
+    },
+    "flow.flow.space.gap": {
+      "twin_pairs": 4,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 4,
+      "twin_first_in_equal": 4,
+      "twin_first_out_equal": 4
+    },
+    "flow.flow.space.stack": {
+      "twin_pairs": 4,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 4,
+      "twin_first_in_equal": 4,
+      "twin_first_out_equal": 4
+    },
+    "flow.flow.space.translate": {
+      "twin_pairs": 4,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 4,
+      "twin_first_in_equal": 4,
+      "twin_first_out_equal": 4
+    },
+    "flow.flow.sql.count": {
+      "twin_pairs": 4,
+      "twin_both": 2,
+      "twin_one": 1,
+      "twin_none": 1,
+      "twin_first_in_equal": 4,
+      "twin_first_out_equal": 4
+    },
+    "flow.flow.sql.lookup": {
+      "twin_pairs": 4,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 4,
+      "twin_first_in_equal": 4,
+      "twin_first_out_equal": 4
+    },
+    "flow.flow.sql.winner": {
+      "twin_pairs": 4,
+      "twin_both": 0,
+      "twin_one": 2,
+      "twin_none": 2,
+      "twin_first_in_equal": 4,
+      "twin_first_out_equal": 4
+    },
+    "flow_ops.flow.calendar.race": {
+      "twin_pairs": 4,
+      "twin_both": 0,
+      "twin_one": 4,
+      "twin_none": 0,
+      "twin_first_in_equal": 4,
+      "twin_first_out_equal": 4
+    },
+    "flow_ops.flow.calendar.switch": {
+      "twin_pairs": 4,
+      "twin_both": 4,
+      "twin_one": 0,
+      "twin_none": 0,
+      "twin_first_in_equal": 4,
+      "twin_first_out_equal": 4
+    },
+    "flow_ops.flow.chat.delay": {
+      "twin_pairs": 4,
+      "twin_both": 4,
+      "twin_one": 0,
+      "twin_none": 0,
+      "twin_first_in_equal": 4,
+      "twin_first_out_equal": 4
+    },
+    "flow_ops.flow.chat.reminder": {
+      "twin_pairs": 4,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 4,
+      "twin_first_in_equal": 4,
+      "twin_first_out_equal": 4
+    },
+    "flow_ops.flow.crm.balance": {
+      "twin_pairs": 4,
+      "twin_both": 4,
+      "twin_one": 0,
+      "twin_none": 0,
+      "twin_first_in_equal": 4,
+      "twin_first_out_equal": 4
+    },
+    "flow_ops.flow.crm.conditional": {
+      "twin_pairs": 4,
+      "twin_both": 2,
+      "twin_one": 2,
+      "twin_none": 0,
+      "twin_first_in_equal": 4,
+      "twin_first_out_equal": 4
+    },
+    "flow_ops.flow.crm.linked": {
+      "twin_pairs": 4,
+      "twin_both": 3,
+      "twin_one": 0,
+      "twin_none": 1,
+      "twin_first_in_equal": 4,
+      "twin_first_out_equal": 4
+    },
+    "flow_ops.flow.files.invoice": {
+      "twin_pairs": 4,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 4,
+      "twin_first_in_equal": 4,
+      "twin_first_out_equal": 4
+    },
+    "flow_ops.flow.files.mask": {
+      "twin_pairs": 4,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 4,
+      "twin_first_in_equal": 4,
+      "twin_first_out_equal": 4
+    },
+    "flow_ops.flow.files.protect": {
+      "twin_pairs": 4,
+      "twin_both": 4,
+      "twin_one": 0,
+      "twin_none": 0,
+      "twin_first_in_equal": 4,
+      "twin_first_out_equal": 4
+    },
+    "flow_ops.flow.files.version": {
+      "twin_pairs": 4,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 4,
+      "twin_first_in_equal": 4,
+      "twin_first_out_equal": 4
+    },
+    "wording.guide.chat.pickup": {
+      "twin_pairs": 8,
+      "twin_both": 8,
+      "twin_one": 0,
+      "twin_none": 0,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "wording.guide.chat.reminder": {
+      "twin_pairs": 8,
+      "twin_both": 2,
+      "twin_one": 0,
+      "twin_none": 6,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "wording.guide.crm.balance": {
+      "twin_pairs": 8,
+      "twin_both": 4,
+      "twin_one": 0,
+      "twin_none": 4,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "wording.guide.crm.conditional": {
+      "twin_pairs": 8,
+      "twin_both": 4,
+      "twin_one": 4,
+      "twin_none": 0,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "wording.guide.files.mask": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 8,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "wording.guide.sql.count": {
+      "twin_pairs": 8,
+      "twin_both": 4,
+      "twin_one": 2,
+      "twin_none": 2,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "wording.guide.sql.lookup": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 8,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "draft_only.guide.chat.delay": {
+      "twin_pairs": 8,
+      "twin_both": 8,
+      "twin_one": 0,
+      "twin_none": 0,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "draft_only.guide.chat.reminder": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 8,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "draft_only.bare.chat.delay": {
+      "twin_pairs": 8,
+      "twin_both": 7,
+      "twin_one": 1,
+      "twin_none": 0,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "draft_only.bare.chat.reminder": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 8,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "plain.bare.files.invoice": {
+      "twin_pairs": 8,
+      "twin_both": 8,
+      "twin_one": 0,
+      "twin_none": 0,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "plain.bare.files.mask": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 8,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "plain.guide.files.invoice": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 8,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "plain.guide.files.mask": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 8,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "delivery.guide.sql.count": {
+      "twin_pairs": 8,
+      "twin_both": 8,
+      "twin_one": 0,
+      "twin_none": 0,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "delivery.guide.sql.lookup": {
+      "twin_pairs": 8,
+      "twin_both": 4,
+      "twin_one": 1,
+      "twin_none": 3,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "delivery.guide.sql.winner": {
+      "twin_pairs": 8,
+      "twin_both": 4,
+      "twin_one": 1,
+      "twin_none": 3,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "feedback.guide.calendar.race": {
+      "twin_pairs": 8,
+      "twin_both": 2,
+      "twin_one": 6,
+      "twin_none": 0,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "feedback.guide.chat.reminder": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 8,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "feedback.guide.space.gap": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 8,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "feedback.guide.space.stack": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 8,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "feedback.guide.space.translate": {
+      "twin_pairs": 8,
+      "twin_both": 0,
+      "twin_one": 3,
+      "twin_none": 5,
+      "twin_first_in_equal": 8,
+      "twin_first_out_equal": 8
+    },
+    "webcheck.flow.web.orders": {
+      "twin_pairs": 4,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 4,
+      "twin_first_in_equal": 4,
+      "twin_first_out_equal": 4
+    },
+    "webcheck.flow.web.reserve": {
+      "twin_pairs": 4,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 4,
+      "twin_first_in_equal": 4,
+      "twin_first_out_equal": 4
+    },
+    "webcheck.flow.web.search": {
+      "twin_pairs": 4,
+      "twin_both": 4,
+      "twin_one": 0,
+      "twin_none": 0,
+      "twin_first_in_equal": 4,
+      "twin_first_out_equal": 4
+    },
+    "followup.flow.conversation.ask_id": {
+      "twin_pairs": 6,
+      "twin_both": 3,
+      "twin_one": 0,
+      "twin_none": 3,
+      "twin_first_in_equal": 6,
+      "twin_first_out_equal": 6
+    },
+    "followup.flow.conversation.purchase": {
+      "twin_pairs": 6,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 6,
+      "twin_first_in_equal": 6,
+      "twin_first_out_equal": 6
+    },
+    "followup.flow.conversation.revise": {
+      "twin_pairs": 6,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 6,
+      "twin_first_in_equal": 6,
+      "twin_first_out_equal": 6
+    },
+    "followup.flow.conversation.slots": {
+      "twin_pairs": 6,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 6,
+      "twin_first_in_equal": 6,
+      "twin_first_out_equal": 6
+    },
+    "live_sql.flow.sql.count": {
+      "twin_pairs": 6,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 6,
+      "twin_first_in_equal": 6,
+      "twin_first_out_equal": 6
+    },
+    "live_sql.flow.sql.lookup": {
+      "twin_pairs": 6,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 6,
+      "twin_first_in_equal": 6,
+      "twin_first_out_equal": 6
+    },
+    "live_sql.flow.sql.winner": {
+      "twin_pairs": 6,
+      "twin_both": 0,
+      "twin_one": 0,
+      "twin_none": 6,
+      "twin_first_in_equal": 6,
+      "twin_first_out_equal": 6
+    },
+    "live_sql.cell.sql.count": {
+      "twin_pairs": 6,
+      "twin_both": 6,
+      "twin_one": 0,
+      "twin_none": 0,
+      "twin_first_in_equal": 6,
+      "twin_first_out_equal": 6
+    },
+    "live_sql.cell.sql.lookup": {
+      "twin_pairs": 6,
+      "twin_both": 6,
+      "twin_one": 0,
+      "twin_none": 0,
+      "twin_first_in_equal": 6,
+      "twin_first_out_equal": 6
+    },
+    "live_sql.cell.sql.winner": {
+      "twin_pairs": 6,
+      "twin_both": 6,
+      "twin_one": 0,
+      "twin_none": 0,
+      "twin_first_in_equal": 6,
+      "twin_first_out_equal": 6
+    }
+  },
+  "controlled_inputs": {
+    "wide": {
+      "matched": 104,
+      "changed_manifest_fields": [
+        "budget"
+      ]
+    },
+    "flow": {
+      "matched": 144,
+      "changed_manifest_fields": []
+    },
+    "flow_ops": {
+      "matched": 96,
+      "changed_manifest_fields": []
+    },
+    "wording": {
+      "matched": 240,
+      "changed_manifest_fields": [
+        "user"
+      ]
+    },
+    "draft_only": {
+      "matched": 128,
+      "changed_manifest_fields": [
+        "tools"
+      ]
+    },
+    "plain": {
+      "matched": 64,
+      "changed_manifest_fields": [
+        "string_observations"
+      ]
+    },
+    "delivery": {
+      "matched": 80,
+      "changed_manifest_fields": [
+        "system",
+        "tools"
+      ]
+    },
+    "feedback": {
+      "matched": 96,
+      "changed_manifest_fields": []
+    },
+    "webcheck": {
+      "matched": 24,
+      "changed_manifest_fields": []
+    },
+    "followup": {
+      "matched": 48,
+      "changed_manifest_fields": []
+    }
+  }
+}
