@@ -1,81 +1,50 @@
-# Periodic. Общий закон для всех чётных периодов от 4
+# Counting distinct rounding functions
 
-[Главная теорема](GeneralLaw.lean) · [Все доказательства одним файлом](single/PeriodicAll.lean) · [Журнал проверки](verification.txt)
+[Worked example](../README.md) · [Main theorem](GeneralLaw.lean) · [Combined Lean source](single/PeriodicAll.lean) · [Verification log](verification.txt) · [Russian notes](README.ru.md)
 
-**Что доказано.** Возьмём сколько угодно последовательных двоичных округлений. На каждом шаге можно по-своему задать, куда округлять ровно посередине. Для любого фиксированного чётного периода от 4 число разных получающихся функций после нормировки приближается к прямой сверху. Расстояние до прямой положительно и строго уменьшается на каждом шаге. Его ведущий член и скорость убывания определены точно.
+Each step divides an integer by two. Even inputs $2j$ map to $j$. For an odd input $2j+1$, the bit at index $j\bmod q$ of a table selects either $j$ or $j+1$. Every step has its own table. A table may have a smaller fundamental period dividing $q$.
 
-## Что считаем
+Let $N(q,k)$ count the distinct functions from integers to integers that can be expressed in $k$ steps. Two programs represent the same function if they agree on **every integer**, including negative inputs. At $q=4$, six steps give 16,777,216 programs and 185,408 distinct functions.
 
-Один шаг округляет целое число после деления на 2. Для входа $2j$ ответ равен $j$. Для $2j+1$ выбираем между $j$ и $j+1$ по значению бита в позиции $j\bmod q$. У каждого шага своя таблица. Её минимальный период может быть любым делителем $q$. Правила действуют и на отрицательных целых. Между шагами нет дополнительных слагаемых.
+## The general law
 
-Пусть $N(q,k)$ обозначает число различных функций $\mathbb Z\to\mathbb Z$, которые дают цепочки длины $k$. Функции считаются одинаковыми, если они совпадают на **всех** целых входах. Это определение реализовано через `Nat.card` в [Normalize.lean](Normalize.lean). Конечность множества доказана в `Periodic.outputs_finite`. Равенство его мощности комбинаторному подсчёту доказано в `Periodic.Counting.count_outputs`.
-
-## Точная формулировка
-
-Для каждого чётного $q\ge 4$ положим $R=2^{q/2}$ и $u_k=N(q,k)/R^k$. Существуют рациональные $A,D$ и вещественные $C,\theta,K,\rho$ с $A>0$, $C>0$, $K\ge0$, $0<\theta<\rho<1$. Они могут зависеть от $q$. Для **всех** $k\ge0$ выполнены
+For any fixed even $q\ge 4$, set $R=2^{q/2}$ and $u_k=N(q,k)/R^k$. There are rational numbers $A,D$ and real numbers $C,\theta,K,\rho$ with $A>0$, $C>0$, $K\ge0$ and $0<\theta<\rho<1$ such that for every $k\ge0$,
 
 $$
 \left|u_k-(Ak+D+C\rho^k)\right|\le K\theta^k,
 \qquad u_{k+2}-2u_{k+1}+u_k>0.
 $$
 
-Для отклонения $e_k=u_k-(Ak+D)$ одновременно верны $0<e_{k+1}<e_k$ и $e_k/\rho^k\to C$. В частности, строго положительный ведущий член $C\rho^k$ нельзя убрать из оценки с меньшей скоростью $\theta$. Сами коэффициенты однозначно восстанавливаются из пределов $u_{k+1}-u_k\to A$, $u_k-Ak\to D$, $e_k/\rho^k\to C$.
+The gap $e_k=u_k-(Ak+D)$ stays positive and strictly decreases. Its leading term is $C\rho^k$. In particular, $e_k/\rho^k$ tends to $C$.
 
-### Откуда берётся скорость
+## Where the rate comes from
 
-Пусть $r_j=2^j\bmod q$. Скорость равна $\rho=1/z$, где $z$ — единственный корень на $(1,2)$ уравнения
-
-$$
-F_q(z)=\sum_{j=0}^{\infty}
-\frac{\min(r_j,q-r_j)\,z^{j+1}}{2\cdot4^j}=1.
-$$
-
-В [RationalF.lean](RationalF.lean) доказано, что достаточно не более $q$ слагаемых. Остатки повторяются после начального участка длины $a$ с периодом $b>0$, где $a+b\le q$. Для $1\le z\le 2$ складываем первые $a$ членов и прибавляем сумму следующих $b$ членов, делённую на $1-(z/4)^b$.
-
-Для примера при $q=4$ остатки идут в порядке $1,2,0,0,\ldots$. Получаем $z/2+z^2/4=1$ и $\rho=(1+\sqrt5)/4\approx0{,}809017$. Значит, при больших $k$ от предыдущего отклонения остаётся примерно 81 %. Это иллюстрация подстановкой в формулу. Проверенная в Lean теорема охватывает все чётные периоды от 4 без таблицы частных случаев.
-
-### Три способа получить одно и то же число
-
-Два независимых маршрута начинают в разных остатках $x,y$. Каждый на каждом шаге переходит из $s$ в $(2s+b)\bmod q$ по своему независимому равновероятному биту $b$. Пусть $S_k(x,y)$ — вероятность, что они ни разу не совпали с момента старта по шаг $k$ включительно. В [Survival.lean](Survival.lean) эта вероятность задана точной рекурсией по четырём парам битов.
-
-При $k\to\infty$ все три отношения имеют один предел $\rho$ для любой такой пары. Здесь $\Delta^2u_k=u_{k+2}-2u_{k+1}+u_k$.
+Write $r_j=2^j\bmod q$. The rate is $\rho=1/z$, where $z$ is the unique solution in $(1,2)$ of
 
 $$
-\frac{e_{k+1}}{e_k}\longrightarrow\rho,
-\qquad
-\frac{\Delta^2u_{k+1}}{\Delta^2u_k}\longrightarrow\rho,
-\qquad
-\frac{S_{k+1}(x,y)}{S_k(x,y)}\longrightarrow\rho.
+\sum_{j=0}^{\infty}
+\frac{\min(r_j,q-r_j)\,z^{j+1}}{2\cdot 4^j}=1.
 $$
 
-## Как устроено доказательство
+[RationalF.lean](RationalF.lean) reduces the sum to a finite prefix and a repeating tail. For example, with $q=4$ the residues are $1,2,0,0,\ldots$. The equation reduces to $z/2+z^2/4=1$, giving $\rho=(1+\sqrt{5})/4$.
 
-1. [Periodic](Periodic.lean), [Defs](Defs.lean) и [Counting](Counting.lean) связывают функции на целых числах с таблицами достижимых битовых маршрутов.
-2. [Trans](Trans.lean), [Block](Block.lean), [Diagonal](Diagonal.lean) и [Normalize](Normalize.lean) задают переходы между множествами незанятых остатков. Их число по ходу движения может только расти или оставаться прежним.
-3. [Low](Low.lean), [Row](Row.lean) и [Curvature](Curvature.lean) выделяют ноль и одно незанятое место. Вторая разность выражается положительной суммой вкладов состояний с двумя и более местами.
-4. [Pair](Pair.lean) строит функцию от расстояния по окружности остатков и доказывает уравнение для её изменения за один шаг. [Energy](Energy.lean) суммирует эту функцию по упорядоченным парам. На уровне двух мест сумма после масштабирования сохраняется. На больших уровнях возможное столкновение даёт строгую потерю.
-5. [Reach](Reach.lean) строит путь от каждой пары к одной общей паре. [Collision](Collision.lean) исключает замкнутое семейство больших состояний, в котором столкновения невозможны. [Extinction](Extinction.lean) доказывает убывание их вклада.
-6. [Mixing](Mixing.lean) и [Asymptotic](Asymptotic.lean) дают ведущий член второй разности и геометрическую оценку остатка. [Tail](Tail.lean) восстанавливает исходную последовательность, в том числе рациональность $A,D$, через двукратное суммирование хвостов.
-7. [Limits](Limits.lean), [Ratio](Ratio.lean), [Survival](Survival.lean) и [GeneralLaw](GeneralLaw.lean) устанавливают пределы и объединяют выводы в теореме `Periodic.general_law`.
+The same rate describes two independent walks that start at distinct residues. Each walk updates $s$ to $(2s+b)\bmod q$ using a fresh fair bit $b$. The ratio of successive probabilities that the walks have never met tends to $\rho$. So do the ratios of successive gaps and successive second differences.
 
-## Как перепроверить
+## Reading the proof
 
-Нужны Lean 4.22.0 и Mathlib v4.22.0. Их версии указаны в `lean-toolchain` и `lakefile.toml`. Если установлен Elan, команды из корня распакованного проекта подготовят зависимости и запустят проверку. Загрузка Mathlib может потребовать несколько гигабайт.
+1. [Counting](Counting.lean) and [Normalize](Normalize.lean) connect functions on all integers to finite counts.
+2. [Pair](Pair.lean), [Energy](Energy.lean) and [Collision](Collision.lean) describe pairs of residues and the loss from collisions.
+3. [Mixing](Mixing.lean), [Asymptotic](Asymptotic.lean) and [Tail](Tail.lean) give the leading term and the error bound.
+4. [Ratio](Ratio.lean), [Survival](Survival.lean) and [GeneralLaw](GeneralLaw.lean) establish the limits and combine the conclusions.
 
-```bash
+## Checking the proof
+
+The project pins Lean 4.22.0 and Mathlib v4.22.0. With Elan installed, run the following from this directory. Downloading dependencies can take several GB.
+
+~~~sh
 lake update
 lake exe cache get
 lake env bash verify.sh
-```
+~~~
 
-В готовой среде Lean 4.22.0 с доступной в `LEAN_PATH` Mathlib v4.22.0 достаточно `bash verify.sh`. Именно так получен [журнал](verification.txt). Скрипт заново собирает модули во временном каталоге с `-DwarningAsError=true`, затем проверяет весь текст одним файлом с `--trust=0`. Для отдельной проверки только объединённого файла в подготовленном проекте можно выполнить
-
-```bash
-lake env lean --trust=0 -DwarningAsError=true single/PeriodicAll.lean
-```
-
-Модульная и объединённая версии содержат одни и те же определения. Используйте в своём проекте одну из них. Отдельное скачивание зависимостей через Lake в рамках этой проверки не тестировалось.
-
-Команда `#print axioms Periodic.general_law` выводит только `propext`, `Classical.choice`, `Quot.sound`. В доказательстве нет незакрытых целей или добавленных аксиом. Главная теорема имеет две гипотезы о натуральном $q$ — $4\le q$ и чётность. Для нечётных периодов и $q=2$ она выводов не даёт.
-
-Формальная проверка подтверждает утверждение для описанной модели округления. Она не устанавливает научный приоритет, применимость к произвольным вычислениям с плавающей точкой или скорость конкретного движка.
+The [archived verification](verification.txt) used an existing Lean and Mathlib environment. The script checks the modules and the combined file. The main theorem assumes that $q$ is even and at least four. It makes no claim about $q=2$ or odd periods. The repository's Python checks verify archived hashes and finite counts separately from the Lean build.

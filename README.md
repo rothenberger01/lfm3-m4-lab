@@ -1,8 +1,8 @@
 # LFM3 on a 16 GB Mac mini M4
 
-[По-русски](README.ru.md) · [Four-mode benchmark](comparison/) · [Tool calls](benchmarks/) · [Long context](benchmarks/context.md) · [Agent evaluations](agents/) · [Lean proofs](rounding/)
+[Four-mode benchmark](comparison/) · [Tool calls](benchmarks/) · [Long context](benchmarks/context.md) · [Agent evaluations](agents/) · [Lean proofs](rounding/) · [Russian version](README.ru.md)
 
-**The same function calls took 399 ms in TASOR, 663 ms in stock DFlash2 and 1,945 ms in MLX-LM.** We gave LFM3-1.7B four prompts about shipments, orders and inventory. All four setups generated the same 2,420 token IDs across four rounds. Every call had the expected arguments.
+**TASOR generated the same function calls in 399 ms per request on average, compared with 663 ms for stock DFlash2 and 1,945 ms for MLX-LM.** We gave LFM3-1.7B four prompts about shipments, orders and inventory. Across four rounds, all four setups produced identical output sequences totaling 2,420 token IDs per setup. Every call had the expected arguments.
 
 ![Decode in tokens/s on prose, code and calls. MLX-LM 85.8, 85.5, 85.8. Plain llama.cpp 74.1, 72.7, 73.3. With DFlash2 55.0, 98.2, 333.4. TASOR 176.6, 233.0, 719.3.](benchmarks/figures/comparison.png)
 

@@ -1,6 +1,6 @@
 # When do two rounding programs agree on every integer?
 
-[Project](../README.md) · [General theorem](periodic/GeneralLaw.lean#L32) · [Detailed notes in Russian](periodic/README.md)
+[Project](../README.md) · [General theorem](periodic/GeneralLaw.lean#L32) · [Proof guide](periodic/README.md) · [Russian notes](periodic/README.ru.md)
 
 While working on numerical agreement in a 4-bit inference engine, we asked a simpler mathematical question. Can a step in a sequence of roundings be removed without changing the answer **for any integer input**?
 

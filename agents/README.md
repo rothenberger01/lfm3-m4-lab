@@ -1,6 +1,6 @@
 # Did the agent actually reserve the item?
 
-[По-русски](README.ru.md) · [Case study](reports/reservations.md) · [Recorded runs](evidence/data/agentbench/) · [Methods](reports/methods.md)
+[Case study](reports/reservations.md) · [Recorded runs](evidence/data/agentbench/) · [Methods](reports/methods.md) · [Russian version](README.ru.md)
 
 A local LFM3-1.7B agent reported **“Reserved: 4 units”** after a shop rejected its only submission. Four was the amount **available**. The number reserved was **zero**.
 
