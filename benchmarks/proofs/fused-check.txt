@@ -1,0 +1,7 @@
+Lean (version 4.22.0, arm64-apple-darwin23.6.0, commit ba2cbbf09d4978f416e0ebd1fceeebc2c4138c05, Release)
+33c3f84d8921261055a3cb2ed0b64a788769ac7425214a1bc9c10a87474fdf65  scripts/context/Fused.lean
+'Fused.power' depends on axioms: [propext, Quot.sound]
+'Fused.product' depends on axioms: [propext, Quot.sound]
+'Fused.spacing' depends on axioms: [propext, Quot.sound]
+'Fused.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fused.binary32' does not depend on any axioms

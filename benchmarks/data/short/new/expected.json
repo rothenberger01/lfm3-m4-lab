@@ -1,0 +1,1757 @@
+{
+  "slots_new_ru_00": [
+    [
+      "truck_eta",
+      {
+        "truck": "P80",
+        "depot": "NE71"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "G57",
+        "depot": "UY54"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "M78",
+        "depot": "PQ93"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "T36",
+        "depot": "MS77"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "W64",
+        "depot": "LJ77"
+      }
+    ]
+  ],
+  "slots_new_ru_01": [
+    [
+      "truck_eta",
+      {
+        "truck": "F21",
+        "depot": "HQ95"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "X48",
+        "depot": "DR46"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "R20",
+        "depot": "YM60"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "J14",
+        "depot": "ZP46"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "C43",
+        "depot": "TM75"
+      }
+    ]
+  ],
+  "slots_new_ru_02": [
+    [
+      "truck_eta",
+      {
+        "truck": "K57",
+        "depot": "KW77"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "E60",
+        "depot": "JM35"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "T47",
+        "depot": "RF56"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "Z96",
+        "depot": "QX51"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "K48",
+        "depot": "PE79"
+      }
+    ]
+  ],
+  "slots_new_ru_03": [
+    [
+      "truck_eta",
+      {
+        "truck": "B59",
+        "depot": "KI64"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "Y23",
+        "depot": "RY46"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "R75",
+        "depot": "MF51"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "E77",
+        "depot": "RL84"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "Y14",
+        "depot": "AK55"
+      }
+    ]
+  ],
+  "slots_new_ru_04": [
+    [
+      "truck_eta",
+      {
+        "truck": "D44",
+        "depot": "CJ29"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "J40",
+        "depot": "DT71"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "X97",
+        "depot": "KP44"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "C26",
+        "depot": "VZ21"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "W41",
+        "depot": "JO44"
+      }
+    ]
+  ],
+  "slots_new_ru_05": [
+    [
+      "truck_eta",
+      {
+        "truck": "B36",
+        "depot": "FR40"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "B40",
+        "depot": "KS87"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "D74",
+        "depot": "PA35"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "L36",
+        "depot": "HX68"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "D68",
+        "depot": "DK81"
+      }
+    ]
+  ],
+  "slots_new_ru_06": [
+    [
+      "truck_eta",
+      {
+        "truck": "T87",
+        "depot": "KY35"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "E91",
+        "depot": "TE84"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "A43",
+        "depot": "PV49"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "F97",
+        "depot": "CU68"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "Q48",
+        "depot": "YQ60"
+      }
+    ]
+  ],
+  "slots_new_ru_07": [
+    [
+      "truck_eta",
+      {
+        "truck": "L37",
+        "depot": "UC53"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "D54",
+        "depot": "PN44"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "V33",
+        "depot": "PK66"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "S53",
+        "depot": "YQ96"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "B88",
+        "depot": "DM30"
+      }
+    ]
+  ],
+  "slots_new_ru_08": [
+    [
+      "truck_eta",
+      {
+        "truck": "R47",
+        "depot": "OL58"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "C24",
+        "depot": "VV42"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "Z24",
+        "depot": "IO70"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "A69",
+        "depot": "DP80"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "A14",
+        "depot": "EO68"
+      }
+    ]
+  ],
+  "slots_new_ru_09": [
+    [
+      "truck_eta",
+      {
+        "truck": "J54",
+        "depot": "JM41"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "W52",
+        "depot": "FZ34"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "F42",
+        "depot": "UO34"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "H56",
+        "depot": "RN17"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "L48",
+        "depot": "BO77"
+      }
+    ]
+  ],
+  "slots_new_ru_10": [
+    [
+      "truck_eta",
+      {
+        "truck": "Q75",
+        "depot": "UN49"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "K26",
+        "depot": "UZ83"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "O60",
+        "depot": "QR55"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "B83",
+        "depot": "JJ59"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "J94",
+        "depot": "CO84"
+      }
+    ]
+  ],
+  "slots_new_ru_11": [
+    [
+      "truck_eta",
+      {
+        "truck": "J85",
+        "depot": "AH60"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "V90",
+        "depot": "CX47"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "S16",
+        "depot": "GC96"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "Y11",
+        "depot": "RI30"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "G98",
+        "depot": "XB12"
+      }
+    ]
+  ],
+  "slots_new_ru_12": [
+    [
+      "truck_eta",
+      {
+        "truck": "C53",
+        "depot": "CY15"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "H92",
+        "depot": "AJ98"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "I24",
+        "depot": "GT23"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "N84",
+        "depot": "ZN82"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "N19",
+        "depot": "UF10"
+      }
+    ]
+  ],
+  "slots_new_ru_13": [
+    [
+      "truck_eta",
+      {
+        "truck": "P40",
+        "depot": "BX91"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "B12",
+        "depot": "NP68"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "T57",
+        "depot": "AV22"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "X47",
+        "depot": "TV83"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "T58",
+        "depot": "SX67"
+      }
+    ]
+  ],
+  "slots_new_ru_14": [
+    [
+      "truck_eta",
+      {
+        "truck": "O95",
+        "depot": "GO20"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "B34",
+        "depot": "MR46"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "O44",
+        "depot": "KT69"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "B25",
+        "depot": "KQ19"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "N90",
+        "depot": "QA25"
+      }
+    ]
+  ],
+  "slots_new_ru_15": [
+    [
+      "truck_eta",
+      {
+        "truck": "I91",
+        "depot": "TB66"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "J32",
+        "depot": "CL12"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "U18",
+        "depot": "FQ21"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "J19",
+        "depot": "LB34"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "D94",
+        "depot": "MW35"
+      }
+    ]
+  ],
+  "slots_same_order_00": [
+    [
+      "check_order",
+      {
+        "order": "D46",
+        "site": "FZ77"
+      }
+    ],
+    [
+      "check_order",
+      {
+        "order": "C95",
+        "site": "ST42"
+      }
+    ],
+    [
+      "check_order",
+      {
+        "order": "S40",
+        "site": "KZ66"
+      }
+    ],
+    [
+      "check_order",
+      {
+        "order": "A72",
+        "site": "LB57"
+      }
+    ]
+  ],
+  "slots_same_order_01": [
+    [
+      "part_info",
+      {
+        "part": "N65",
+        "batch": "BG80"
+      }
+    ],
+    [
+      "part_info",
+      {
+        "part": "M86",
+        "batch": "MD66"
+      }
+    ],
+    [
+      "part_info",
+      {
+        "part": "Z10",
+        "batch": "ZR92"
+      }
+    ],
+    [
+      "part_info",
+      {
+        "part": "F60",
+        "batch": "PC63"
+      }
+    ],
+    [
+      "part_info",
+      {
+        "part": "P25",
+        "batch": "QD40"
+      }
+    ],
+    [
+      "part_info",
+      {
+        "part": "X85",
+        "batch": "QW89"
+      }
+    ]
+  ],
+  "slots_same_order_02": [
+    [
+      "parcel_status",
+      {
+        "parcel": "D89",
+        "hub": "RO70"
+      }
+    ],
+    [
+      "parcel_status",
+      {
+        "parcel": "E88",
+        "hub": "GP68"
+      }
+    ],
+    [
+      "parcel_status",
+      {
+        "parcel": "H31",
+        "hub": "WJ62"
+      }
+    ],
+    [
+      "parcel_status",
+      {
+        "parcel": "S20",
+        "hub": "YQ30"
+      }
+    ],
+    [
+      "parcel_status",
+      {
+        "parcel": "T22",
+        "hub": "MQ15"
+      }
+    ],
+    [
+      "parcel_status",
+      {
+        "parcel": "L64",
+        "hub": "PU97"
+      }
+    ],
+    [
+      "parcel_status",
+      {
+        "parcel": "G64",
+        "hub": "OA74"
+      }
+    ],
+    [
+      "parcel_status",
+      {
+        "parcel": "I58",
+        "hub": "SF20"
+      }
+    ]
+  ],
+  "slots_same_order_03": [
+    [
+      "spot_lookup",
+      {
+        "position": "L87",
+        "venue": "RL99"
+      }
+    ],
+    [
+      "spot_lookup",
+      {
+        "position": "X84",
+        "venue": "TC39"
+      }
+    ],
+    [
+      "spot_lookup",
+      {
+        "position": "M66",
+        "venue": "SP75"
+      }
+    ],
+    [
+      "spot_lookup",
+      {
+        "position": "I78",
+        "venue": "AN84"
+      }
+    ],
+    [
+      "spot_lookup",
+      {
+        "position": "M26",
+        "venue": "RM86"
+      }
+    ],
+    [
+      "spot_lookup",
+      {
+        "position": "L77",
+        "venue": "LL24"
+      }
+    ],
+    [
+      "spot_lookup",
+      {
+        "position": "H96",
+        "venue": "YC87"
+      }
+    ],
+    [
+      "spot_lookup",
+      {
+        "position": "H91",
+        "venue": "LG10"
+      }
+    ],
+    [
+      "spot_lookup",
+      {
+        "position": "M33",
+        "venue": "KQ60"
+      }
+    ],
+    [
+      "spot_lookup",
+      {
+        "position": "K52",
+        "venue": "AB55"
+      }
+    ],
+    [
+      "spot_lookup",
+      {
+        "position": "C17",
+        "venue": "VO30"
+      }
+    ]
+  ],
+  "slots_same_order_04": [
+    [
+      "check_order",
+      {
+        "order": "O98",
+        "site": "VY64"
+      }
+    ],
+    [
+      "check_order",
+      {
+        "order": "X30",
+        "site": "JY39"
+      }
+    ],
+    [
+      "check_order",
+      {
+        "order": "W22",
+        "site": "DC30"
+      }
+    ],
+    [
+      "check_order",
+      {
+        "order": "P53",
+        "site": "RY82"
+      }
+    ],
+    [
+      "check_order",
+      {
+        "order": "L19",
+        "site": "UC95"
+      }
+    ],
+    [
+      "check_order",
+      {
+        "order": "G31",
+        "site": "VL53"
+      }
+    ]
+  ],
+  "slots_same_order_05": [
+    [
+      "part_info",
+      {
+        "part": "R11",
+        "batch": "FG78"
+      }
+    ],
+    [
+      "part_info",
+      {
+        "part": "Z98",
+        "batch": "TN43"
+      }
+    ],
+    [
+      "part_info",
+      {
+        "part": "A26",
+        "batch": "II10"
+      }
+    ],
+    [
+      "part_info",
+      {
+        "part": "G92",
+        "batch": "TP21"
+      }
+    ],
+    [
+      "part_info",
+      {
+        "part": "L82",
+        "batch": "AA21"
+      }
+    ],
+    [
+      "part_info",
+      {
+        "part": "Q47",
+        "batch": "NQ12"
+      }
+    ],
+    [
+      "part_info",
+      {
+        "part": "C56",
+        "batch": "DK78"
+      }
+    ],
+    [
+      "part_info",
+      {
+        "part": "M11",
+        "batch": "VQ77"
+      }
+    ]
+  ],
+  "slots_same_order_06": [
+    [
+      "parcel_status",
+      {
+        "parcel": "D92",
+        "hub": "SP11"
+      }
+    ],
+    [
+      "parcel_status",
+      {
+        "parcel": "M14",
+        "hub": "YK72"
+      }
+    ],
+    [
+      "parcel_status",
+      {
+        "parcel": "Q55",
+        "hub": "MG39"
+      }
+    ],
+    [
+      "parcel_status",
+      {
+        "parcel": "N20",
+        "hub": "SK76"
+      }
+    ],
+    [
+      "parcel_status",
+      {
+        "parcel": "Q30",
+        "hub": "RI65"
+      }
+    ],
+    [
+      "parcel_status",
+      {
+        "parcel": "T53",
+        "hub": "BE92"
+      }
+    ],
+    [
+      "parcel_status",
+      {
+        "parcel": "Y78",
+        "hub": "NN47"
+      }
+    ],
+    [
+      "parcel_status",
+      {
+        "parcel": "U58",
+        "hub": "LW97"
+      }
+    ],
+    [
+      "parcel_status",
+      {
+        "parcel": "F96",
+        "hub": "EV14"
+      }
+    ],
+    [
+      "parcel_status",
+      {
+        "parcel": "T12",
+        "hub": "YZ91"
+      }
+    ],
+    [
+      "parcel_status",
+      {
+        "parcel": "V97",
+        "hub": "HV51"
+      }
+    ]
+  ],
+  "slots_same_order_07": [
+    [
+      "spot_lookup",
+      {
+        "position": "J67",
+        "venue": "DI45"
+      }
+    ],
+    [
+      "spot_lookup",
+      {
+        "position": "L71",
+        "venue": "WO53"
+      }
+    ],
+    [
+      "spot_lookup",
+      {
+        "position": "O26",
+        "venue": "UQ74"
+      }
+    ],
+    [
+      "spot_lookup",
+      {
+        "position": "Y28",
+        "venue": "KB87"
+      }
+    ]
+  ],
+  "slots_reversed_08": [
+    [
+      "check_order",
+      {
+        "order": "S63",
+        "site": "OZ52"
+      }
+    ],
+    [
+      "check_order",
+      {
+        "order": "H57",
+        "site": "JS64"
+      }
+    ],
+    [
+      "check_order",
+      {
+        "order": "W50",
+        "site": "DN47"
+      }
+    ],
+    [
+      "check_order",
+      {
+        "order": "T97",
+        "site": "EN12"
+      }
+    ],
+    [
+      "check_order",
+      {
+        "order": "W73",
+        "site": "LS71"
+      }
+    ],
+    [
+      "check_order",
+      {
+        "order": "C66",
+        "site": "VU99"
+      }
+    ],
+    [
+      "check_order",
+      {
+        "order": "X43",
+        "site": "KJ30"
+      }
+    ],
+    [
+      "check_order",
+      {
+        "order": "Q18",
+        "site": "WZ22"
+      }
+    ]
+  ],
+  "slots_reversed_09": [
+    [
+      "part_info",
+      {
+        "part": "W15",
+        "batch": "SS18"
+      }
+    ],
+    [
+      "part_info",
+      {
+        "part": "F38",
+        "batch": "WN97"
+      }
+    ],
+    [
+      "part_info",
+      {
+        "part": "C46",
+        "batch": "JB38"
+      }
+    ],
+    [
+      "part_info",
+      {
+        "part": "W72",
+        "batch": "KK54"
+      }
+    ],
+    [
+      "part_info",
+      {
+        "part": "D66",
+        "batch": "AM32"
+      }
+    ],
+    [
+      "part_info",
+      {
+        "part": "X55",
+        "batch": "HE11"
+      }
+    ],
+    [
+      "part_info",
+      {
+        "part": "D21",
+        "batch": "KC60"
+      }
+    ],
+    [
+      "part_info",
+      {
+        "part": "I49",
+        "batch": "XM30"
+      }
+    ],
+    [
+      "part_info",
+      {
+        "part": "N69",
+        "batch": "OB43"
+      }
+    ],
+    [
+      "part_info",
+      {
+        "part": "B62",
+        "batch": "TQ91"
+      }
+    ],
+    [
+      "part_info",
+      {
+        "part": "O23",
+        "batch": "JB52"
+      }
+    ]
+  ],
+  "slots_reversed_10": [
+    [
+      "parcel_status",
+      {
+        "parcel": "K47",
+        "hub": "CT35"
+      }
+    ],
+    [
+      "parcel_status",
+      {
+        "parcel": "H79",
+        "hub": "NQ39"
+      }
+    ],
+    [
+      "parcel_status",
+      {
+        "parcel": "T15",
+        "hub": "RC78"
+      }
+    ],
+    [
+      "parcel_status",
+      {
+        "parcel": "V47",
+        "hub": "XJ66"
+      }
+    ]
+  ],
+  "slots_reversed_11": [
+    [
+      "spot_lookup",
+      {
+        "position": "X60",
+        "venue": "WD26"
+      }
+    ],
+    [
+      "spot_lookup",
+      {
+        "position": "Z45",
+        "venue": "TZ72"
+      }
+    ],
+    [
+      "spot_lookup",
+      {
+        "position": "P95",
+        "venue": "KX63"
+      }
+    ],
+    [
+      "spot_lookup",
+      {
+        "position": "Q56",
+        "venue": "IU84"
+      }
+    ],
+    [
+      "spot_lookup",
+      {
+        "position": "Y17",
+        "venue": "II46"
+      }
+    ],
+    [
+      "spot_lookup",
+      {
+        "position": "N63",
+        "venue": "SX25"
+      }
+    ]
+  ],
+  "slots_reversed_12": [
+    [
+      "check_order",
+      {
+        "order": "G54",
+        "site": "PD80"
+      }
+    ],
+    [
+      "check_order",
+      {
+        "order": "U13",
+        "site": "CA61"
+      }
+    ],
+    [
+      "check_order",
+      {
+        "order": "J93",
+        "site": "CH47"
+      }
+    ],
+    [
+      "check_order",
+      {
+        "order": "L52",
+        "site": "WE20"
+      }
+    ],
+    [
+      "check_order",
+      {
+        "order": "Z77",
+        "site": "FF42"
+      }
+    ],
+    [
+      "check_order",
+      {
+        "order": "W58",
+        "site": "LI99"
+      }
+    ],
+    [
+      "check_order",
+      {
+        "order": "Z66",
+        "site": "BW48"
+      }
+    ],
+    [
+      "check_order",
+      {
+        "order": "Z47",
+        "site": "QO50"
+      }
+    ],
+    [
+      "check_order",
+      {
+        "order": "H25",
+        "site": "ND90"
+      }
+    ],
+    [
+      "check_order",
+      {
+        "order": "P26",
+        "site": "AN26"
+      }
+    ],
+    [
+      "check_order",
+      {
+        "order": "S17",
+        "site": "CA43"
+      }
+    ]
+  ],
+  "slots_reversed_13": [
+    [
+      "part_info",
+      {
+        "part": "O58",
+        "batch": "HX80"
+      }
+    ],
+    [
+      "part_info",
+      {
+        "part": "B10",
+        "batch": "FO22"
+      }
+    ],
+    [
+      "part_info",
+      {
+        "part": "O41",
+        "batch": "FG23"
+      }
+    ],
+    [
+      "part_info",
+      {
+        "part": "F91",
+        "batch": "FT93"
+      }
+    ]
+  ],
+  "slots_reversed_14": [
+    [
+      "parcel_status",
+      {
+        "parcel": "R17",
+        "hub": "NY66"
+      }
+    ],
+    [
+      "parcel_status",
+      {
+        "parcel": "R53",
+        "hub": "SP80"
+      }
+    ],
+    [
+      "parcel_status",
+      {
+        "parcel": "T80",
+        "hub": "UX72"
+      }
+    ],
+    [
+      "parcel_status",
+      {
+        "parcel": "S42",
+        "hub": "KN82"
+      }
+    ],
+    [
+      "parcel_status",
+      {
+        "parcel": "A73",
+        "hub": "PM94"
+      }
+    ],
+    [
+      "parcel_status",
+      {
+        "parcel": "W68",
+        "hub": "RF10"
+      }
+    ]
+  ],
+  "slots_reversed_15": [
+    [
+      "spot_lookup",
+      {
+        "position": "U28",
+        "venue": "FJ62"
+      }
+    ],
+    [
+      "spot_lookup",
+      {
+        "position": "P90",
+        "venue": "CS91"
+      }
+    ],
+    [
+      "spot_lookup",
+      {
+        "position": "U15",
+        "venue": "EG51"
+      }
+    ],
+    [
+      "spot_lookup",
+      {
+        "position": "J82",
+        "venue": "ZK67"
+      }
+    ],
+    [
+      "spot_lookup",
+      {
+        "position": "C15",
+        "venue": "YX47"
+      }
+    ],
+    [
+      "spot_lookup",
+      {
+        "position": "H10",
+        "venue": "AB16"
+      }
+    ],
+    [
+      "spot_lookup",
+      {
+        "position": "X99",
+        "venue": "KI44"
+      }
+    ],
+    [
+      "spot_lookup",
+      {
+        "position": "K40",
+        "venue": "VU51"
+      }
+    ]
+  ],
+  "slots_triples_00": [
+    [
+      "check_stock",
+      {
+        "product": "Z90",
+        "site": "FY93",
+        "batch": "KQV49"
+      }
+    ],
+    [
+      "check_stock",
+      {
+        "product": "W71",
+        "site": "OU87",
+        "batch": "WZV75"
+      }
+    ],
+    [
+      "check_stock",
+      {
+        "product": "U83",
+        "site": "EO74",
+        "batch": "HTC24"
+      }
+    ],
+    [
+      "check_stock",
+      {
+        "product": "W79",
+        "site": "MT47",
+        "batch": "TWO12"
+      }
+    ]
+  ],
+  "slots_triples_01": [
+    [
+      "check_stock",
+      {
+        "product": "L42",
+        "site": "UP42",
+        "batch": "UJD12"
+      }
+    ],
+    [
+      "check_stock",
+      {
+        "product": "C33",
+        "site": "MT36",
+        "batch": "HOQ42"
+      }
+    ],
+    [
+      "check_stock",
+      {
+        "product": "G65",
+        "site": "NJ33",
+        "batch": "CTE24"
+      }
+    ],
+    [
+      "check_stock",
+      {
+        "product": "D57",
+        "site": "GF18",
+        "batch": "GNF34"
+      }
+    ],
+    [
+      "check_stock",
+      {
+        "product": "F65",
+        "site": "AB89",
+        "batch": "LEO42"
+      }
+    ]
+  ],
+  "slots_triples_02": [
+    [
+      "check_stock",
+      {
+        "product": "O19",
+        "site": "EG73",
+        "batch": "SSR66"
+      }
+    ],
+    [
+      "check_stock",
+      {
+        "product": "P42",
+        "site": "FB40",
+        "batch": "OZY95"
+      }
+    ],
+    [
+      "check_stock",
+      {
+        "product": "E70",
+        "site": "HW96",
+        "batch": "DLZ73"
+      }
+    ],
+    [
+      "check_stock",
+      {
+        "product": "L14",
+        "site": "QB28",
+        "batch": "SOL63"
+      }
+    ],
+    [
+      "check_stock",
+      {
+        "product": "R63",
+        "site": "II51",
+        "batch": "ZDX87"
+      }
+    ],
+    [
+      "check_stock",
+      {
+        "product": "L53",
+        "site": "XD23",
+        "batch": "MAT34"
+      }
+    ],
+    [
+      "check_stock",
+      {
+        "product": "C37",
+        "site": "AA56",
+        "batch": "KQT73"
+      }
+    ]
+  ],
+  "slots_triples_03": [
+    [
+      "check_stock",
+      {
+        "product": "N89",
+        "site": "AX60",
+        "batch": "QYA29"
+      }
+    ],
+    [
+      "check_stock",
+      {
+        "product": "U55",
+        "site": "KT30",
+        "batch": "WDT64"
+      }
+    ],
+    [
+      "check_stock",
+      {
+        "product": "Z23",
+        "site": "KY98",
+        "batch": "ECP18"
+      }
+    ],
+    [
+      "check_stock",
+      {
+        "product": "D42",
+        "site": "YX91",
+        "batch": "ZTD63"
+      }
+    ]
+  ],
+  "slots_triples_04": [
+    [
+      "check_stock",
+      {
+        "product": "F29",
+        "site": "ZT31",
+        "batch": "LAU54"
+      }
+    ],
+    [
+      "check_stock",
+      {
+        "product": "Y42",
+        "site": "DS83",
+        "batch": "MMY21"
+      }
+    ],
+    [
+      "check_stock",
+      {
+        "product": "G83",
+        "site": "XT20",
+        "batch": "SLA74"
+      }
+    ],
+    [
+      "check_stock",
+      {
+        "product": "C18",
+        "site": "GZ54",
+        "batch": "NGM62"
+      }
+    ],
+    [
+      "check_stock",
+      {
+        "product": "E56",
+        "site": "SE47",
+        "batch": "KTZ51"
+      }
+    ]
+  ],
+  "slots_triples_05": [
+    [
+      "check_stock",
+      {
+        "product": "B39",
+        "site": "NE56",
+        "batch": "EEH13"
+      }
+    ],
+    [
+      "check_stock",
+      {
+        "product": "G27",
+        "site": "OQ16",
+        "batch": "YDD19"
+      }
+    ],
+    [
+      "check_stock",
+      {
+        "product": "U49",
+        "site": "LX94",
+        "batch": "PJH11"
+      }
+    ],
+    [
+      "check_stock",
+      {
+        "product": "B98",
+        "site": "LH85",
+        "batch": "HJG51"
+      }
+    ],
+    [
+      "check_stock",
+      {
+        "product": "U29",
+        "site": "GJ73",
+        "batch": "TLP21"
+      }
+    ],
+    [
+      "check_stock",
+      {
+        "product": "N94",
+        "site": "QW38",
+        "batch": "BIK98"
+      }
+    ],
+    [
+      "check_stock",
+      {
+        "product": "F53",
+        "site": "XP77",
+        "batch": "FMR19"
+      }
+    ]
+  ],
+  "slots_exceptions_00": [
+    [
+      "check_order",
+      {
+        "order": "H35",
+        "site": "JX33"
+      }
+    ],
+    [
+      "check_order",
+      {
+        "order": "I12",
+        "site": "GK40"
+      }
+    ]
+  ],
+  "slots_exceptions_01": [
+    [
+      "check_order",
+      {
+        "order": "S75",
+        "site": "TS63"
+      }
+    ],
+    [
+      "check_order",
+      {
+        "order": "Q45",
+        "site": "HE67"
+      }
+    ]
+  ],
+  "slots_exceptions_02": [
+    [
+      "check_order",
+      {
+        "order": "H13",
+        "site": "NE63"
+      }
+    ],
+    [
+      "check_order",
+      {
+        "order": "E21",
+        "site": "WN71"
+      }
+    ]
+  ],
+  "slots_exceptions_03": [],
+  "slots_exceptions_04": [],
+  "slots_exceptions_05": []
+}

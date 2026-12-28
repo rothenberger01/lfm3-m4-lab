@@ -1,0 +1,5 @@
+Lean (version 4.22.0, arm64-apple-darwin23.6.0, commit ba2cbbf09d4978f416e0ebd1fceeebc2c4138c05, Release)
+e59846442c99ed203ceedf905f1b56645517fe85fed3be31f8a82b14a49c282f  scripts/layers/Slots.lean
+'Slots.unique' depends on axioms: [Quot.sound]
+'Slots.remaining' depends on axioms: [Quot.sound]
+'Slots.ambiguous' depends on axioms: [propext, Quot.sound]

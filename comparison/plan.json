@@ -1,0 +1,80 @@
+{
+  "inputs": {
+    "flute": "e63331a2e2aff27cc3982777298b0e035dd979628c45bd9e9fd742c0dc695bc9",
+    "map": "43a5195818225f5a0bd2e47f74603e0a9271b10ca5d7d2f9cb08554888791651",
+    "rain": "c400627f6ce3fd5a7cacaf8fb10249af578695558a8c7dbf2fabfc917e21e221",
+    "valley": "b674423bc48bacd94a4b3497e905c5544ac1583a52311911be802e088f0b20b6",
+    "pack": "583f9aa89fa3c8663125c59f1a8711cb594cc84ce12e61771929c96a0ea6547d",
+    "trees": "0f4dec7d4173ce0447889884d31741e7ba8e8b9cff1f1bd44c2a4d72b2b59737",
+    "css": "b15539ea0a10376d962f46e07ca2ec53849be8862f01d58a62c9c2703ba9fa0c",
+    "query": "db6b2730d1f6158c598362e1f30d7b7473ecc6f05873a6fe8c54b09fc2a261c5",
+    "slots_new_ru_00": "ac571a69c37f74b7f934fd0ca93e97609cf79ad067f6257e8a820dd18ab36fad",
+    "slots_same_order_00": "d0a3e8a35ffab076c00c553da0286eaf5753afe52376e7df6f24d70eefb7ec8e",
+    "slots_reversed_08": "3ac3054a0f9320dbda03302a46643a9f20def223b881ea60e638be74e5b90d80",
+    "slots_triples_00": "530ca6c40b25484302f32b98e49d4ab186630e4d550b6606c65e8bb358067e77",
+    "ru_03": "dedc816bf3603b7b86123f4494cf9e9c94cb0898f86b0bf04e6bb9fa5e7c7958",
+    "ru_09": "b79115690aedc7e5ed034c9a8ee26de4e9dd20b6548785787c73ce76993656a9"
+  },
+  "groups": {
+    "text": [
+      "flute",
+      "map",
+      "rain",
+      "valley"
+    ],
+    "code": [
+      "pack",
+      "trees",
+      "css",
+      "query"
+    ],
+    "calls": [
+      "slots_new_ru_00",
+      "slots_same_order_00",
+      "slots_reversed_08",
+      "slots_triples_00"
+    ],
+    "familiar": [
+      "ru_03",
+      "ru_09"
+    ]
+  },
+  "rounds": [
+    [
+      "mlx",
+      "gguf",
+      "tasor",
+      "dflash"
+    ],
+    [
+      "gguf",
+      "dflash",
+      "mlx",
+      "tasor"
+    ],
+    [
+      "dflash",
+      "tasor",
+      "gguf",
+      "mlx"
+    ],
+    [
+      "tasor",
+      "mlx",
+      "dflash",
+      "gguf"
+    ]
+  ],
+  "caps": {
+    "text": 128,
+    "code": 128,
+    "calls": 320,
+    "familiar": 320
+  },
+  "temperature": 0,
+  "draft_limit": 15,
+  "context": 4096,
+  "tasor": "v24 + bind",
+  "case_order": "Interleave groups, reverse in odd rounds. Rotate left by half in rounds 2 and 3.",
+  "seed": 731
+}

@@ -1,0 +1,32 @@
+{
+  "sysctl": {
+    "cpu": "Apple M4",
+    "memory_bytes": "17179869184",
+    "n_cpu": "10"
+  },
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "python": "3.12.12",
+  "libraries": {
+    "numpy": "2.5.5",
+    "mlx": "0.33.0",
+    "tokenizers": "0.23.3"
+  },
+  "target": {
+    "repo": "LiquidAI/LFM3-1.7B-MLX-4bit",
+    "revision": "356383899812cb71b07f5a0620e0835d316aa3f4",
+    "file": "model.safetensors",
+    "size": 973083386,
+    "sha256": "1be5bf672013cd91aa62148f77c5eea8d2784a95845d5fe826e08c7b84823815"
+  },
+  "draft": {
+    "repo": "LiquidAI/LFM3-1.7B-DFlash2-GGUF",
+    "revision": "d061c25fbbc1c516a1e0ff077e0195bf860d2277",
+    "file": "LFM3-1.7B-DFlash2-Q4_0.gguf",
+    "size": 231948000,
+    "sha256": "21f902addbb3c402f022a63fc2b06f94393eccc091de3c9da7f61451ddd63707"
+  },
+  "tokenizer": {
+    "size": 17908634,
+    "sha256": "41927bd314d17d7d7fadb44e10cd0919f7b71528d7741596d8cbd15c6945ec44"
+  }
+}

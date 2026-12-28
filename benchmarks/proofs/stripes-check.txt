@@ -1,0 +1,4 @@
+Lean (version 4.22.0, arm64-apple-darwin23.6.0, commit ba2cbbf09d4978f416e0ebd1fceeebc2c4138c05, Release)
+52c7e8662135092a7c54037267d5e326430c7569a6b2fe145b81239e7a1ca32b  scripts/context/Stripes.lean
+'Stripes.bounds' depends on axioms: [propext, Quot.sound]
+'Stripes.complete' depends on axioms: [propext, Quot.sound]

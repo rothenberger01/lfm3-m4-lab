@@ -1,51 +1,54 @@
-# LFM3 on a Mac mini M4
+# LFM3 on a 16 GB Mac mini M4
 
-[По-русски](README.ru.md) · [Timing data](speed/) · [Selected engine code](speed/implementation/) · [Lean proofs](rounding/) · [Agent evaluations](agents/)
+[По-русски](README.ru.md) · [Four-mode benchmark](comparison/) · [Tool calls](benchmarks/) · [Long context](benchmarks/context.md) · [Agent evaluations](agents/) · [Lean proofs](rounding/)
 
-**517.1 tokens/s peak, 499.1 pooled, 172.6 including input processing.** Three measurements of the same short function call from a local, 4-bit LFM3-1.7B. On a Russian writing prompt, decode ran at **185.1 tokens/s**.
+**The same function calls took 399 ms in TASOR, 663 ms in stock DFlash2 and 1,945 ms in MLX-LM.** We gave LFM3-1.7B four prompts about shipments, orders and inventory. All four setups generated the same 2,420 token IDs across four rounds. Every call had the expected arguments.
 
-I wanted to know why the rates differed so much, whether the faster path preserved the target model’s output, and what happens when the generated call is actually used.
+![Decode in tokens/s on prose, code and calls. MLX-LM 85.8, 85.5, 85.8. Plain llama.cpp 74.1, 72.7, 73.3. With DFlash2 55.0, 98.2, 333.4. TASOR 176.6, 233.0, 719.3.](benchmarks/figures/comparison.png)
 
-![All 18 measurements for one room-reservation call on a Mac mini M4. The fastest was 517.1 tokens per second after the first token.](assets/speed.png)
+**Why did stock DFlash2 slow down prose?** On the same GGUF weights the main model accepted 8% of draft tokens on prose and 84% on tool calls. Drafting cost more than it saved on prose, dropping decode from 74.1 to 55.0 tokens/s. On calls it raised decode from 73.3 to 333.4.
 
-## Why one request reached 500
+We ran the unmodified llama.cpp server bundled with LM Studio directly. The two MLX modes share a 4-bit target. The two llama.cpp modes share a different GGUF QAD-Q4_0 target. Both speculative modes use DFlash2 Q4_0. Within each pair all 56 outputs matched. Across pairs the six function-calling prompts matched and the eight prose and code prompts diverged.
 
-The user supplied a room name, date, start time and duration. The runtime used the tool schema, literals in the request and a DFlash2 draft model to propose continuations. The target model checked a tree of candidates in one pass. The benchmark timed generation of the function call. It never booked the room.
+One stream, four prompts per column plus two familiar dispatch prompts reported separately, four rounds, 224 timed runs. These are reused synthetic examples. [All results and tables](comparison/) · [Protocol and baseline runner](comparison/method.md) · [Decoded answers](comparison/outputs.json)
 
-| Same machine, different prompts | Reservation call | Article about a recording studio |
-|---|---:|---:|
-| Input IDs | 181 | 77 |
-| Output IDs | 49, including EOS | 384, capped |
-| IDs after the first ÷ target passes | 48 ÷ 6 | 383 ÷ 131 |
-| IDs per pass | **8.00** | **2.92** |
-| Mean time per pass | 16.03 ms | 15.80 ms |
-| Decode, pooled over 18 observations each | **499.1 tok/s** | **185.1 tok/s** |
-| Mean time to first token | 187.7 ms | 109.0 ms |
-| Rate including input processing | 172.6 tok/s | 176.3 tok/s |
+## Why structured calls are fast
 
-Each pass cost about 16 ms. The tool call filled all eight output positions on every pass. The writing prompt yielded fewer than three tokens per pass on average. Input processing consumed two thirds of the time for the short call.
+In a separate experiment, we asked LFM3-1.7B to prepare five dispatch calls. The first token was already available. Our engine proposed the rest from the function schema and the five truck–depot pairs in the request. LFM3 accepted 80 tokens, then 72. The original path took 20 passes to produce the same 153 IDs.
 
-The peak covers **48 output IDs in 92.83 ms**. It is one observation across multiple configurations. All 180 observations on ten prompts together yielded **279.1 tok/s** after the first token. [See every workload and the extraction method.](speed/)
+![On a 174-token prompt the 8-position path took 20 passes at 508.95 tok/s. Schema proposals took two passes at 819.83 tok/s. Mean request time fell from 485 to 372 ms.](benchmarks/figures/passes.png)
 
-## Check the numbers locally
+Wider passes cost more. Cutting the pass count by 90% saved **113 ms** per request, averaged over two runs per mode. This timed generation of the calls. No dispatch service was contacted.
 
-Download the repository, then run one command from the root with Python 3.9+.
+## What transferred to new requests?
+
+We fixed 44 new prompts, including swapped field order, extra arguments and instructions to skip calls. Waiting for the first confirmed tokens to reveal the field order improved pooled decode from **322.63 to 352.27 tokens/s** over our existing engine. Mean request time fell from **1,300 to 1,214 ms**.
+
+**All 264 generations matched greedy MLX. Five of the 44 prompts still failed the call check.** Both decoders can make the same mistake. [Read the rules, failures and transcripts.](benchmarks/#what-transferred)
+
+| Separate experiments on the same M4 | Observation | Comparison |
+|---|---|---|
+| [Text and code](benchmarks/#mixed-prompts) | 202.72 and 246.03 tok/s | 12 writing and 10 coding prompts, four repeats each |
+| [64,768 input tokens](benchmarks/context.md) | 48.97 to 79.20 tok/s | Sequential MLX and our engine, eight alternating pairs across two prompts |
+| [129,280 input tokens](benchmarks/context.md#peak-memory) | 5.56 to 3.94 GiB | Peak process memory with two copies of attention history versus one |
+| [Synthetic store](agents/reports/reservations.md) | Two guides scored 0/8 | One saved zero reservations, the other saved eight and gave no final replies |
+| [Integer rounding](rounding/) | 16,777,216 programs yield 185,408 functions | Six divisions by two with period-four tie rules. Separate proofs in Lean |
+
+Rates measure one stream after the first token. The tasks are synthetic. The [method](benchmarks/method.md) separates development examples, new prompts, sequential MLX and versions of our DFlash2 implementation.
+
+## Replay the evidence
+
+From a downloaded copy, run these commands with Python 3.9 or newer.
 
 ~~~sh
+python3 benchmarks/trace.py
 python3 verify.py
 ~~~
 
-The audit requires no network, model weights, GPU, or third-party Python packages. It reads frozen evidence. It does not benchmark your hardware.
+The first command replays the two paths for the five calls. The second checks the timing records, output IDs, call arguments, rounding counts and agent traces. Both run offline with the Python standard library. For an interactive example, open [agents/replay.html](agents/replay.html) from your downloaded copy.
 
-| Question | Evidence |
-|---|---|
-| Did the IDs match MLX? | [32 prompt pairs](speed/#separate-quick-check), 9,730 equal output token IDs. 23 answers hit a length cap. |
-| How did the engine propose and verify output? | [Request hints](speed/implementation/lookup.py#L84), [ranking](speed/implementation/tree_loss.py), [Metal guard](speed/implementation/triple_x.metal#L33-L41) and [fallback](speed/implementation/triple8.metal). |
-| Can a rounding step be skipped? | [Two mathematical studies](rounding/) with Lean source and finite checks. They concern integer rounding. They do not prove the engine correct or establish scientific priority. |
-| Did the agent really act? | [2,640 recorded attempts](agents/). In a simulated store, two variants scored 0/8 while saving zero and eight reservations respectively. |
+The repository includes [measurements](benchmarks/data/), [selected Python and Metal sources](benchmarks/implementation/), [earlier inference experiments](speed/) and proof sources. The [public runner](comparison/run.py) supports fresh MLX-LM and llama.cpp measurements. New TASOR measurements require the full research runtime. Model weights and that runtime are outside this release.
 
-## Scope and credit
+## Credits
 
-This is an independent, AI-assisted TASOR Lab project on one Mac mini M4 with 16 GB of unified memory. I set the questions and evaluation goals. Codex implemented and ran the experiments, developed the proof code and helped with analysis and documentation.
-
-Liquid AI released [LFM3-1.7B](https://huggingface.co/LiquidAI/LFM3-1.7B-MLX-4bit) and [DFlash2](https://www.liquid.ai/blog/lfm3-dflash2). The system under test is a local implementation on top of that work. The repository includes measurement records, auditing scripts, selected implementation files and proof sources. It omits weights, the complete inference runtime and local build products. No affiliation with or endorsement by Liquid AI.
+Independent work at TASOR Lab. I set the questions, constraints and evaluation goals. Codex helped implement the experiments, run them, write proof code and prepare the analysis. Liquid AI released [LFM3-1.7B](https://huggingface.co/LiquidAI/LFM3-1.7B-MLX-4bit) and [DFlash2](https://huggingface.co/LiquidAI/LFM3-1.7B-DFlash2-GGUF). This project has no affiliation with Liquid AI.

@@ -1,0 +1,7 @@
+Lean (version 4.22.0, arm64-apple-darwin23.6.0, commit ba2cbbf09d4978f416e0ebd1fceeebc2c4138c05, Release)
+79634931ea9e8789c2d8b9dad313ea9f74101b6382bfbe91beb9cbc65a6d898b  scripts/context/Window.lean
+'Window.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.bound' depends on axioms: [propext, Quot.sound]
+'Window.prefixRing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.tooSmall' depends on axioms: [propext]

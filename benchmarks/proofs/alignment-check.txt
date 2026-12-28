@@ -1,0 +1,6 @@
+Lean (version 4.22.0, arm64-apple-darwin23.6.0, commit ba2cbbf09d4978f416e0ebd1fceeebc2c4138c05, Release)
+2a412608baa597810b17f861d329dfa7fec414d149afbf4bddcadb3fbb67d830  scripts/context/Alignment.lean
+'Alignment.least' depends on axioms: [propext]
+'Alignment.live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Alignment.first' depends on axioms: [propext, Quot.sound]
+'Alignment.later' depends on axioms: [propext, Quot.sound]

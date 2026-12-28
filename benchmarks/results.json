@@ -1,0 +1,405 @@
+{
+  "dev": {
+    "v24": {
+      "tps": 555.75,
+      "full_ms": 472.34,
+      "passes": 1324,
+      "ids": 10260
+    },
+    "direct": {
+      "tps": 779.26,
+      "full_ms": 390.39,
+      "passes": 240,
+      "ids": 10260
+    },
+    "bind": {
+      "tps": 725.78,
+      "full_ms": 406.19,
+      "passes": 360,
+      "ids": 10260
+    },
+    "runs": 192,
+    "capped": 0,
+    "ru_03": {
+      "tps": 848.9,
+      "full_ms": 363.67,
+      "passes": 8,
+      "ids": 612,
+      "samples": [
+        887.5,
+        844.23,
+        826.76,
+        839.51
+      ],
+      "with_input": 420.71
+    },
+    "over_800": 15
+  },
+  "new": {
+    "v24": {
+      "tps": 322.63,
+      "full_ms": 1300.03,
+      "passes": 5246,
+      "ids": 30740
+    },
+    "direct": {
+      "tps": 337.66,
+      "full_ms": 1252.79,
+      "passes": 4338,
+      "ids": 30740
+    },
+    "bind": {
+      "tps": 352.27,
+      "full_ms": 1214.4,
+      "passes": 4036,
+      "ids": 30740
+    },
+    "runs": 264,
+    "capped": 4,
+    "scores": {
+      "exact_calls_only": 19,
+      "calls_with_optional_intro": 36,
+      "no_call": 3,
+      "failed": [
+        "slots_reversed_09",
+        "slots_reversed_15",
+        "slots_same_order_03",
+        "slots_same_order_07",
+        "slots_triples_05"
+      ]
+    },
+    "groups": {
+      "exceptions": [
+        263.51,
+        261.55,
+        261.32
+      ],
+      "new_ru": [
+        443.76,
+        615.89,
+        573.49
+      ],
+      "reversed": [
+        327.3,
+        309.83,
+        358.8
+      ],
+      "same_order": [
+        314.81,
+        363.68,
+        359.3
+      ],
+      "triples": [
+        319.88,
+        314.65,
+        340.33
+      ]
+    }
+  },
+  "final": {
+    "quick": {
+      "tps": 331.96,
+      "full_ms": 1056.71,
+      "passes": 20280,
+      "ids": 108896
+    },
+    "prior": {
+      "tps": 330.21,
+      "full_ms": 1060.66,
+      "passes": 18900,
+      "ids": 108896
+    },
+    "v24": {
+      "tps": 355.28,
+      "full_ms": 1002.57,
+      "passes": 17804,
+      "ids": 108896
+    },
+    "runs": 1188,
+    "capped": 37,
+    "subsets": {
+      "text": {
+        "n": 12,
+        "faster": 12,
+        "mlx": 91.01,
+        "quick": {
+          "tps": 196.21,
+          "full_ms": 1074.91,
+          "passes": 2984,
+          "ids": 9472
+        },
+        "prior": {
+          "tps": 196.01,
+          "full_ms": 1076.16,
+          "passes": 2984,
+          "ids": 9472
+        },
+        "v24": {
+          "tps": 202.72,
+          "full_ms": 1043.22,
+          "passes": 2984,
+          "ids": 9472
+        }
+      },
+      "code": {
+        "n": 10,
+        "faster": 10,
+        "mlx": 89.9,
+        "quick": {
+          "tps": 238.28,
+          "full_ms": 1111.44,
+          "passes": 2592,
+          "ids": 9932
+        },
+        "prior": {
+          "tps": 237.63,
+          "full_ms": 1114.14,
+          "passes": 2592,
+          "ids": 9932
+        },
+        "v24": {
+          "tps": 246.03,
+          "full_ms": 1077.81,
+          "passes": 2592,
+          "ids": 9932
+        }
+      },
+      "new66": {
+        "n": 66,
+        "faster": 63,
+        "mlx": 90.06,
+        "quick": {
+          "tps": 318.25,
+          "full_ms": 1311.68,
+          "passes": 16864,
+          "ids": 87152
+        },
+        "prior": {
+          "tps": 313.07,
+          "full_ms": 1328.21,
+          "passes": 16156,
+          "ids": 87152
+        },
+        "v24": {
+          "tps": 334.86,
+          "full_ms": 1260.29,
+          "passes": 15604,
+          "ids": 87152
+        }
+      },
+      "all99": {
+        "n": 99,
+        "faster": 96,
+        "mlx": 90.36,
+        "quick": {
+          "tps": 331.96,
+          "full_ms": 1056.71,
+          "passes": 20280,
+          "ids": 108896
+        },
+        "prior": {
+          "tps": 330.21,
+          "full_ms": 1060.66,
+          "passes": 18900,
+          "ids": 108896
+        },
+        "v24": {
+          "tps": 355.28,
+          "full_ms": 1002.57,
+          "passes": 17804,
+          "ids": 108896
+        }
+      }
+    },
+    "held_verify_peak": 849.33
+  },
+  "context": {
+    "totals": [
+      896,
+      105,
+      119860
+    ],
+    "rejected": [
+      6,
+      9
+    ],
+    "paired": {
+      "duel32-512": [
+        77.41,
+        199.14,
+        2.57,
+        8
+      ],
+      "duel32-4352": [
+        76.61,
+        184.79,
+        2.41,
+        8
+      ],
+      "duel32-32000": [
+        62.83,
+        114.85,
+        1.83,
+        8
+      ],
+      "duelrep-512": [
+        85.76,
+        222.29,
+        2.59,
+        8
+      ],
+      "duel64-64768": [
+        48.97,
+        79.2,
+        1.62,
+        8
+      ]
+    },
+    "calls": {
+      "174": {
+        "narrow": {
+          "tps": 508.95,
+          "full_ms": 485.0,
+          "passes": 40,
+          "ids": 306
+        },
+        "direct": {
+          "tps": 819.83,
+          "full_ms": 371.88,
+          "passes": 4,
+          "ids": 306
+        }
+      },
+      "512": {
+        "narrow": {
+          "tps": 485.5,
+          "full_ms": 799.31,
+          "passes": 40,
+          "ids": 306
+        },
+        "direct": {
+          "tps": 790.88,
+          "full_ms": 682.23,
+          "passes": 4,
+          "ids": 306
+        }
+      },
+      "4352": {
+        "narrow": {
+          "tps": 441.95,
+          "full_ms": 443.19,
+          "passes": 40,
+          "ids": 306
+        },
+        "direct": {
+          "tps": 660.49,
+          "full_ms": 328.54,
+          "passes": 4,
+          "ids": 306
+        }
+      },
+      "8448": {
+        "narrow": {
+          "tps": 407.65,
+          "full_ms": 481.03,
+          "passes": 40,
+          "ids": 306
+        },
+        "direct": {
+          "tps": 583.5,
+          "full_ms": 371.24,
+          "passes": 4,
+          "ids": 306
+        }
+      },
+      "16640": {
+        "narrow": {
+          "tps": 344.32,
+          "full_ms": 575.51,
+          "passes": 40,
+          "ids": 306
+        },
+        "direct": {
+          "tps": 475.77,
+          "full_ms": 453.54,
+          "passes": 4,
+          "ids": 306
+        }
+      },
+      "32000": {
+        "narrow": {
+          "tps": 258.22,
+          "full_ms": 763.99,
+          "passes": 40,
+          "ids": 306
+        },
+        "direct": {
+          "tps": 340.23,
+          "full_ms": 625.36,
+          "passes": 4,
+          "ids": 306
+        }
+      },
+      "64768": {
+        "narrow": {
+          "tps": 167.9,
+          "full_ms": 1173.64,
+          "passes": 42,
+          "ids": 306
+        },
+        "direct": {
+          "tps": 206.42,
+          "full_ms": 1015.84,
+          "passes": 4,
+          "ids": 306
+        }
+      }
+    },
+    "variants": {
+      "4352": [
+        160.3,
+        172.51,
+        175.04,
+        193.28
+      ],
+      "8448": [
+        106.0,
+        122.77,
+        129.94,
+        156.47
+      ],
+      "16640": [
+        84.77,
+        104.33,
+        122.0,
+        165.99
+      ],
+      "32000": [
+        43.21,
+        54.79,
+        74.59,
+        114.85
+      ]
+    },
+    "memory": {
+      "flatxl": {
+        "tps": 13.76,
+        "peak_GiB": 5.58,
+        "cold_s": 328.44,
+        "warm_ms": 779
+      },
+      "flatrepeat": {
+        "tps": 45.66,
+        "peak_GiB": 5.56,
+        "cold_s": 287.8,
+        "warm_ms": 339
+      },
+      "sharexl": {
+        "tps": 46.64,
+        "peak_GiB": 3.94,
+        "cold_s": 282.96,
+        "warm_ms": 334
+      }
+    }
+  }
+}

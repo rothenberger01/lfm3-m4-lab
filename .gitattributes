@@ -5,3 +5,9 @@ agents/evidence/** -text
 *.glb binary
 rounding/** -text
 speed/data/** -text
+benchmarks/data/** -text
+benchmarks/implementation/** -text
+benchmarks/proofs/** -text
+comparison/*.json -text
+comparison/*.jsonl -text
+comparison/run.py -text

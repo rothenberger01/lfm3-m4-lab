@@ -1,0 +1,99 @@
+{
+  "sysctl": {
+    "cpu": "Apple M4",
+    "memory_bytes": "17179869184",
+    "n_cpu": "10"
+  },
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "python": "3.12.12",
+  "libraries": {
+    "numpy": "2.5.5",
+    "mlx": "0.33.0",
+    "tokenizers": "0.23.3"
+  },
+  "target": {
+    "repo": "LiquidAI/LFM3-1.7B-MLX-4bit",
+    "revision": "356383899812cb71b07f5a0620e0835d316aa3f4",
+    "file": "model.safetensors",
+    "size": 973083386,
+    "sha256": "1be5bf672013cd91aa62148f77c5eea8d2784a95845d5fe826e08c7b84823815"
+  },
+  "draft": {
+    "repo": "LiquidAI/LFM3-1.7B-DFlash2-GGUF",
+    "revision": "d061c25fbbc1c516a1e0ff077e0195bf860d2277",
+    "file": "LFM3-1.7B-DFlash2-Q4_0.gguf",
+    "size": 231948000,
+    "sha256": "21f902addbb3c402f022a63fc2b06f94393eccc091de3c9da7f61451ddd63707"
+  },
+  "tokenizer": {
+    "size": 17908634,
+    "sha256": "41927bd314d17d7d7fadb44e10cd0919f7b71528d7741596d8cbd15c6945ec44"
+  },
+  "mlx_lm": "bd0c171d51c5791b9640688ae23b915cf3fdf4b5",
+  "gguf": {
+    "repo": "LiquidAI/LFM3-1.7B-GGUF",
+    "revision": "cd0c74c575b5c416f3011b5b4c298077f26ca8c2",
+    "file": "LFM3-1.7B-QAD-Q4_0.gguf",
+    "size": 1049615680,
+    "sha256": "43a7d09a0e9cba91b63eb7052488b9564569bddfd65754d2e426465e572a7452"
+  },
+  "backend": {
+    "package": "llama.cpp-mac-arm64-apple-metal-advsimd-2.90.0",
+    "version": "2.90.0",
+    "llama_server": "1.2.0-dev (63cce87)",
+    "sha256": {
+      "libggml-base.dylib": "f3464f37a5f9706a8452e98319c610492c80189ad255a081ec0b4fdbbee9f72f",
+      "libggml-blas.dylib": "62628b5bde5c31c48fc7630ddd1c2039ac74086d6bee57b59a485d2bceaa4b96",
+      "libggml-cpu.dylib": "9e208207171a667269bc45388f33f7fe41d173b9b45b71023b1b35a2765b8439",
+      "libggml-metal.dylib": "420fcc74f4f64559757b70a2305850e1f0e69db99e86a38c650389a16334b80a",
+      "libggml_llamacpp.dylib": "503da320cd3ccdbc598c9df70c8c1e3a0d017859b3785fe759a20a5330ef0720",
+      "libllama-common.1.2.0.dylib": "1ebba1bfe166ca7f34b29a162fde9dfc81e92ba01ff19b63b4543125aa774aa7",
+      "libllama-common.1.dylib": "1ebba1bfe166ca7f34b29a162fde9dfc81e92ba01ff19b63b4543125aa774aa7",
+      "libllama-common.dylib": "1ebba1bfe166ca7f34b29a162fde9dfc81e92ba01ff19b63b4543125aa774aa7",
+      "libllama-server-impl.dylib": "04e670c21f002b885c6082a31ce361ed699405ba9d764f1845a17c0cb19ffb01",
+      "libllama.dylib": "0122041ede2bf8963a588b050957abac229c57029b153326c4437895c8f838b7",
+      "libllm_engine.dylib": "b03257fad641a2b5def5661468722076abd1695b445f632ca8e1a3294bc4cb36",
+      "libmtmd.dylib": "6f99176f1e467f36f7ac2772f61be3fc461a69804228289a9e4ea290b7953bbe",
+      "llama-server": "17a7839aa6b345a6f336c835876a40c96bcf46cdd37c3514acd2f491d9451d42"
+    }
+  },
+  "plan_sha256": "0b9107ff85c93984c3445d4fe539f6551e301d7134eeee2bddd99a97fe6cc438",
+  "prompts_sha256": "eab8f3e1cde1776cc1021f57f2ffd4ee7b702b5b4e04e05c2782e81610fe81c4",
+  "tasor": {
+    "layers": {
+      "8": "8-16-8-single_all_hfma",
+      "16": "8-16-8-single_all_hfma",
+      "24": "8-16-8-single_pack_all_hfma",
+      "32": "8-16-8-single_pack_all_hfma",
+      "40": "8-16-8-single_pack_all_hfma",
+      "48": "8-16-8-single_pack_all_hfma",
+      "56": "4-16-8-single_pack_all_hfma",
+      "64": "4-16-8-single_pack_all_hfma",
+      "72": "4-16-8-single_pack_all_hfma",
+      "80": "4-16-8-single_pack_all_hfma"
+    },
+    "prices": {
+      "8": 13.267417,
+      "16": 21.120625,
+      "24": 30.260979,
+      "32": 38.941062,
+      "40": 47.808437,
+      "48": 56.917645,
+      "56": 65.797458,
+      "64": 74.394583,
+      "72": 84.491458,
+      "80": 93.716459
+    },
+    "narrow": {
+      "w1": "res_8_8_8_outer_pair_hfma",
+      "w2": "res_8_8_8_outer_pair_hfma",
+      "w13": "res_4_16_8_outer_single_hfma"
+    },
+    "shared": true,
+    "resume": true,
+    "switch": 0.036334,
+    "move": 0.426333,
+    "quick": 15.553455,
+    "slot_rule": "bind"
+  }
+}

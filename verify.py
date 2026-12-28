@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parent
 
 
 def main():
-    for command in (["speed/analyze.py"], ["rounding/count.py"], ["agents/verify.py"],
+    for command in (["comparison/analyze.py"], ["benchmarks/audit.py"], ["speed/analyze.py"], ["rounding/count.py"], ["agents/verify.py"],
                     ["agents/build_replay.py", "--check"]):
         print(f"\n--- {' '.join(command)} ---", flush=True)
         subprocess.run([sys.executable, "-B", *command], cwd=ROOT, check=True)

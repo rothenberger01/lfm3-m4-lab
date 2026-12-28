@@ -1,0 +1,1043 @@
+{
+  "text": {
+    "mlx": {
+      "runs": 16,
+      "tokens": 2048,
+      "tps": 85.808,
+      "full_ms": 1556.6,
+      "first_ms": 81.885,
+      "wall_ms": 1556.637,
+      "distinct": 4,
+      "round_tps": [
+        85.683,
+        86.276,
+        86.082,
+        85.199
+      ]
+    },
+    "gguf": {
+      "runs": 16,
+      "tokens": 2048,
+      "tps": 74.07,
+      "full_ms": 1791.268,
+      "first_ms": 82.434,
+      "wall_ms": 1792.153,
+      "distinct": 4,
+      "round_tps": [
+        73.464,
+        74.29,
+        72.961,
+        75.617
+      ]
+    },
+    "dflash": {
+      "runs": 16,
+      "tokens": 2048,
+      "tps": 54.984,
+      "full_ms": 2392.477,
+      "first_ms": 90.011,
+      "wall_ms": 2393.218,
+      "distinct": 4,
+      "round_tps": [
+        57.814,
+        53.636,
+        54.125,
+        54.549
+      ],
+      "drafted": 13428,
+      "accepted": 1076
+    },
+    "tasor": {
+      "runs": 16,
+      "tokens": 2048,
+      "tps": 176.625,
+      "full_ms": 791.213,
+      "first_ms": 78.113,
+      "wall_ms": 791.317,
+      "distinct": 4,
+      "round_tps": [
+        180.784,
+        178.104,
+        171.487,
+        176.386
+      ],
+      "fallbacks": 0
+    },
+    "mlx_tasor": {
+      "identical": 16,
+      "right_faster": 16
+    },
+    "gguf_dflash": {
+      "identical": 16,
+      "right_faster": 1
+    },
+    "mlx_gguf": {
+      "identical": 0,
+      "right_faster": 0
+    },
+    "dflash_tasor": {
+      "identical": 0,
+      "right_faster": 16
+    },
+    "same": []
+  },
+  "code": {
+    "mlx": {
+      "runs": 16,
+      "tokens": 2048,
+      "tps": 85.469,
+      "full_ms": 1570.328,
+      "first_ms": 85.137,
+      "wall_ms": 1570.366,
+      "distinct": 4,
+      "round_tps": [
+        86.472,
+        85.401,
+        84.885,
+        85.133
+      ]
+    },
+    "gguf": {
+      "runs": 16,
+      "tokens": 2048,
+      "tps": 72.723,
+      "full_ms": 1824.866,
+      "first_ms": 84.268,
+      "wall_ms": 1825.689,
+      "distinct": 4,
+      "round_tps": [
+        72.918,
+        72.01,
+        71.153,
+        74.917
+      ]
+    },
+    "dflash": {
+      "runs": 16,
+      "tokens": 2048,
+      "tps": 98.2,
+      "full_ms": 1376.161,
+      "first_ms": 88.639,
+      "wall_ms": 1377.0,
+      "distinct": 4,
+      "round_tps": [
+        103.221,
+        97.01,
+        96.056,
+        96.84
+      ],
+      "drafted": 7488,
+      "accepted": 1496
+    },
+    "tasor": {
+      "runs": 16,
+      "tokens": 2048,
+      "tps": 233.039,
+      "full_ms": 622.741,
+      "first_ms": 78.098,
+      "wall_ms": 622.84,
+      "distinct": 4,
+      "round_tps": [
+        231.157,
+        235.282,
+        230.929,
+        234.857
+      ],
+      "fallbacks": 0
+    },
+    "mlx_tasor": {
+      "identical": 16,
+      "right_faster": 16
+    },
+    "gguf_dflash": {
+      "identical": 16,
+      "right_faster": 14
+    },
+    "mlx_gguf": {
+      "identical": 0,
+      "right_faster": 0
+    },
+    "dflash_tasor": {
+      "identical": 0,
+      "right_faster": 16
+    },
+    "same": []
+  },
+  "calls": {
+    "mlx": {
+      "runs": 16,
+      "tokens": 2420,
+      "tps": 85.835,
+      "full_ms": 1944.619,
+      "first_ms": 200.303,
+      "wall_ms": 1944.658,
+      "distinct": 4,
+      "round_tps": [
+        85.581,
+        86.257,
+        85.456,
+        86.052
+      ],
+      "graded": 16,
+      "exact": 16,
+      "suffix": 16
+    },
+    "gguf": {
+      "runs": 16,
+      "tokens": 2420,
+      "tps": 73.347,
+      "full_ms": 2245.91,
+      "first_ms": 202.939,
+      "wall_ms": 2246.791,
+      "distinct": 4,
+      "round_tps": [
+        72.487,
+        73.821,
+        72.261,
+        74.882
+      ],
+      "graded": 16,
+      "exact": 16,
+      "suffix": 16
+    },
+    "dflash": {
+      "runs": 16,
+      "tokens": 2420,
+      "tps": 333.35,
+      "full_ms": 662.982,
+      "first_ms": 218.486,
+      "wall_ms": 663.806,
+      "distinct": 4,
+      "round_tps": [
+        355.704,
+        326.884,
+        321.601,
+        331.189
+      ],
+      "drafted": 2640,
+      "accepted": 2228,
+      "graded": 16,
+      "exact": 16,
+      "suffix": 16
+    },
+    "tasor": {
+      "runs": 16,
+      "tokens": 2420,
+      "tps": 719.264,
+      "full_ms": 398.836,
+      "first_ms": 193.507,
+      "wall_ms": 399.024,
+      "distinct": 4,
+      "round_tps": [
+        732.979,
+        723.888,
+        693.606,
+        727.921
+      ],
+      "fallbacks": 0,
+      "graded": 16,
+      "exact": 16,
+      "suffix": 16
+    },
+    "mlx_tasor": {
+      "identical": 16,
+      "right_faster": 16
+    },
+    "gguf_dflash": {
+      "identical": 16,
+      "right_faster": 16
+    },
+    "mlx_gguf": {
+      "identical": 16,
+      "right_faster": 0
+    },
+    "dflash_tasor": {
+      "identical": 16,
+      "right_faster": 16
+    },
+    "same": [
+      "slots_new_ru_00",
+      "slots_same_order_00",
+      "slots_reversed_08",
+      "slots_triples_00"
+    ],
+    "matched": {
+      "mlx": {
+        "runs": 16,
+        "tokens": 2420,
+        "tps": 85.835,
+        "full_ms": 1944.619,
+        "first_ms": 200.303,
+        "wall_ms": 1944.658
+      },
+      "gguf": {
+        "runs": 16,
+        "tokens": 2420,
+        "tps": 73.347,
+        "full_ms": 2245.91,
+        "first_ms": 202.939,
+        "wall_ms": 2246.791
+      },
+      "dflash": {
+        "runs": 16,
+        "tokens": 2420,
+        "tps": 333.35,
+        "full_ms": 662.982,
+        "first_ms": 218.486,
+        "wall_ms": 663.806
+      },
+      "tasor": {
+        "runs": 16,
+        "tokens": 2420,
+        "tps": 719.264,
+        "full_ms": 398.836,
+        "first_ms": 193.507,
+        "wall_ms": 399.024
+      }
+    }
+  },
+  "familiar": {
+    "mlx": {
+      "runs": 8,
+      "tokens": 1224,
+      "tps": 85.707,
+      "full_ms": 1977.066,
+      "first_ms": 203.851,
+      "wall_ms": 1977.103,
+      "distinct": 2,
+      "round_tps": [
+        86.622,
+        85.26,
+        85.227,
+        85.734
+      ],
+      "graded": 8,
+      "exact": 8,
+      "suffix": 8
+    },
+    "gguf": {
+      "runs": 8,
+      "tokens": 1224,
+      "tps": 72.879,
+      "full_ms": 2292.564,
+      "first_ms": 206.275,
+      "wall_ms": 2293.456,
+      "distinct": 2,
+      "round_tps": [
+        71.658,
+        73.818,
+        72.319,
+        73.769
+      ],
+      "graded": 8,
+      "exact": 8,
+      "suffix": 8
+    },
+    "dflash": {
+      "runs": 8,
+      "tokens": 1224,
+      "tps": 340.453,
+      "full_ms": 666.734,
+      "first_ms": 221.065,
+      "wall_ms": 667.554,
+      "distinct": 2,
+      "round_tps": [
+        363.042,
+        327.551,
+        339.94,
+        333.343
+      ],
+      "drafted": 1320,
+      "accepted": 1128,
+      "graded": 8,
+      "exact": 8,
+      "suffix": 8
+    },
+    "tasor": {
+      "runs": 8,
+      "tokens": 1224,
+      "tps": 743.468,
+      "full_ms": 403.01,
+      "first_ms": 198.681,
+      "wall_ms": 403.214,
+      "distinct": 2,
+      "round_tps": [
+        745.525,
+        745.335,
+        743.621,
+        739.423
+      ],
+      "fallbacks": 0,
+      "graded": 8,
+      "exact": 8,
+      "suffix": 8
+    },
+    "mlx_tasor": {
+      "identical": 8,
+      "right_faster": 8
+    },
+    "gguf_dflash": {
+      "identical": 8,
+      "right_faster": 8
+    },
+    "mlx_gguf": {
+      "identical": 8,
+      "right_faster": 0
+    },
+    "dflash_tasor": {
+      "identical": 8,
+      "right_faster": 8
+    },
+    "same": [
+      "ru_03",
+      "ru_09"
+    ],
+    "matched": {
+      "mlx": {
+        "runs": 8,
+        "tokens": 1224,
+        "tps": 85.707,
+        "full_ms": 1977.066,
+        "first_ms": 203.851,
+        "wall_ms": 1977.103
+      },
+      "gguf": {
+        "runs": 8,
+        "tokens": 1224,
+        "tps": 72.879,
+        "full_ms": 2292.564,
+        "first_ms": 206.275,
+        "wall_ms": 2293.456
+      },
+      "dflash": {
+        "runs": 8,
+        "tokens": 1224,
+        "tps": 340.453,
+        "full_ms": 666.734,
+        "first_ms": 221.065,
+        "wall_ms": 667.554
+      },
+      "tasor": {
+        "runs": 8,
+        "tokens": 1224,
+        "tps": 743.468,
+        "full_ms": 403.01,
+        "first_ms": 198.681,
+        "wall_ms": 403.214
+      }
+    }
+  },
+  "all": {
+    "mlx": {
+      "runs": 56,
+      "tokens": 7740,
+      "tps": 85.71,
+      "full_ms": 1731.451,
+      "first_ms": 86.274,
+      "wall_ms": 1731.489,
+      "distinct": 14,
+      "round_tps": [
+        86.006,
+        85.875,
+        85.432,
+        85.531
+      ],
+      "graded": 24,
+      "exact": 24,
+      "suffix": 24
+    },
+    "gguf": {
+      "runs": 56,
+      "tokens": 7740,
+      "tps": 73.295,
+      "full_ms": 2002.379,
+      "first_ms": 87.075,
+      "wall_ms": 2003.246,
+      "distinct": 14,
+      "round_tps": [
+        72.723,
+        73.455,
+        72.156,
+        74.905
+      ],
+      "graded": 24,
+      "exact": 24,
+      "suffix": 24
+    },
+    "dflash": {
+      "runs": 56,
+      "tokens": 7740,
+      "tps": 112.286,
+      "full_ms": 1361.425,
+      "first_ms": 94.168,
+      "wall_ms": 1362.229,
+      "distinct": 14,
+      "round_tps": [
+        118.323,
+        109.932,
+        110.166,
+        111.136
+      ],
+      "drafted": 24876,
+      "accepted": 5928,
+      "graded": 24,
+      "exact": 24,
+      "suffix": 24
+    },
+    "tasor": {
+      "runs": 56,
+      "tokens": 7740,
+      "tps": 304.895,
+      "full_ms": 575.513,
+      "first_ms": 83.528,
+      "wall_ms": 575.654,
+      "distinct": 14,
+      "round_tps": [
+        308.083,
+        307.385,
+        298.411,
+        305.9
+      ],
+      "fallbacks": 0,
+      "graded": 24,
+      "exact": 24,
+      "suffix": 24
+    },
+    "mlx_tasor": {
+      "identical": 56,
+      "right_faster": 56
+    },
+    "gguf_dflash": {
+      "identical": 56,
+      "right_faster": 39
+    },
+    "mlx_gguf": {
+      "identical": 24,
+      "right_faster": 0
+    },
+    "dflash_tasor": {
+      "identical": 24,
+      "right_faster": 56
+    },
+    "same": [
+      "slots_new_ru_00",
+      "slots_same_order_00",
+      "slots_reversed_08",
+      "slots_triples_00",
+      "ru_03",
+      "ru_09"
+    ],
+    "matched": {
+      "mlx": {
+        "runs": 24,
+        "tokens": 3644,
+        "tps": 85.792,
+        "full_ms": 1955.435,
+        "first_ms": 201.981,
+        "wall_ms": 1955.473
+      },
+      "gguf": {
+        "runs": 24,
+        "tokens": 3644,
+        "tps": 73.189,
+        "full_ms": 2261.461,
+        "first_ms": 204.764,
+        "wall_ms": 2262.346
+      },
+      "dflash": {
+        "runs": 24,
+        "tokens": 3644,
+        "tps": 335.703,
+        "full_ms": 664.233,
+        "first_ms": 219.786,
+        "wall_ms": 665.055
+      },
+      "tasor": {
+        "runs": 24,
+        "tokens": 3644,
+        "tps": 727.217,
+        "full_ms": 400.227,
+        "first_ms": 194.788,
+        "wall_ms": 400.42
+      }
+    }
+  },
+  "individual": {
+    "flute": {
+      "mlx": {
+        "runs": 4,
+        "tokens": 512,
+        "tps": 86.013,
+        "full_ms": 1560.52,
+        "first_ms": 84.267,
+        "wall_ms": 1560.558
+      },
+      "gguf": {
+        "runs": 4,
+        "tokens": 512,
+        "tps": 74.141,
+        "full_ms": 1797.015,
+        "first_ms": 84.71,
+        "wall_ms": 1797.803
+      },
+      "dflash": {
+        "runs": 4,
+        "tokens": 512,
+        "tps": 69.598,
+        "full_ms": 1915.061,
+        "first_ms": 92.215,
+        "wall_ms": 1915.728
+      },
+      "tasor": {
+        "runs": 4,
+        "tokens": 512,
+        "tps": 191.673,
+        "full_ms": 740.682,
+        "first_ms": 78.084,
+        "wall_ms": 740.779
+      }
+    },
+    "map": {
+      "mlx": {
+        "runs": 4,
+        "tokens": 512,
+        "tps": 84.851,
+        "full_ms": 1581.484,
+        "first_ms": 83.733,
+        "wall_ms": 1581.526
+      },
+      "gguf": {
+        "runs": 4,
+        "tokens": 512,
+        "tps": 73.088,
+        "full_ms": 1821.935,
+        "first_ms": 84.623,
+        "wall_ms": 1822.991
+      },
+      "dflash": {
+        "runs": 4,
+        "tokens": 512,
+        "tps": 45.446,
+        "full_ms": 2884.669,
+        "first_ms": 91.709,
+        "wall_ms": 2885.383
+      },
+      "tasor": {
+        "runs": 4,
+        "tokens": 512,
+        "tps": 176.698,
+        "full_ms": 798.982,
+        "first_ms": 79.586,
+        "wall_ms": 799.078
+      }
+    },
+    "rain": {
+      "mlx": {
+        "runs": 4,
+        "tokens": 512,
+        "tps": 86.68,
+        "full_ms": 1521.931,
+        "first_ms": 56.879,
+        "wall_ms": 1521.963
+      },
+      "gguf": {
+        "runs": 4,
+        "tokens": 512,
+        "tps": 74.071,
+        "full_ms": 1769.857,
+        "first_ms": 55.282,
+        "wall_ms": 1770.701
+      },
+      "dflash": {
+        "runs": 4,
+        "tokens": 512,
+        "tps": 58.16,
+        "full_ms": 2243.552,
+        "first_ms": 58.943,
+        "wall_ms": 2244.208
+      },
+      "tasor": {
+        "runs": 4,
+        "tokens": 512,
+        "tps": 181.911,
+        "full_ms": 749.651,
+        "first_ms": 52.94,
+        "wall_ms": 749.77
+      }
+    },
+    "valley": {
+      "mlx": {
+        "runs": 4,
+        "tokens": 512,
+        "tps": 85.708,
+        "full_ms": 1562.464,
+        "first_ms": 81.374,
+        "wall_ms": 1562.501
+      },
+      "gguf": {
+        "runs": 4,
+        "tokens": 512,
+        "tps": 75.003,
+        "full_ms": 1776.266,
+        "first_ms": 83.351,
+        "wall_ms": 1777.118
+      },
+      "dflash": {
+        "runs": 4,
+        "tokens": 512,
+        "tps": 52.131,
+        "full_ms": 2526.627,
+        "first_ms": 90.236,
+        "wall_ms": 2527.551
+      },
+      "tasor": {
+        "runs": 4,
+        "tokens": 512,
+        "tps": 159.41,
+        "full_ms": 875.538,
+        "first_ms": 78.113,
+        "wall_ms": 875.643
+      }
+    },
+    "pack": {
+      "mlx": {
+        "runs": 4,
+        "tokens": 512,
+        "tps": 85.576,
+        "full_ms": 1567.467,
+        "first_ms": 83.888,
+        "wall_ms": 1567.503
+      },
+      "gguf": {
+        "runs": 4,
+        "tokens": 512,
+        "tps": 72.327,
+        "full_ms": 1813.609,
+        "first_ms": 57.1,
+        "wall_ms": 1814.579
+      },
+      "dflash": {
+        "runs": 4,
+        "tokens": 512,
+        "tps": 89.129,
+        "full_ms": 1484.362,
+        "first_ms": 58.993,
+        "wall_ms": 1485.018
+      },
+      "tasor": {
+        "runs": 4,
+        "tokens": 512,
+        "tps": 240.751,
+        "full_ms": 601.879,
+        "first_ms": 74.946,
+        "wall_ms": 601.96
+      }
+    },
+    "trees": {
+      "mlx": {
+        "runs": 4,
+        "tokens": 512,
+        "tps": 85.403,
+        "full_ms": 1569.695,
+        "first_ms": 83.959,
+        "wall_ms": 1569.729
+      },
+      "gguf": {
+        "runs": 4,
+        "tokens": 512,
+        "tps": 73.519,
+        "full_ms": 1813.832,
+        "first_ms": 86.702,
+        "wall_ms": 1814.79
+      },
+      "dflash": {
+        "runs": 4,
+        "tokens": 512,
+        "tps": 73.079,
+        "full_ms": 1827.236,
+        "first_ms": 89.228,
+        "wall_ms": 1828.111
+      },
+      "tasor": {
+        "runs": 4,
+        "tokens": 512,
+        "tps": 244.041,
+        "full_ms": 596.649,
+        "first_ms": 77.08,
+        "wall_ms": 596.738
+      }
+    },
+    "css": {
+      "mlx": {
+        "runs": 4,
+        "tokens": 512,
+        "tps": 85.627,
+        "full_ms": 1568.34,
+        "first_ms": 85.626,
+        "wall_ms": 1568.383
+      },
+      "gguf": {
+        "runs": 4,
+        "tokens": 512,
+        "tps": 72.304,
+        "full_ms": 1841.352,
+        "first_ms": 85.341,
+        "wall_ms": 1842.001
+      },
+      "dflash": {
+        "runs": 4,
+        "tokens": 512,
+        "tps": 163.392,
+        "full_ms": 869.986,
+        "first_ms": 92.41,
+        "wall_ms": 870.69
+      },
+      "tasor": {
+        "runs": 4,
+        "tokens": 512,
+        "tps": 228.048,
+        "full_ms": 638.008,
+        "first_ms": 81.78,
+        "wall_ms": 638.113
+      }
+    },
+    "query": {
+      "mlx": {
+        "runs": 4,
+        "tokens": 512,
+        "tps": 85.268,
+        "full_ms": 1575.809,
+        "first_ms": 86.286,
+        "wall_ms": 1575.849
+      },
+      "gguf": {
+        "runs": 4,
+        "tokens": 512,
+        "tps": 72.755,
+        "full_ms": 1830.67,
+        "first_ms": 85.465,
+        "wall_ms": 1831.388
+      },
+      "dflash": {
+        "runs": 4,
+        "tokens": 512,
+        "tps": 102.994,
+        "full_ms": 1323.061,
+        "first_ms": 90.242,
+        "wall_ms": 1324.182
+      },
+      "tasor": {
+        "runs": 4,
+        "tokens": 512,
+        "tps": 220.842,
+        "full_ms": 654.429,
+        "first_ms": 80.534,
+        "wall_ms": 654.55
+      }
+    },
+    "slots_new_ru_00": {
+      "mlx": {
+        "runs": 4,
+        "tokens": 604,
+        "tps": 85.519,
+        "full_ms": 1953.945,
+        "first_ms": 201.31,
+        "wall_ms": 1953.982
+      },
+      "gguf": {
+        "runs": 4,
+        "tokens": 604,
+        "tps": 72.895,
+        "full_ms": 2264.443,
+        "first_ms": 206.983,
+        "wall_ms": 2265.335
+      },
+      "dflash": {
+        "runs": 4,
+        "tokens": 604,
+        "tps": 342.375,
+        "full_ms": 657.949,
+        "first_ms": 218.486,
+        "wall_ms": 658.725
+      },
+      "tasor": {
+        "runs": 4,
+        "tokens": 604,
+        "tps": 724.055,
+        "full_ms": 403.949,
+        "first_ms": 196.357,
+        "wall_ms": 404.117
+      }
+    },
+    "slots_same_order_00": {
+      "mlx": {
+        "runs": 4,
+        "tokens": 420,
+        "tps": 85.647,
+        "full_ms": 1385.428,
+        "first_ms": 171.493,
+        "wall_ms": 1385.469
+      },
+      "gguf": {
+        "runs": 4,
+        "tokens": 420,
+        "tps": 72.684,
+        "full_ms": 1604.915,
+        "first_ms": 172.281,
+        "wall_ms": 1605.838
+      },
+      "dflash": {
+        "runs": 4,
+        "tokens": 420,
+        "tps": 319.284,
+        "full_ms": 512.143,
+        "first_ms": 187.99,
+        "wall_ms": 512.979
+      },
+      "tasor": {
+        "runs": 4,
+        "tokens": 420,
+        "tps": 715.801,
+        "full_ms": 310.113,
+        "first_ms": 162.197,
+        "wall_ms": 310.299
+      }
+    },
+    "slots_reversed_08": {
+      "mlx": {
+        "runs": 4,
+        "tokens": 832,
+        "tps": 86.225,
+        "full_ms": 2603.185,
+        "first_ms": 202.529,
+        "wall_ms": 2603.224
+      },
+      "gguf": {
+        "runs": 4,
+        "tokens": 832,
+        "tps": 73.711,
+        "full_ms": 3012.014,
+        "first_ms": 202.981,
+        "wall_ms": 3012.912
+      },
+      "dflash": {
+        "runs": 4,
+        "tokens": 832,
+        "tps": 348.986,
+        "full_ms": 815.519,
+        "first_ms": 223.286,
+        "wall_ms": 816.447
+      },
+      "tasor": {
+        "runs": 4,
+        "tokens": 832,
+        "tps": 761.495,
+        "full_ms": 471.22,
+        "first_ms": 200.409,
+        "wall_ms": 471.421
+      }
+    },
+    "slots_triples_00": {
+      "mlx": {
+        "runs": 4,
+        "tokens": 564,
+        "tps": 85.741,
+        "full_ms": 1835.916,
+        "first_ms": 204.136,
+        "wall_ms": 1835.955
+      },
+      "gguf": {
+        "runs": 4,
+        "tokens": 564,
+        "tps": 73.8,
+        "full_ms": 2102.267,
+        "first_ms": 203.942,
+        "wall_ms": 2103.078
+      },
+      "dflash": {
+        "runs": 4,
+        "tokens": 564,
+        "tps": 313.96,
+        "full_ms": 666.318,
+        "first_ms": 224.647,
+        "wall_ms": 667.075
+      },
+      "tasor": {
+        "runs": 4,
+        "tokens": 564,
+        "tps": 662.615,
+        "full_ms": 410.061,
+        "first_ms": 198.159,
+        "wall_ms": 410.258
+      }
+    },
+    "ru_03": {
+      "mlx": {
+        "runs": 4,
+        "tokens": 612,
+        "tps": 85.744,
+        "full_ms": 1977.574,
+        "first_ms": 206.541,
+        "wall_ms": 1977.602
+      },
+      "gguf": {
+        "runs": 4,
+        "tokens": 612,
+        "tps": 72.623,
+        "full_ms": 2298.813,
+        "first_ms": 206.059,
+        "wall_ms": 2299.773
+      },
+      "dflash": {
+        "runs": 4,
+        "tokens": 612,
+        "tps": 338.025,
+        "full_ms": 669.03,
+        "first_ms": 221.065,
+        "wall_ms": 669.911
+      },
+      "tasor": {
+        "runs": 4,
+        "tokens": 612,
+        "tps": 746.095,
+        "full_ms": 403.594,
+        "first_ms": 198.681,
+        "wall_ms": 403.839
+      }
+    },
+    "ru_09": {
+      "mlx": {
+        "runs": 4,
+        "tokens": 612,
+        "tps": 85.67,
+        "full_ms": 1976.558,
+        "first_ms": 202.493,
+        "wall_ms": 1976.603
+      },
+      "gguf": {
+        "runs": 4,
+        "tokens": 612,
+        "tps": 73.137,
+        "full_ms": 2286.314,
+        "first_ms": 207.669,
+        "wall_ms": 2287.14
+      },
+      "dflash": {
+        "runs": 4,
+        "tokens": 612,
+        "tps": 342.915,
+        "full_ms": 664.438,
+        "first_ms": 221.341,
+        "wall_ms": 665.196
+      },
+      "tasor": {
+        "runs": 4,
+        "tokens": 612,
+        "tps": 740.86,
+        "full_ms": 402.427,
+        "first_ms": 198.017,
+        "wall_ms": 402.589
+      }
+    }
+  }
+}

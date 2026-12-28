@@ -1,0 +1,1778 @@
+{
+  "en_00": [
+    [
+      "truck_eta",
+      {
+        "truck": "K76",
+        "depot": "QQ74"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "M27",
+        "depot": "DS38"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "T37",
+        "depot": "BQ44"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "R57",
+        "depot": "GD13"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "D37",
+        "depot": "GI66"
+      }
+    ]
+  ],
+  "ru_00": [
+    [
+      "truck_eta",
+      {
+        "truck": "K76",
+        "depot": "QQ74"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "M27",
+        "depot": "DS38"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "T37",
+        "depot": "BQ44"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "R57",
+        "depot": "GD13"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "D37",
+        "depot": "GI66"
+      }
+    ]
+  ],
+  "csv_ru_00": [
+    [
+      "truck_eta",
+      {
+        "truck": "K76",
+        "depot": "QQ74"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "M27",
+        "depot": "DS38"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "T37",
+        "depot": "BQ44"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "R57",
+        "depot": "GD13"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "D37",
+        "depot": "GI66"
+      }
+    ]
+  ],
+  "en_01": [
+    [
+      "truck_eta",
+      {
+        "truck": "R92",
+        "depot": "EE88"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "D28",
+        "depot": "UF32"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "H15",
+        "depot": "HL45"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "E13",
+        "depot": "GH35"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "F28",
+        "depot": "HE43"
+      }
+    ]
+  ],
+  "ru_01": [
+    [
+      "truck_eta",
+      {
+        "truck": "R92",
+        "depot": "EE88"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "D28",
+        "depot": "UF32"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "H15",
+        "depot": "HL45"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "E13",
+        "depot": "GH35"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "F28",
+        "depot": "HE43"
+      }
+    ]
+  ],
+  "csv_ru_01": [
+    [
+      "truck_eta",
+      {
+        "truck": "R92",
+        "depot": "EE88"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "D28",
+        "depot": "UF32"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "H15",
+        "depot": "HL45"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "E13",
+        "depot": "GH35"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "F28",
+        "depot": "HE43"
+      }
+    ]
+  ],
+  "en_02": [
+    [
+      "truck_eta",
+      {
+        "truck": "L34",
+        "depot": "LY28"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "V77",
+        "depot": "OG30"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "I35",
+        "depot": "AT59"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "G63",
+        "depot": "IF49"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "E41",
+        "depot": "NA46"
+      }
+    ]
+  ],
+  "ru_02": [
+    [
+      "truck_eta",
+      {
+        "truck": "L34",
+        "depot": "LY28"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "V77",
+        "depot": "OG30"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "I35",
+        "depot": "AT59"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "G63",
+        "depot": "IF49"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "E41",
+        "depot": "NA46"
+      }
+    ]
+  ],
+  "csv_ru_02": [
+    [
+      "truck_eta",
+      {
+        "truck": "L34",
+        "depot": "LY28"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "V77",
+        "depot": "OG30"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "I35",
+        "depot": "AT59"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "G63",
+        "depot": "IF49"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "E41",
+        "depot": "NA46"
+      }
+    ]
+  ],
+  "en_03": [
+    [
+      "truck_eta",
+      {
+        "truck": "P63",
+        "depot": "SI41"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "I57",
+        "depot": "LW16"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "C69",
+        "depot": "YZ77"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "A49",
+        "depot": "QD46"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "M82",
+        "depot": "YD91"
+      }
+    ]
+  ],
+  "ru_03": [
+    [
+      "truck_eta",
+      {
+        "truck": "P63",
+        "depot": "SI41"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "I57",
+        "depot": "LW16"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "C69",
+        "depot": "YZ77"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "A49",
+        "depot": "QD46"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "M82",
+        "depot": "YD91"
+      }
+    ]
+  ],
+  "csv_ru_03": [
+    [
+      "truck_eta",
+      {
+        "truck": "P63",
+        "depot": "SI41"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "I57",
+        "depot": "LW16"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "C69",
+        "depot": "YZ77"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "A49",
+        "depot": "QD46"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "M82",
+        "depot": "YD91"
+      }
+    ]
+  ],
+  "en_04": [
+    [
+      "truck_eta",
+      {
+        "truck": "I12",
+        "depot": "TD43"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "H56",
+        "depot": "UD21"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "Q34",
+        "depot": "BH39"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "I33",
+        "depot": "TV23"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "U72",
+        "depot": "YR48"
+      }
+    ]
+  ],
+  "ru_04": [
+    [
+      "truck_eta",
+      {
+        "truck": "I12",
+        "depot": "TD43"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "H56",
+        "depot": "UD21"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "Q34",
+        "depot": "BH39"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "I33",
+        "depot": "TV23"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "U72",
+        "depot": "YR48"
+      }
+    ]
+  ],
+  "csv_ru_04": [
+    [
+      "truck_eta",
+      {
+        "truck": "I12",
+        "depot": "TD43"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "H56",
+        "depot": "UD21"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "Q34",
+        "depot": "BH39"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "I33",
+        "depot": "TV23"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "U72",
+        "depot": "YR48"
+      }
+    ]
+  ],
+  "en_05": [
+    [
+      "truck_eta",
+      {
+        "truck": "S34",
+        "depot": "AP16"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "C68",
+        "depot": "TC74"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "T46",
+        "depot": "GC77"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "Z45",
+        "depot": "LD23"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "B37",
+        "depot": "BA49"
+      }
+    ]
+  ],
+  "ru_05": [
+    [
+      "truck_eta",
+      {
+        "truck": "S34",
+        "depot": "AP16"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "C68",
+        "depot": "TC74"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "T46",
+        "depot": "GC77"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "Z45",
+        "depot": "LD23"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "B37",
+        "depot": "BA49"
+      }
+    ]
+  ],
+  "csv_ru_05": [
+    [
+      "truck_eta",
+      {
+        "truck": "S34",
+        "depot": "AP16"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "C68",
+        "depot": "TC74"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "T46",
+        "depot": "GC77"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "Z45",
+        "depot": "LD23"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "B37",
+        "depot": "BA49"
+      }
+    ]
+  ],
+  "en_06": [
+    [
+      "truck_eta",
+      {
+        "truck": "Z73",
+        "depot": "CK14"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "U18",
+        "depot": "YL79"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "J76",
+        "depot": "HS38"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "S39",
+        "depot": "KB81"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "X94",
+        "depot": "KO80"
+      }
+    ]
+  ],
+  "ru_06": [
+    [
+      "truck_eta",
+      {
+        "truck": "Z73",
+        "depot": "CK14"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "U18",
+        "depot": "YL79"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "J76",
+        "depot": "HS38"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "S39",
+        "depot": "KB81"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "X94",
+        "depot": "KO80"
+      }
+    ]
+  ],
+  "csv_ru_06": [
+    [
+      "truck_eta",
+      {
+        "truck": "Z73",
+        "depot": "CK14"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "U18",
+        "depot": "YL79"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "J76",
+        "depot": "HS38"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "S39",
+        "depot": "KB81"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "X94",
+        "depot": "KO80"
+      }
+    ]
+  ],
+  "en_07": [
+    [
+      "truck_eta",
+      {
+        "truck": "W33",
+        "depot": "ZC42"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "N51",
+        "depot": "MT97"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "V38",
+        "depot": "VD97"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "S60",
+        "depot": "XW76"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "M24",
+        "depot": "LV53"
+      }
+    ]
+  ],
+  "ru_07": [
+    [
+      "truck_eta",
+      {
+        "truck": "W33",
+        "depot": "ZC42"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "N51",
+        "depot": "MT97"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "V38",
+        "depot": "VD97"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "S60",
+        "depot": "XW76"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "M24",
+        "depot": "LV53"
+      }
+    ]
+  ],
+  "csv_ru_07": [
+    [
+      "truck_eta",
+      {
+        "truck": "W33",
+        "depot": "ZC42"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "N51",
+        "depot": "MT97"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "V38",
+        "depot": "VD97"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "S60",
+        "depot": "XW76"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "M24",
+        "depot": "LV53"
+      }
+    ]
+  ],
+  "en_08": [
+    [
+      "truck_eta",
+      {
+        "truck": "J51",
+        "depot": "XM10"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "K35",
+        "depot": "PU28"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "N78",
+        "depot": "KQ95"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "S89",
+        "depot": "JB54"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "S12",
+        "depot": "ZD91"
+      }
+    ]
+  ],
+  "ru_08": [
+    [
+      "truck_eta",
+      {
+        "truck": "J51",
+        "depot": "XM10"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "K35",
+        "depot": "PU28"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "N78",
+        "depot": "KQ95"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "S89",
+        "depot": "JB54"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "S12",
+        "depot": "ZD91"
+      }
+    ]
+  ],
+  "csv_ru_08": [
+    [
+      "truck_eta",
+      {
+        "truck": "J51",
+        "depot": "XM10"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "K35",
+        "depot": "PU28"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "N78",
+        "depot": "KQ95"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "S89",
+        "depot": "JB54"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "S12",
+        "depot": "ZD91"
+      }
+    ]
+  ],
+  "en_09": [
+    [
+      "truck_eta",
+      {
+        "truck": "C76",
+        "depot": "ZS89"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "C80",
+        "depot": "WU35"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "L12",
+        "depot": "ZJ71"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "C24",
+        "depot": "HJ62"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "V87",
+        "depot": "YK85"
+      }
+    ]
+  ],
+  "ru_09": [
+    [
+      "truck_eta",
+      {
+        "truck": "C76",
+        "depot": "ZS89"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "C80",
+        "depot": "WU35"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "L12",
+        "depot": "ZJ71"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "C24",
+        "depot": "HJ62"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "V87",
+        "depot": "YK85"
+      }
+    ]
+  ],
+  "csv_ru_09": [
+    [
+      "truck_eta",
+      {
+        "truck": "C76",
+        "depot": "ZS89"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "C80",
+        "depot": "WU35"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "L12",
+        "depot": "ZJ71"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "C24",
+        "depot": "HJ62"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "V87",
+        "depot": "YK85"
+      }
+    ]
+  ],
+  "en_10": [
+    [
+      "truck_eta",
+      {
+        "truck": "M52",
+        "depot": "UL46"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "Y57",
+        "depot": "NU84"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "C70",
+        "depot": "KE86"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "U26",
+        "depot": "UZ88"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "M14",
+        "depot": "PB35"
+      }
+    ]
+  ],
+  "ru_10": [
+    [
+      "truck_eta",
+      {
+        "truck": "M52",
+        "depot": "UL46"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "Y57",
+        "depot": "NU84"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "C70",
+        "depot": "KE86"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "U26",
+        "depot": "UZ88"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "M14",
+        "depot": "PB35"
+      }
+    ]
+  ],
+  "csv_ru_10": [
+    [
+      "truck_eta",
+      {
+        "truck": "M52",
+        "depot": "UL46"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "Y57",
+        "depot": "NU84"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "C70",
+        "depot": "KE86"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "U26",
+        "depot": "UZ88"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "M14",
+        "depot": "PB35"
+      }
+    ]
+  ],
+  "en_11": [
+    [
+      "truck_eta",
+      {
+        "truck": "L48",
+        "depot": "FN82"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "K47",
+        "depot": "US96"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "W57",
+        "depot": "WZ47"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "U31",
+        "depot": "YQ33"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "M33",
+        "depot": "FF36"
+      }
+    ]
+  ],
+  "ru_11": [
+    [
+      "truck_eta",
+      {
+        "truck": "L48",
+        "depot": "FN82"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "K47",
+        "depot": "US96"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "W57",
+        "depot": "WZ47"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "U31",
+        "depot": "YQ33"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "M33",
+        "depot": "FF36"
+      }
+    ]
+  ],
+  "csv_ru_11": [
+    [
+      "truck_eta",
+      {
+        "truck": "L48",
+        "depot": "FN82"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "K47",
+        "depot": "US96"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "W57",
+        "depot": "WZ47"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "U31",
+        "depot": "YQ33"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "M33",
+        "depot": "FF36"
+      }
+    ]
+  ],
+  "en_12": [
+    [
+      "truck_eta",
+      {
+        "truck": "G60",
+        "depot": "LU17"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "M21",
+        "depot": "VS22"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "V91",
+        "depot": "GO16"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "R79",
+        "depot": "JK90"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "K34",
+        "depot": "AK43"
+      }
+    ]
+  ],
+  "ru_12": [
+    [
+      "truck_eta",
+      {
+        "truck": "G60",
+        "depot": "LU17"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "M21",
+        "depot": "VS22"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "V91",
+        "depot": "GO16"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "R79",
+        "depot": "JK90"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "K34",
+        "depot": "AK43"
+      }
+    ]
+  ],
+  "csv_ru_12": [
+    [
+      "truck_eta",
+      {
+        "truck": "G60",
+        "depot": "LU17"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "M21",
+        "depot": "VS22"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "V91",
+        "depot": "GO16"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "R79",
+        "depot": "JK90"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "K34",
+        "depot": "AK43"
+      }
+    ]
+  ],
+  "en_13": [
+    [
+      "truck_eta",
+      {
+        "truck": "R52",
+        "depot": "ZU12"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "C37",
+        "depot": "NQ76"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "F41",
+        "depot": "QK52"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "I15",
+        "depot": "VY17"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "R32",
+        "depot": "TA75"
+      }
+    ]
+  ],
+  "ru_13": [
+    [
+      "truck_eta",
+      {
+        "truck": "R52",
+        "depot": "ZU12"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "C37",
+        "depot": "NQ76"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "F41",
+        "depot": "QK52"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "I15",
+        "depot": "VY17"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "R32",
+        "depot": "TA75"
+      }
+    ]
+  ],
+  "csv_ru_13": [
+    [
+      "truck_eta",
+      {
+        "truck": "R52",
+        "depot": "ZU12"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "C37",
+        "depot": "NQ76"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "F41",
+        "depot": "QK52"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "I15",
+        "depot": "VY17"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "R32",
+        "depot": "TA75"
+      }
+    ]
+  ],
+  "en_14": [
+    [
+      "truck_eta",
+      {
+        "truck": "B20",
+        "depot": "PV29"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "F20",
+        "depot": "JQ87"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "I16",
+        "depot": "QC30"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "H63",
+        "depot": "NA64"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "U15",
+        "depot": "LI98"
+      }
+    ]
+  ],
+  "ru_14": [
+    [
+      "truck_eta",
+      {
+        "truck": "B20",
+        "depot": "PV29"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "F20",
+        "depot": "JQ87"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "I16",
+        "depot": "QC30"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "H63",
+        "depot": "NA64"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "U15",
+        "depot": "LI98"
+      }
+    ]
+  ],
+  "csv_ru_14": [
+    [
+      "truck_eta",
+      {
+        "truck": "B20",
+        "depot": "PV29"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "F20",
+        "depot": "JQ87"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "I16",
+        "depot": "QC30"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "H63",
+        "depot": "NA64"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "U15",
+        "depot": "LI98"
+      }
+    ]
+  ],
+  "en_15": [
+    [
+      "truck_eta",
+      {
+        "truck": "W44",
+        "depot": "PJ22"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "U50",
+        "depot": "LV37"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "W20",
+        "depot": "LX98"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "H55",
+        "depot": "CH75"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "R44",
+        "depot": "JS35"
+      }
+    ]
+  ],
+  "ru_15": [
+    [
+      "truck_eta",
+      {
+        "truck": "W44",
+        "depot": "PJ22"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "U50",
+        "depot": "LV37"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "W20",
+        "depot": "LX98"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "H55",
+        "depot": "CH75"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "R44",
+        "depot": "JS35"
+      }
+    ]
+  ],
+  "csv_ru_15": [
+    [
+      "truck_eta",
+      {
+        "truck": "W44",
+        "depot": "PJ22"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "U50",
+        "depot": "LV37"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "W20",
+        "depot": "LX98"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "H55",
+        "depot": "CH75"
+      }
+    ],
+    [
+      "truck_eta",
+      {
+        "truck": "R44",
+        "depot": "JS35"
+      }
+    ]
+  ]
+}

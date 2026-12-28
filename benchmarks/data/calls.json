@@ -1,0 +1,86 @@
+{
+  "eta_174": {
+    "id": "eta_174",
+    "input_hash": "b79115690aedc7e5ed034c9a8ee26de4e9dd20b6548785787c73ce76993656a9",
+    "n": 153,
+    "eos": true,
+    "desired_calls": 5,
+    "starts": 5,
+    "ends": 5,
+    "exact_only": true,
+    "exact_with_possible_prefix": true,
+    "output_sha256": "8ada3b6618c1f8e2202b4c6363625e457736bd942ac2619b9854329edadaaab6"
+  },
+  "eta_512": {
+    "id": "eta_512",
+    "input_hash": "dbdebd28f219e2cd6aa83b4c842731b38b006dc49d3e1155be89229f86518bfe",
+    "n": 153,
+    "eos": true,
+    "desired_calls": 5,
+    "starts": 5,
+    "ends": 5,
+    "exact_only": true,
+    "exact_with_possible_prefix": true,
+    "output_sha256": "8ada3b6618c1f8e2202b4c6363625e457736bd942ac2619b9854329edadaaab6"
+  },
+  "eta_4352": {
+    "id": "eta_4352",
+    "input_hash": "7392ecbf1ce0900ba172ef1522ace120307a5c4392640e5500c7f3cebce8eb82",
+    "n": 153,
+    "eos": true,
+    "desired_calls": 5,
+    "starts": 5,
+    "ends": 5,
+    "exact_only": true,
+    "exact_with_possible_prefix": true,
+    "output_sha256": "8ada3b6618c1f8e2202b4c6363625e457736bd942ac2619b9854329edadaaab6"
+  },
+  "eta_8448": {
+    "id": "eta_8448",
+    "input_hash": "66377dc8184d43602354dadca57009e8171ec99658cce10d33d68ccd41f51b49",
+    "n": 153,
+    "eos": true,
+    "desired_calls": 5,
+    "starts": 5,
+    "ends": 5,
+    "exact_only": true,
+    "exact_with_possible_prefix": true,
+    "output_sha256": "8ada3b6618c1f8e2202b4c6363625e457736bd942ac2619b9854329edadaaab6"
+  },
+  "eta_16640": {
+    "id": "eta_16640",
+    "input_hash": "f7847d2d77fe4f8c463e2aaf9a5b8b90c2c20564fc9344826be91bb11d525327",
+    "n": 153,
+    "eos": true,
+    "desired_calls": 5,
+    "starts": 5,
+    "ends": 5,
+    "exact_only": true,
+    "exact_with_possible_prefix": true,
+    "output_sha256": "8ada3b6618c1f8e2202b4c6363625e457736bd942ac2619b9854329edadaaab6"
+  },
+  "eta_32000": {
+    "id": "eta_32000",
+    "input_hash": "ab21f8da444b3e3b45d2263989b37fe7b2d0ad3c0f57e685400926d2c93fcb4c",
+    "n": 153,
+    "eos": true,
+    "desired_calls": 5,
+    "starts": 5,
+    "ends": 5,
+    "exact_only": true,
+    "exact_with_possible_prefix": true,
+    "output_sha256": "8ada3b6618c1f8e2202b4c6363625e457736bd942ac2619b9854329edadaaab6"
+  },
+  "eta_64768": {
+    "id": "eta_64768",
+    "input_hash": "a54eb7711af47d9f43a1604bc44917cda8b96c6f974769f18d3a072f90f46dd5",
+    "n": 153,
+    "eos": true,
+    "desired_calls": 5,
+    "starts": 5,
+    "ends": 5,
+    "exact_only": true,
+    "exact_with_possible_prefix": true,
+    "output_sha256": "8ada3b6618c1f8e2202b4c6363625e457736bd942ac2619b9854329edadaaab6"
+  }
+}
