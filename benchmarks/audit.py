@@ -40,7 +40,11 @@ def integrity():
         p = ROOT / name
         require(not p.is_symlink() and p.resolve().is_relative_to(ROOT), name)
         require(sha(p.read_bytes()) == h, "Checksum mismatch " + name)
-    for path in sorted((ROOT / "proofs").glob("*.lean")):
+    # macOS may place binary ._*.lean sidecars next to the sources on exFAT.
+    proofs = {ROOT / name for name in files if name.startswith("proofs/") and name.endswith(".lean")}
+    sources = {p for p in (ROOT / "proofs").glob("*.lean") if not p.name.startswith("._")}
+    require(proofs == sources and len(proofs) == 6, "proof inventory")
+    for path in sorted(proofs):
         log = (path.parent / (path.stem.lower() + "-check.txt")).read_text("utf-8")
         require(sha(path.read_bytes()) in log and "sorryAx" not in log and "error:" not in log, path)
 
