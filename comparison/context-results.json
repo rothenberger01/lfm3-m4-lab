@@ -1,0 +1,378 @@
+{
+  "512": {
+    "mlx": {
+      "tps": 85.7604,
+      "tokens": 1664,
+      "distinct_outputs": 2,
+      "reused": [
+        0
+      ],
+      "round_tps": [
+        84.9558,
+        85.8139,
+        85.9023,
+        86.3819
+      ],
+      "per_task": {
+        "prose": 86.0705,
+        "code": 85.4965
+      }
+    },
+    "gguf": {
+      "tps": 73.5557,
+      "tokens": 1664,
+      "distinct_outputs": 2,
+      "reused": [
+        0,
+        508
+      ],
+      "round_tps": [
+        71.9848,
+        73.0434,
+        75.7692,
+        73.5279
+      ],
+      "per_task": {
+        "prose": 73.0757,
+        "code": 73.9719
+      }
+    },
+    "dflash": {
+      "tps": 72.1568,
+      "tokens": 1664,
+      "distinct_outputs": 2,
+      "reused": [
+        0,
+        508
+      ],
+      "round_tps": [
+        71.3223,
+        69.5951,
+        75.0286,
+        72.9027
+      ],
+      "per_task": {
+        "prose": 59.0443,
+        "code": 89.1057
+      },
+      "accepted": 1072,
+      "drafted": 8500
+    },
+    "tasor": {
+      "tps": 222.294,
+      "tokens": 1664,
+      "distinct_outputs": 2,
+      "reused": [
+        0
+      ],
+      "round_tps": [
+        221.0132,
+        223.7038,
+        221.9936,
+        222.4821
+      ],
+      "per_task": {
+        "prose": 173.2416,
+        "code": 293.4628
+      }
+    },
+    "mlx_tasor": {
+      "same": 8,
+      "right_over_left": 2.592
+    },
+    "gguf_dflash": {
+      "same": 8,
+      "right_over_left": 0.981
+    },
+    "mlx_gguf": {
+      "same": 0,
+      "right_over_left": 0.858
+    },
+    "dflash_tasor": {
+      "same": 0,
+      "right_over_left": 3.081
+    }
+  },
+  "4352": {
+    "mlx": {
+      "tps": 76.6114,
+      "tokens": 1664,
+      "distinct_outputs": 2,
+      "reused": [
+        4096
+      ],
+      "round_tps": [
+        78.3896,
+        77.0914,
+        75.9933,
+        75.0521
+      ],
+      "per_task": {
+        "prose": 76.5497,
+        "code": 76.6644
+      }
+    },
+    "gguf": {
+      "tps": 71.5916,
+      "tokens": 1664,
+      "distinct_outputs": 2,
+      "reused": [
+        3836,
+        4348
+      ],
+      "round_tps": [
+        72.8332,
+        72.7213,
+        73.9965,
+        67.217
+      ],
+      "per_task": {
+        "prose": 71.0367,
+        "code": 72.0738
+      }
+    },
+    "dflash": {
+      "tps": 56.3737,
+      "tokens": 1664,
+      "distinct_outputs": 2,
+      "reused": [
+        3836,
+        4348
+      ],
+      "round_tps": [
+        57.5059,
+        56.7639,
+        56.0165,
+        55.2584
+      ],
+      "per_task": {
+        "prose": 55.4804,
+        "code": 57.162
+      },
+      "accepted": 1064,
+      "drafted": 8356
+    },
+    "tasor": {
+      "tps": 184.7859,
+      "tokens": 1664,
+      "distinct_outputs": 2,
+      "reused": [
+        4288
+      ],
+      "round_tps": [
+        186.6736,
+        187.3185,
+        181.566,
+        183.7024
+      ],
+      "per_task": {
+        "prose": 158.6679,
+        "code": 215.1143
+      }
+    },
+    "mlx_tasor": {
+      "same": 8,
+      "right_over_left": 2.412
+    },
+    "gguf_dflash": {
+      "same": 8,
+      "right_over_left": 0.787
+    },
+    "mlx_gguf": {
+      "same": 0,
+      "right_over_left": 0.934
+    },
+    "dflash_tasor": {
+      "same": 0,
+      "right_over_left": 3.278
+    }
+  },
+  "32000": {
+    "mlx": {
+      "tps": 62.8327,
+      "tokens": 1664,
+      "distinct_outputs": 2,
+      "reused": [
+        30720
+      ],
+      "round_tps": [
+        62.5794,
+        62.3264,
+        63.3892,
+        63.0465
+      ],
+      "per_task": {
+        "prose": 62.858,
+        "code": 62.811
+      }
+    },
+    "gguf": {
+      "tps": 47.6725,
+      "tokens": 1664,
+      "distinct_outputs": 2,
+      "reused": [
+        31484,
+        31996
+      ],
+      "round_tps": [
+        47.5361,
+        47.8652,
+        47.8824,
+        47.4099
+      ],
+      "per_task": {
+        "prose": 48.5073,
+        "code": 46.98
+      }
+    },
+    "dflash": {
+      "tps": 34.0931,
+      "tokens": 1664,
+      "distinct_outputs": 2,
+      "reused": [
+        31484,
+        31996
+      ],
+      "round_tps": [
+        33.7358,
+        33.7422,
+        33.8572,
+        35.0737
+      ],
+      "per_task": {
+        "prose": 32.2655,
+        "code": 35.8314
+      },
+      "accepted": 1100,
+      "drafted": 8000
+    },
+    "tasor": {
+      "tps": 114.8496,
+      "tokens": 1664,
+      "distinct_outputs": 2,
+      "reused": [
+        31936
+      ],
+      "round_tps": [
+        114.4322,
+        114.3015,
+        115.4896,
+        115.1836
+      ],
+      "per_task": {
+        "prose": 105.6581,
+        "code": 124.0959
+      }
+    },
+    "mlx_tasor": {
+      "same": 8,
+      "right_over_left": 1.828
+    },
+    "gguf_dflash": {
+      "same": 8,
+      "right_over_left": 0.715
+    },
+    "mlx_gguf": {
+      "same": 0,
+      "right_over_left": 0.759
+    },
+    "dflash_tasor": {
+      "same": 0,
+      "right_over_left": 3.369
+    }
+  },
+  "64768": {
+    "mlx": {
+      "tps": 48.9704,
+      "tokens": 1664,
+      "distinct_outputs": 2,
+      "reused": [
+        63488
+      ],
+      "round_tps": [
+        49.0127,
+        48.873,
+        48.897,
+        49.0998
+      ],
+      "per_task": {
+        "prose": 48.8666,
+        "code": 49.0598
+      }
+    },
+    "gguf": {
+      "tps": 35.5133,
+      "tokens": 1664,
+      "distinct_outputs": 2,
+      "reused": [
+        64252,
+        64764
+      ],
+      "round_tps": [
+        39.3899,
+        35.7764,
+        32.8484,
+        34.6593
+      ],
+      "per_task": {
+        "prose": 34.8042,
+        "code": 36.1441
+      }
+    },
+    "dflash": {
+      "tps": 26.2329,
+      "tokens": 1664,
+      "distinct_outputs": 2,
+      "reused": [
+        64252,
+        64764
+      ],
+      "round_tps": [
+        26.9872,
+        24.8503,
+        26.1538,
+        27.0643
+      ],
+      "per_task": {
+        "prose": 21.2684,
+        "code": 32.7882
+      },
+      "accepted": 1152,
+      "drafted": 7168
+    },
+    "tasor": {
+      "tps": 79.1961,
+      "tokens": 1664,
+      "distinct_outputs": 2,
+      "reused": [
+        64704
+      ],
+      "round_tps": [
+        79.0512,
+        78.8999,
+        79.5921,
+        79.2448
+      ],
+      "per_task": {
+        "prose": 78.1435,
+        "code": 80.1205
+      }
+    },
+    "mlx_tasor": {
+      "same": 8,
+      "right_over_left": 1.617
+    },
+    "gguf_dflash": {
+      "same": 8,
+      "right_over_left": 0.739
+    },
+    "mlx_gguf": {
+      "same": 0,
+      "right_over_left": 0.725
+    },
+    "dflash_tasor": {
+      "same": 0,
+      "right_over_left": 3.019
+    }
+  }
+}

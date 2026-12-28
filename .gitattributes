@@ -11,3 +11,4 @@ benchmarks/proofs/** -text
 comparison/*.json -text
 comparison/*.jsonl -text
 comparison/run.py -text
+comparison/context_run.py -text

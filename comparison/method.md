@@ -53,3 +53,22 @@ python3 comparison/report.py baselines.jsonl
 ~~~
 
 The default command runs the three public modes, filtered from the same schedule. Select `--modes gguf dflash` for the same-checkpoint DFlash2 comparison alone or `--modes mlx` for MLX-LM. Each output path must be new. The optional `tasor` mode needs the private research runtime and prebuilt model metadata. This release includes its measured outputs and selected source files. It cannot rebuild the full engine. No model weights are bundled.
+
+## Separate long-context controls
+
+The [long-context comparison](../benchmarks/context.md) adds two llama.cpp modes to an earlier MLX-LM and TASOR experiment. Use the same server and GGUF paths as above. The following commands run **only llama.cpp**, first with one configuration and then the other at each input length. Neither the TASOR runtime nor MLX is needed.
+
+~~~sh
+python3 comparison/context_run.py local-context.jsonl
+python3 comparison/context_check.py --log local-context.jsonl
+~~~
+
+The checker compares the new GGUF records with the original MLX-LM and TASOR traces. It expects the complete schedule. For an isolated measurement, the runner also accepts `--lengths 512 4352` or `--modes dflash`. Run `python3 comparison/context_check.py` without arguments to check the archived four-mode table offline.
+
+We selected the exact token arrays and output caps recorded in [the original input file](../benchmarks/data/inputs.jsonl). All four paths process the same eight arrays. At each length, one prompt requests prose and one requests code. Each gets four repetitions. The call and code examples in the 224-request test above belong to a different suite.
+
+For each input length N the [runner](context_run.py) starts a fresh single-slot server per mode with a context capacity of N + 512. It uses greedy decoding, flash attention, four CPU threads and GPU offload. Both modes use GGUF QAD-Q4_0. Only the speculative mode adds `draft-dflash2`, the Q4_0 draft file and a maximum of 15 proposed tokens. The stock path never imports or calls TASOR. At 512 and 32,000 the speculative mode ran first. At 4,352 and 64,768 the plain mode ran first.
+
+The first request per server generates 24 tokens on the prose prompt to prime the model. We retain those eight rows with `rep = -1` and exclude them from all rates. Measured pairs follow prose/code, code/prose, prose/code, code/prose. The slot can reuse its preceding input. The server reports the reused count per request. That count differs between engines, so the comparison covers only generation after the first token. We pool the sum of generated tokens minus one per response and divide by the sum of decode seconds. For llama.cpp the duration is the server's `predicted_ms`. The original runs use `total_ms - ttft_ms`.
+
+The [recorded GGUF rows](context-gguf.jsonl) include the complete output IDs, accepted and proposed draft tokens, and caller-side timing boundaries. The [computed results](context-results.json) also show the text and code rates separately, cache reuse and exact output comparisons. The [offline checker](context_check.py) validates the schedule, input hashes, caps and draft activity. A separate [benchmark audit](../benchmarks/audit.py) verifies the earlier runs.

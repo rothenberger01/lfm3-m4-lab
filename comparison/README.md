@@ -2,6 +2,8 @@
 
 [Results in JSON](results.json) · [Protocol and fresh runs](method.md) · [Prompts](prompts.json) · [All 224 requests](m4.jsonl) · [Outputs](outputs.json) · [Back to the overview](../README.md)
 
+For the separate writing and coding comparison from 512 to 64,768 input tokens, see [long context with and without stock DFlash2](../benchmarks/context.md).
+
 **On four function-calling prompts, all four setups generated exactly the same 2,420 token IDs per setup across four rounds.** Each request asked for four to eight calls. Sequential MLX-LM averaged 1,945 ms to finish. Stock llama.cpp with DFlash2 took 663 ms. TASOR took 399 ms. Each generated call matched its expected arguments and order. We timed the model writing the calls. The functions never ran.
 
 ## One change you can isolate

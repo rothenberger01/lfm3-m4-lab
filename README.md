@@ -12,6 +12,14 @@ We ran the unmodified llama.cpp server bundled with LM Studio directly. The two 
 
 One stream, four prompts per column plus two familiar dispatch prompts reported separately, four rounds, 224 timed runs. These are reused synthetic examples. [All results and tables](comparison/) · [Protocol and baseline runner](comparison/method.md) · [Decoded answers](comparison/outputs.json)
 
+## What happens with longer inputs?
+
+On the same two prose and code tasks at 64,768 input tokens, standalone llama.cpp reached **35.51 tok/s** with drafting off and **26.23 tok/s** with stock DFlash2. MLX-LM reached **48.97** and TASOR reached **79.20 tok/s**. The GGUF pair and MLX pair were measured separately. The inputs matched across pairs, while the target weights and generated answers differed.
+
+![Long-context decode after the first token on four configurations, using two prompts per length and four runs per prompt.](benchmarks/figures/context-four.png)
+
+[Four lengths, stock DFlash2 acceptance and output checks](benchmarks/context.md) · [Run the two llama.cpp modes](comparison/method.md#separate-long-context-controls)
+
 ## Why structured calls are fast
 
 In a separate experiment, we asked LFM3-1.7B to prepare five dispatch calls. The first token was already available. Our engine proposed the rest from the function schema and the five truck–depot pairs in the request. LFM3 accepted 80 tokens, then 72. The original path took 20 passes to produce the same 153 IDs.
@@ -29,7 +37,6 @@ We fixed 44 new prompts, including swapped field order, extra arguments and inst
 | Separate experiments on the same M4 | Observation | Comparison |
 |---|---|---|
 | [Text and code](benchmarks/#mixed-prompts) | 202.72 and 246.03 tok/s | 12 writing and 10 coding prompts, four repeats each |
-| [64,768 input tokens](benchmarks/context.md) | 48.97 to 79.20 tok/s | Sequential MLX and our engine, eight alternating pairs across two prompts |
 | [129,280 input tokens](benchmarks/context.md#peak-memory) | 5.56 to 3.94 GiB | Peak process memory with two copies of attention history versus one |
 | [Synthetic store](agents/reports/reservations.md) | Two guides scored 0/8 | One saved zero reservations, the other saved eight and gave no final replies |
 | [Integer rounding](rounding/) | 16,777,216 programs yield 185,408 functions | Six divisions by two with period-four tie rules. Separate proofs in Lean |

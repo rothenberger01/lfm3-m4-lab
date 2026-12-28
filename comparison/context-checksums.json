@@ -1,0 +1,8 @@
+{
+  "context-gguf.jsonl": "f9fd60627f77725d404920fbdd7a68842c33ffb640358cc787ccd67fdd16952f",
+  "context-results.json": "8390ef6301a9ed7532cdd8cebd0c3b7aa19f696f908b5d137e6cef876990e884",
+  "context_run.py": "b4d1ebcf88761d111f1a3c3d588fbc26b6876339fa39336ec155d05225a527dd",
+  "run.py": "93f2bc708986809166e22c4caf3b1b9fce3e46941aff20e696c3a25f5e815d15",
+  "plan.json": "0b9107ff85c93984c3445d4fe539f6551e301d7134eeee2bddd99a97fe6cc438",
+  "platform.json": "56d18871646ea2b86729794d22b76effd1038f381da9a347adcb2b0c299b0e07"
+}
