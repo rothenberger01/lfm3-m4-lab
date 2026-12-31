@@ -1,0 +1,38 @@
+{
+  "v24": {
+    "layers": {
+      "8": "8-16-8-single_all_hfma",
+      "16": "8-16-8-single_all_hfma",
+      "24": "8-16-8-single_pack_all_hfma",
+      "32": "8-16-8-single_pack_all_hfma",
+      "40": "8-16-8-single_pack_all_hfma",
+      "48": "8-16-8-single_pack_all_hfma",
+      "56": "4-16-8-single_pack_all_hfma",
+      "64": "4-16-8-single_pack_all_hfma",
+      "72": "4-16-8-single_pack_all_hfma",
+      "80": "4-16-8-single_pack_all_hfma"
+    },
+    "prices": {
+      "8": 13.267417,
+      "16": 21.120625,
+      "24": 30.260979,
+      "32": 38.941062,
+      "40": 47.808437,
+      "48": 56.917645,
+      "56": 65.797458,
+      "64": 74.394583,
+      "72": 84.491458,
+      "80": 93.716459
+    },
+    "narrow": {
+      "w1": "res_8_8_8_outer_pair_hfma",
+      "w2": "res_8_8_8_outer_pair_hfma",
+      "w13": "res_4_16_8_outer_single_hfma"
+    },
+    "shared": true,
+    "resume": true,
+    "switch": 0.036334,
+    "move": 0.426333,
+    "quick": 15.553455
+  }
+}

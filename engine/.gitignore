@@ -1,0 +1,12 @@
+.tasor/
+fast/bin/
+*.dylib
+*.gguf
+*.safetensors
+*.np[yz]
+*.bin
+*.log
+*.mlmodelc
+*.o
+*.air
+*.metallib

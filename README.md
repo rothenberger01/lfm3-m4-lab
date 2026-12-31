@@ -1,6 +1,6 @@
 # LFM3 on a 16 GB Mac mini M4
 
-[Four-mode benchmark](comparison/) · [Tool calls](benchmarks/) · [Long context](benchmarks/context.md) · [Agent evaluations](agents/) · [Lean proofs](rounding/) · [Russian version](README.ru.md)
+[Build TASOR](engine/) · [Four-mode benchmark](comparison/) · [Tool calls](benchmarks/) · [Long context](benchmarks/context.md) · [Agent evaluations](agents/) · [Lean proofs](rounding/) · [Russian version](README.ru.md)
 
 **TASOR generated the same function calls in 399 ms per request on average, compared with 663 ms for stock DFlash2 and 1,945 ms for MLX-LM.** We gave LFM3-1.7B four prompts about shipments, orders and inventory. Across four rounds, all four setups produced identical output sequences totaling 2,420 token IDs per setup. Every call had the expected arguments.
 
@@ -8,9 +8,24 @@
 
 **Why did stock DFlash2 slow down prose?** On the same GGUF weights the main model accepted 8% of draft tokens on prose and 84% on tool calls. Drafting cost more than it saved on prose, dropping decode from 74.1 to 55.0 tokens/s. On calls it raised decode from 73.3 to 333.4.
 
-We ran the unmodified llama.cpp server bundled with LM Studio directly. The two MLX modes share a 4-bit target. The two llama.cpp modes share a different GGUF QAD-Q4_0 target. Both speculative modes use DFlash2 Q4_0. Within each pair all 56 outputs matched. Across pairs the six function-calling prompts matched and the eight prose and code prompts diverged.
+We ran the unmodified llama.cpp server bundled with LM Studio directly. The two MLX modes share a 4-bit target. The two llama.cpp modes share a different GGUF QAD-Q4_0 target. Both speculative modes use DFlash2 Q4_0. TASOR also applies a learned correction to its draft in this benchmark. Within each pair all 56 outputs matched. Across pairs the six function-calling prompts matched and the eight prose and code prompts diverged.
 
 One stream, four prompts per column plus two familiar dispatch prompts reported separately, four rounds, 224 timed runs. These are reused synthetic examples. [All results and tables](comparison/) · [Protocol and baseline runner](comparison/method.md) · [Decoded answers](comparison/outputs.json)
+
+## Run TASOR on your Mac
+
+The [engine source](engine/) includes the native Metal runtime, DFlash2 proposal path, schema matching, target verification, long-context attention and a recipe for fitting the draft. The tested setup is a base M4 with 16 GB of memory, Python 3.12, uv and the Xcode command line tools. From the repository root, run
+
+~~~sh
+sh engine/tasor setup
+sh engine/tasor fetch
+sh engine/tasor check
+sh engine/tasor cache
+sh engine/tasor ask --example slots_new_ru_00 --verify
+sh engine/tasor ask "Explain how a flute makes a sound in two sentences." --verify
+~~~
+
+The quick start uses the public DFlash2 Q4_0 weights. The timed TASOR runs above also used a **draft-only calibration**. The [rebuild instructions](engine/#rebuild-the-draft-calibration) describe that step and its limits. No model weights or trained deltas are bundled. Use the [comparison commands](engine/#compare-with-mlx-lm) to measure your own machine.
 
 ## What happens with longer inputs?
 
@@ -54,7 +69,7 @@ python3 verify.py
 
 The first command replays the two paths for the five calls. The second checks the timing records, output IDs, call arguments, rounding counts and agent traces. Both run offline with the Python standard library. For an interactive example, open [agents/replay.html](agents/replay.html) from your downloaded copy.
 
-The repository includes [measurements](benchmarks/data/), [selected Python and Metal sources](benchmarks/implementation/), [earlier inference experiments](speed/) and proof sources. The [public runner](comparison/run.py) supports fresh MLX-LM and llama.cpp measurements. New TASOR measurements require the full research runtime. Model weights and that runtime are outside this release.
+The [original measurement files](benchmarks/data/), [source snapshots](benchmarks/implementation/) and [earlier experiments](speed/) remain available for audit. Use the [engine launcher](engine/tasor) to run fresh comparisons with the same [measurement script](comparison/run.py).
 
 ## Credits
 

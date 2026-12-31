@@ -41,7 +41,7 @@ python3 benchmarks/audit.py --tokenizer /path/to/tokenizer.json
 | [short/final](data/short/final/) | 99 mixed inputs, 3 modes × 4 runs. The 66 new ones come from the blind and heldcalls sets. |
 | [inputs.jsonl](data/inputs.jsonl) and [mlx.jsonl](data/mlx.jsonl) | Long-context inputs and sequential references. Multiple case keys can refer to the same input IDs. |
 | [engine.jsonl](data/engine.jsonl) | All 896 accepted context rows. Filter by `batch`, then join on `key`. The 40 [paired MLX runs](data/alternating-mlx.jsonl) additionally match `rep`. |
-| [implementation](implementation/) | Source excerpts for the timing harness, schema matching, draft history and Metal kernel generation. The imports depend on the lab runtime. |
+| [implementation](implementation/) | Source excerpts for the timing harness, schema matching, draft history and Metal kernel generation. The runnable versions live in [engine](../engine/). |
 | [proofs](proofs/) | Six Lean source files with archived verification logs. They cover individual integer properties. For example, [Slots](proofs/Slots.lean) needs distinct values for a unique assignment. |
 
 To check a proof with Lean 4.22.0, run `lean -j1 --trust=0 -DwarningAsError=true benchmarks/proofs/Slots.lean`. The Python audit only checks archived proof files and logs. The more extensive [integer rounding study](../rounding/) has separate build instructions.
@@ -50,4 +50,4 @@ To check a proof with Lean 4.22.0, run `lean -j1 --trust=0 -DwarningAsError=true
 
 These experiments use one computer and hand-designed synthetic tasks. We kept the 16 development inputs separate from the 44 new ones. Repeat runs share prompts. Timings from the mixed set, tool-call tests and long-context experiments should stay separate.
 
-The [separate four-mode test](../comparison/) feeds identical token IDs to MLX-LM, llama.cpp with and without DFlash2, and TASOR. Weight files match within each pair. MLX 4-bit and GGUF QAD-Q4_0 differ. The three public modes have a runner. Repeating the TASOR timings requires the research runtime. All recorded results can be checked offline.
+The [separate four-mode test](../comparison/) feeds identical token IDs to MLX-LM, llama.cpp with and without DFlash2, and TASOR. Weight files match within each pair. MLX 4-bit and GGUF QAD-Q4_0 differ. The [engine guide](../engine/) shows how to build TASOR and collect fresh data with all four modes. All recorded results can be checked offline.

@@ -1,0 +1,70 @@
+#!/bin/sh
+set -eu
+umask 077
+ENGINE=$(CDPATH='' cd "$(dirname "$0")" && pwd -P)
+export ENGINE
+export TASOR_HOME="${TASOR_HOME:-$ENGINE/.tasor}"
+export RUNTIME="$TASOR_HOME/runtime"
+export PY="$RUNTIME/venv/bin/python"
+command=${1:-help}
+if [ "$#" -gt 0 ]; then shift; fi
+case "$command" in
+    help|-h|--help)
+        cat <<'HELP'
+Usage: sh engine/tasor COMMAND [ARGS]
+  setup       Install pinned packages and compile the native libraries
+  build       Recompile native code offline
+  fetch       Download and verify public model assets
+  check       Verify local assets
+  cache       Build or verify local projection metadata
+  ask         Generate a response, optionally compare with MLX-LM
+  compare     Run comparison/run.py with TASOR and MLX-LM by default
+  calibrate   Rebuild the optional draft calibration from synthetic prompts
+See engine/README.md for requirements and examples.
+HELP
+        exit 0;;
+esac
+[ "$(uname -sm)" = 'Darwin arm64' ] || { echo 'Requires macOS on Apple Silicon.' >&2; exit 1; }
+case "$TASOR_HOME" in
+  *:*) echo 'TASOR_HOME cannot contain a colon.' >&2; exit 1;;
+  /*) ;;
+  *) echo 'Use an absolute path for TASOR_HOME.' >&2; exit 1;;
+esac
+if [ "${TASOR_HOME#/Volumes/}" != "$TASOR_HOME" ]; then
+    volume=${TASOR_HOME#/Volumes/}
+    volume=/Volumes/${volume%%/*}
+    [ -d "$volume" ] && [ "$(stat -f %d "$volume")" != "$(stat -f %d /Volumes)" ] || {
+        echo "The selected volume is not mounted." >&2; exit 1;
+    }
+fi
+unset PYTHONPATH PYTHONHOME PYTHONOPTIMIZE
+export PYTHONNOUSERSITE=1 PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
+case "$command" in
+  setup) exec sh "$ENGINE/install.sh";;
+  build) exec sh "$ENGINE/fast/scripts/build_metal.sh";;
+esac
+[ -x "$PY" ] || { echo "Run sh engine/tasor setup first." >&2; exit 1; }
+export FASTSRC="$ENGINE/fast/src" LONG_V2="$ENGINE/long"
+export SRC="$ENGINE/scripts/layers" ART="$ENGINE/data/layers"
+export SCRATCH="$TASOR_HOME/work" MW="$TASOR_HOME/work"
+export TARGET="${TARGET:-$TASOR_HOME/models/target}"
+export DFLASH="${DFLASH:-$TASOR_HOME/models/draft/LFM3-1.7B-DFlash2-Q4_0.gguf}"
+export FREQ="${FREQ:-$TASOR_HOME/models/vocab/token_freq_mix.npy}"
+export GG_MODEL="${GG_MODEL:-$TASOR_HOME/models/llama/LFM3-1.7B-QAD-Q4_0.gguf}"
+export DFLASH_FULL="${DFLASH_FULL:-$TASOR_HOME/models/draft-hf}"
+export DSPARK="${DSPARK:-$TASOR_HOME/models/dspark}"
+export DSPARK_GGUF="${DSPARK_GGUF:-$TASOR_HOME/models/dspark-q4/LFM3-1.7B-DSpark-Q4_0.gguf}"
+export DRAFT_Q4="$DFLASH" QBENCH="$ENGINE/fast/bench"
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 TOKENIZERS_PARALLELISM=false
+export OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+export PYTHONPATH="$ENGINE/scripts/context:$SRC:$ENGINE/scripts/tri:$ENGINE/scripts/ane:$FASTSRC:$QBENCH:$RUNTIME/mlx-lm-src:$RUNTIME/packages"
+case "$command" in
+    fetch) exec "$PY" -B "$ENGINE/fast/scripts/models.py" --root "$TASOR_HOME/models" --fetch "$@";;
+    check)
+        for arg in "$@"; do
+            case "$arg" in --fetch) echo 'Use the fetch command to download files.' >&2; exit 2;; esac
+        done
+        exec "$PY" -B "$ENGINE/fast/scripts/models.py" "$@";;
+esac
+mkdir -p "$MW"
+exec "$PY" -B "$ENGINE/driver.py" "$command" "$@"

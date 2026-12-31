@@ -1,0 +1,108 @@
+{
+  "target": {
+    "repository": "LiquidAI/LFM3-1.7B-MLX-4bit",
+    "revision": "356383899812cb71b07f5a0620e0835d316aa3f4",
+    "files": {
+      "config.json": {
+        "size": 2423,
+        "sha256": "7df2ea819f9a31b770192a0a9dc1b7953a7dd8c41b816cc3905bbec99ef332bd"
+      },
+      "special_tokens_map.json": {
+        "size": 92,
+        "sha256": "7946f864cbfb62a1b041bda937244210a1a87f4a6cab3a48b791131b2cd57f88"
+      },
+      "tokenizer_config.json": {
+        "size": 1859,
+        "sha256": "b77214b9f12be74b9e5e1dab35d7dace077a31be969314bf38866fd6c8163853"
+      },
+      "tokenizer.json": {
+        "size": 17908634,
+        "sha256": "41927bd314d17d7d7fadb44e10cd0919f7b71528d7741596d8cbd15c6945ec44"
+      },
+      "generation_config.json": {
+        "size": 328,
+        "sha256": "0095ba7158e938b1e2d3082d412f00d8be85e42cbbd7608b63866f7a081cf270"
+      },
+      "chat_template.jinja": {
+        "size": 12477,
+        "sha256": "31b100ed996c59f5534900acd5ad3372b0176e57e8ed59d16c35bee4d6286219"
+      },
+      "model.safetensors.index.json": {
+        "size": 50700,
+        "sha256": "2c8b88e25f6a1055164dd051436b170872200047bce4b3ec5f2a58f6ef929a75"
+      },
+      "model.safetensors": {
+        "size": 973083386,
+        "sha256": "1be5bf672013cd91aa62148f77c5eea8d2784a95845d5fe826e08c7b84823815"
+      }
+    }
+  },
+  "llama": {
+    "repository": "LiquidAI/LFM3-1.7B-GGUF",
+    "revision": "cd0c74c575b5c416f3011b5b4c298077f26ca8c2",
+    "files": {
+      "LFM3-1.7B-QAD-Q4_0.gguf": {
+        "size": 1049615680,
+        "sha256": "43a7d09a0e9cba91b63eb7052488b9564569bddfd65754d2e426465e572a7452"
+      }
+    }
+  },
+  "draft": {
+    "repository": "LiquidAI/LFM3-1.7B-DFlash2-GGUF",
+    "revision": "d061c25fbbc1c516a1e0ff077e0195bf860d2277",
+    "files": {
+      "LFM3-1.7B-DFlash2-Q4_0.gguf": {
+        "size": 231948000,
+        "sha256": "21f902addbb3c402f022a63fc2b06f94393eccc091de3c9da7f61451ddd63707"
+      }
+    }
+  },
+  "dspark-q4": {
+    "repository": "LiquidAI/LFM3-1.7B-DSpark-GGUF",
+    "revision": "b97c93b75ee67b3dc0d59aa81f30026581e99475",
+    "files": {
+      "LFM3-1.7B-DSpark-Q4_0.gguf": {
+        "size": 192662304,
+        "sha256": "808008c748bb4f50b29c455ea4320cab1de84a5bda283e0c16d3a415161a4710"
+      }
+    }
+  },
+  "dspark": {
+    "repository": "LiquidAI/LFM3-1.7B-DSpark",
+    "revision": "c1e21ea78e304d36c2f110563feba34c10cdb53b",
+    "files": {
+      "config.json": {
+        "size": 830,
+        "sha256": "b269559309577e43e5ee58ea03f7e53429cf56774615453a258b9331afc29320"
+      },
+      "model.safetensors": {
+        "size": 655422810,
+        "sha256": "151e206e98a02544d33aa26771c7819042bb0800e18d97943de9fabcdf170f39"
+      }
+    }
+  },
+  "draft-hf": {
+    "repository": "LiquidAI/LFM3-1.7B-DFlash2",
+    "revision": "2e5428869729d8afd7824b06d88c531d06593a92",
+    "files": {
+      "config.json": {
+        "size": 1367,
+        "sha256": "606d41e0c076ed9629abe7021c0677f344a1591a854ea6c7577feb6fae27f87b"
+      },
+      "model.safetensors": {
+        "size": 677604368,
+        "sha256": "1270d95484a5bdc4c241007403c93e801882736e82ac27c4048f21749aea2ce8"
+      }
+    }
+  },
+  "vocab": {
+    "repository": "Liquid4All/lfm3-metal",
+    "revision": "18ba8fc8eec73050854254702af37084de235d28",
+    "files": {
+      "token_freq_mix.npy": {
+        "size": 1000392,
+        "sha256": "ad0b5eac2e21c3e79fec0a35472c3db936a4771faa6681928bff1d40b9ea146a"
+      }
+    }
+  }
+}

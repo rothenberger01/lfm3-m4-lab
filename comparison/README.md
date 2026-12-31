@@ -89,4 +89,4 @@ Pooled decode, tokens/s. The [round-level data](results.json) retain the variati
 
 ## Check the numbers
 
-Run `python3 comparison/analyze.py` from the repository root. The [run guide](method.md#collect-fresh-public-baselines) explains how to collect new MLX-LM and llama.cpp data. The full TASOR runtime remains outside this package.
+Run `python3 comparison/analyze.py` from the repository root. The [run guide](method.md#collect-fresh-public-baselines) explains how to collect new MLX-LM and llama.cpp data. The [TASOR source and build instructions](../engine/) include a launcher for this same protocol. For the recorded configuration, see [draft calibration](../engine/#rebuild-the-draft-calibration).

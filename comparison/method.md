@@ -11,7 +11,7 @@
 | llama.cpp + DFlash2 | Same GGUF | Stock `draft-dflash2`, up to 15 draft tokens |
 | TASOR | Same MLX 4-bit | Custom Metal verification, DFlash2, and proposals built from repeated fields when possible |
 
-The two speculative modes load the same [DFlash2 Q4_0 file](https://huggingface.co/LiquidAI/LFM3-1.7B-DFlash2-GGUF). The target files differ across MLX and GGUF. Within the GGUF pair, the only change to the server command is enabling the draft model and setting the draft flags. The MLX pair measures all TASOR changes together. The cross-format comparison measures the two complete setups.
+The two speculative modes load the same [DFlash2 Q4_0 file](https://huggingface.co/LiquidAI/LFM3-1.7B-DFlash2-GGUF). TASOR also applied a [learned correction](../engine/#rebuild-the-draft-calibration) to its draft. The target files differ across MLX and GGUF. Within the GGUF pair, the only change to the server command is enabling the draft model and setting the draft flags. The MLX pair measures all TASOR changes together. The cross-format comparison measures the two complete setups.
 
 We invoked the unmodified llama.cpp server distributed with the LM Studio 2.90.0 **backend** (server 1.2.0-dev, 63cce87), directly over a private Unix socket. See the [server mode in Liquid AI's instructions](https://huggingface.co/LiquidAI/LFM3-1.7B-DFlash2-GGUF#how-to-run-llamacpp). We selected Q4_0 for the drafter in both modes. The version number identifies the backend package. These measurements exclude the desktop app, its chat template and its streaming interface.
 
@@ -52,7 +52,17 @@ python3 comparison/run.py baselines.jsonl
 python3 comparison/report.py baselines.jsonl
 ~~~
 
-The default command runs the three public modes, filtered from the same schedule. Select `--modes gguf dflash` for the same-checkpoint DFlash2 comparison alone or `--modes mlx` for MLX-LM. Each output path must be new. The optional `tasor` mode needs the private research runtime and prebuilt model metadata. This release includes its measured outputs and selected source files. It cannot rebuild the full engine. No model weights are bundled.
+The default command runs three baselines, filtered from the same schedule. Select `--modes gguf dflash` for the same-checkpoint DFlash2 comparison alone or `--modes mlx` for MLX-LM. Each output path must be new. The [TASOR launcher](../engine/) builds the engine, prepares local metadata and supplies the environment for the fourth mode. It invokes this same runner. Weights are external. The archived TASOR configuration includes an [optional draft calibration](../engine/#rebuild-the-draft-calibration).
+
+After setup, model verification and cache preparation, run the following from the repository root with the server and GGUF paths above.
+
+~~~sh
+sh engine/tasor compare four.jsonl --modes mlx gguf dflash tasor
+python3 engine/verify_pairs.py four.jsonl
+python3 comparison/report.py four.jsonl
+~~~
+
+The pair check covers MLX-LM and TASOR. The GGUF target uses a different quantization.
 
 ## Separate long-context controls
 
